@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T03:43:24.422365",
+    "generated_at": "2026-12-07T12:21:39.126263",
     "source": "yfinance (Yahoo Finance) + Perplexity Sonar API",
     "num_companies": 39,
     "categories": [
@@ -23,44 +23,44 @@
       "fmp_ticker": "ACS.MC",
       "name": "ACS, Actividades de Construccion y Servicios",
       "category": "Construction Contractors",
-      "share_price": 87.9,
-      "market_cap": 22838.605824,
-      "enterprise_value": 25711.271936,
+      "share_price": 84.9,
+      "market_cap": 22059.13088,
+      "enterprise_value": 25033.785344,
       "year_high": 141.2,
       "year_low": 79.55,
-      "pct_52wk": 62.25,
+      "pct_52wk": 60.13,
       "revenue_2025": 49847.681,
-      "revenue_2026e": 65585.0,
-      "revenue_2027e": 72660.0,
+      "revenue_2026e": null,
+      "revenue_2027e": null,
       "rev_growth_2025": 0.19730832087530298,
-      "rev_growth_2026": 0.3157081469848117,
+      "rev_growth_2026": null,
       "ebitda_2025": 3387.885,
-      "ebitda_2026e": 4098.0,
-      "ebitda_2027e": 4550.0,
+      "ebitda_2026e": null,
+      "ebitda_2027e": null,
       "ebitda_margin_2025": 0.06796474644427292,
-      "ebitda_margin_2026": 0.06248379964931006,
-      "ebitda_margin_2027": 0.0626204238921002,
-      "ev_rev_2025": 0.5157967516282252,
-      "ev_rev_2026": 0.39202976192726996,
-      "ev_rev_2027": 0.3538573071290944,
-      "ev_ebitda_2025": 7.589180841734592,
-      "ev_ebitda_2026": 6.274102473401659,
-      "ev_ebitda_2027": 5.650828996923077,
-      "pe_2025": 24.032036769998104,
-      "pe_2026": 104.76424689908256,
-      "pe_2027": 120.83918425396824
+      "ebitda_margin_2026": null,
+      "ebitda_margin_2027": null,
+      "ev_rev_2025": 0.5022056160245448,
+      "ev_rev_2026": null,
+      "ev_rev_2027": null,
+      "ev_ebitda_2025": 7.389207527410169,
+      "ev_ebitda_2026": null,
+      "ev_ebitda_2027": null,
+      "pe_2025": 23.21183037649683,
+      "pe_2026": null,
+      "pe_2027": null
     },
     {
       "ticker": "SKA.B",
       "fmp_ticker": "SKA-B.ST",
       "name": "Skanska",
       "category": "Construction Contractors",
-      "share_price": 319.5,
-      "market_cap": 132194.59072,
-      "enterprise_value": 129006.583808,
-      "year_high": 319.5,
+      "share_price": 322.5,
+      "market_cap": 133435.858944,
+      "enterprise_value": 128923.836416,
+      "year_high": 323.1,
       "year_low": 233.0,
-      "pct_52wk": 100.0,
+      "pct_52wk": 99.81,
       "revenue_2025": 176658.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -72,13 +72,13 @@
       "ebitda_margin_2025": 0.06439561186020447,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.7302617702453328,
+      "ev_rev_2025": 0.7297933658028507,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 11.340241192686356,
+      "ev_ebitda_2025": 11.332967336146273,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 23.18389875833041,
+      "pe_2025": 23.40158873097159,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -87,12 +87,12 @@
       "fmp_ticker": "AGX",
       "name": "Argan",
       "category": "Construction Contractors",
-      "share_price": 316.16,
-      "market_cap": 4435.675136,
-      "enterprise_value": 3418.143744,
+      "share_price": 314.64,
+      "market_cap": 4351.698432,
+      "enterprise_value": 3175.529472,
       "year_high": 805.75,
       "year_low": 252.88,
-      "pct_52wk": 39.24,
+      "pct_52wk": 39.05,
       "revenue_2025": 874.179,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -104,13 +104,13 @@
       "ebitda_margin_2025": 0.10736359487015817,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 3.9101188017557047,
+      "ev_rev_2025": 3.632584941985566,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 36.419410196579825,
+      "ev_ebitda_2025": 33.83441981780406,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 51.90413105699809,
+      "pe_2025": 50.92147616985923,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -119,44 +119,44 @@
       "fmp_ticker": "TPC",
       "name": "Tutor Perini",
       "category": "Construction Contractors",
-      "share_price": 97.9,
-      "market_cap": 5146.51648,
-      "enterprise_value": 4585.797632,
+      "share_price": 98.22,
+      "market_cap": 5167.816192,
+      "enterprise_value": 4602.619904,
       "year_high": 102.3,
       "year_low": 65.58,
-      "pct_52wk": 95.7,
+      "pct_52wk": 96.01,
       "revenue_2025": 5543.039,
-      "revenue_2026e": null,
-      "revenue_2027e": null,
+      "revenue_2026e": 6480.0,
+      "revenue_2027e": 7395.0,
       "rev_growth_2025": 0.2810582210633795,
-      "rev_growth_2026": null,
+      "rev_growth_2026": 0.169033809792787,
       "ebitda_2025": 304.735,
-      "ebitda_2026e": null,
-      "ebitda_2027e": null,
+      "ebitda_2026e": 526.7,
+      "ebitda_2027e": 637.0,
       "ebitda_margin_2025": 0.054976160189383484,
-      "ebitda_margin_2026": null,
-      "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.8273074809684724,
-      "ev_rev_2026": null,
-      "ev_rev_2027": null,
-      "ev_ebitda_2025": 15.048476978358245,
-      "ev_ebitda_2026": null,
-      "ev_ebitda_2027": null,
-      "pe_2025": 63.979568373943316,
-      "pe_2026": null,
-      "pe_2027": null
+      "ebitda_margin_2026": 0.08128086419753087,
+      "ebitda_margin_2027": 0.0861392832995267,
+      "ev_rev_2025": 0.8303423273767333,
+      "ev_rev_2026": 0.7102808493827161,
+      "ev_rev_2027": 0.6223962006761325,
+      "ev_ebitda_2025": 15.103679931743974,
+      "ev_ebitda_2026": 8.738598640592366,
+      "ev_ebitda_2027": 7.225462957613815,
+      "pe_2025": 64.24435842864247,
+      "pe_2026": 23.869820748267898,
+      "pe_2027": 15.765150067114094
     },
     {
       "ticker": "ARE",
       "fmp_ticker": "ARE.TO",
       "name": "Aecon Group",
       "category": "Construction Contractors",
-      "share_price": 60.35,
-      "market_cap": 4138.596864,
-      "enterprise_value": 3972.308736,
+      "share_price": 58.51,
+      "market_cap": 4012.415744,
+      "enterprise_value": 3846.127872,
       "year_high": 60.5,
-      "year_low": 27.71,
-      "pct_52wk": 99.75,
+      "year_low": 29.76,
+      "pct_52wk": 96.71,
       "revenue_2025": 5434.678,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -168,13 +168,13 @@
       "ebitda_margin_2025": 0.031216200849433953,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.7309188761505282,
+      "ev_rev_2025": 0.7077011502797406,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 23.414728770999115,
+      "ev_ebitda_2025": 22.670957099911583,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 272.95850573802926,
+      "pe_2025": 264.6363107769423,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -215,12 +215,12 @@
       "fmp_ticker": "DG.PA",
       "name": "VINCI",
       "category": "Diversified Engineering and Construction",
-      "share_price": 118.05,
-      "market_cap": 64939.008,
-      "enterprise_value": 94853.562368,
+      "share_price": 118.35,
+      "market_cap": 65104.03584,
+      "enterprise_value": 94687.322112,
       "year_high": 143.15,
       "year_low": 104.25,
-      "pct_52wk": 82.47,
+      "pct_52wk": 82.68,
       "revenue_2025": 75702.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -232,13 +232,13 @@
       "ebitda_margin_2025": 0.18035190615835778,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.2529862139441494,
+      "ev_rev_2025": 1.250790231592296,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 6.947452015527722,
+      "ev_ebitda_2025": 6.935275918259722,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 13.24474974505405,
+      "pe_2025": 13.278408288802773,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -247,12 +247,12 @@
       "fmp_ticker": "HOT.DE",
       "name": "HOCHTIEF",
       "category": "Diversified Engineering and Construction",
-      "share_price": 362.2,
-      "market_cap": 27254.081536,
-      "enterprise_value": 29159.163904,
+      "share_price": 348.0,
+      "market_cap": 26185.588736,
+      "enterprise_value": 28256.210944,
       "year_high": 554.0,
-      "year_low": 311.4,
-      "pct_52wk": 65.38,
+      "year_low": 313.0,
+      "pct_52wk": 62.82,
       "revenue_2025": 38236.464,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -264,13 +264,13 @@
       "ebitda_margin_2025": 0.06685785589378766,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.7626009534772881,
+      "ev_rev_2025": 0.7389859832227164,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 11.406302868712663,
+      "ev_ebitda_2025": 11.053091268686375,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 30.20401729295061,
+      "pe_2025": 29.019872636820335,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -279,12 +279,12 @@
       "fmp_ticker": "EN.PA",
       "name": "Bouygues",
       "category": "Diversified Engineering and Construction",
-      "share_price": 45.08,
-      "market_cap": 17372.536832,
-      "enterprise_value": 28162.361344,
+      "share_price": 45.15,
+      "market_cap": 17399.513088,
+      "enterprise_value": 28019.652608,
       "year_high": 53.48,
       "year_low": 39.73,
-      "pct_52wk": 84.29,
+      "pct_52wk": 84.42,
       "revenue_2025": 56877.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -296,13 +296,13 @@
       "ebitda_margin_2025": 0.10123600049229038,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.49514498556534275,
+      "ev_rev_2025": 0.4926359092075883,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 4.890997107328934,
+      "ev_ebitda_2025": 4.866212679402571,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 15.265849588752198,
+      "pe_2025": 15.289554558875219,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -311,12 +311,12 @@
       "fmp_ticker": "J",
       "name": "Jacobs Solutions",
       "category": "Diversified Engineering and Construction",
-      "share_price": 154.18,
-      "market_cap": 17908.2752,
-      "enterprise_value": 20691.98848,
+      "share_price": 155.44,
+      "market_cap": 18054.627328,
+      "enterprise_value": 20838.340608,
       "year_high": 162.0,
       "year_low": 105.68,
-      "pct_52wk": 95.17,
+      "pct_52wk": 95.95,
       "revenue_2025": 12029.783,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -328,13 +328,13 @@
       "ebitda_margin_2025": 0.07704552941644917,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.7200633195129122,
+      "ev_rev_2025": 1.732229135637775,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 22.32528392680082,
+      "ev_ebitda_2025": 22.483188171433934,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 61.89438991345702,
+      "pe_2025": 62.40021057870434,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -343,31 +343,31 @@
       "fmp_ticker": "1802.T",
       "name": "Obayashi Corporation",
       "category": "Diversified Engineering and Construction",
-      "share_price": 3481.0,
-      "market_cap": 2386190.401536,
-      "enterprise_value": 2413718.929408,
+      "share_price": 3397.0,
+      "market_cap": 2328609.161216,
+      "enterprise_value": 2365734.518784,
       "year_high": 4439.0,
       "year_low": 2784.0,
-      "pct_52wk": 78.42,
+      "pct_52wk": 76.53,
       "revenue_2025": 2590764.0,
-      "revenue_2026e": null,
+      "revenue_2026e": 16035.0,
       "revenue_2027e": null,
       "rev_growth_2025": 0.1142294601408418,
-      "rev_growth_2026": null,
+      "rev_growth_2026": -0.9938107060311167,
       "ebitda_2025": 246644.0,
       "ebitda_2026e": null,
       "ebitda_2027e": null,
       "ebitda_margin_2025": 0.09520126109518273,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.9316629879865552,
-      "ev_rev_2026": null,
+      "ev_rev_2025": 0.9131416519544042,
+      "ev_rev_2026": 147.53567313900842,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 9.786246287799418,
+      "ev_ebitda_2025": 9.591697015877134,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 16.416293911705825,
-      "pe_2026": null,
+      "pe_2025": 16.02015177473083,
+      "pe_2026": 2152.5320403179885,
       "pe_2027": null
     },
     {
@@ -375,12 +375,12 @@
       "fmp_ticker": "ACM",
       "name": "AECOM",
       "category": "Diversified Engineering and Construction",
-      "share_price": 83.67,
-      "market_cap": 10777.537536,
-      "enterprise_value": 13078.687744,
+      "share_price": 86.14,
+      "market_cap": 11095.698432,
+      "enterprise_value": 13396.84864,
       "year_high": 109.0,
       "year_low": 56.39,
-      "pct_52wk": 76.76,
+      "pct_52wk": 79.03,
       "revenue_2025": 16139.622,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -392,13 +392,13 @@
       "ebitda_margin_2025": 0.07904708053261718,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.810346595725724,
+      "ev_rev_2025": 0.8300596284101326,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 10.251442434883485,
+      "ev_ebitda_2025": 10.500825872596588,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 19.184827948605665,
+      "pe_2025": 19.75117828877805,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -407,12 +407,12 @@
       "fmp_ticker": "STN",
       "name": "Stantec",
       "category": "Diversified Engineering and Construction",
-      "share_price": 90.97,
-      "market_cap": 10068.238336,
-      "enterprise_value": 12291.016704,
+      "share_price": 92.19,
+      "market_cap": 10203.264,
+      "enterprise_value": 12425.257984,
       "year_high": 103.87,
       "year_low": 65.35,
-      "pct_52wk": 87.58,
+      "pct_52wk": 88.76,
       "revenue_2025": 8144.2,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -424,13 +424,13 @@
       "ebitda_margin_2025": 0.13467252768841628,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.5091742226369687,
+      "ev_rev_2025": 1.5256572756071807,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 11.206251553610503,
+      "ev_ebitda_2025": 11.328645134938002,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 21.001748719232374,
+      "pe_2025": 21.283404255319148,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -444,15 +444,15 @@
       "enterprise_value": null,
       "year_high": null,
       "year_low": null,
-      "revenue_2025": 2243.66,
+      "revenue_2025": 2241.63,
       "revenue_2026e": null,
       "revenue_2027e": null,
       "rev_growth_2025": null,
       "rev_growth_2026": null,
-      "ebitda_2025": 326.17,
+      "ebitda_2025": 191.44,
       "ebitda_2026e": null,
       "ebitda_2027e": null,
-      "ebitda_margin_2025": 0.14537407628606833,
+      "ebitda_margin_2025": 0.08540214040675757,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
       "ev_rev_2025": null,
@@ -470,12 +470,12 @@
       "fmp_ticker": "KBR",
       "name": "KBR Inc",
       "category": "Diversified Engineering and Construction",
-      "share_price": 36.67,
-      "market_cap": 4624.416256,
-      "enterprise_value": 6962.41664,
+      "share_price": 37.8,
+      "market_cap": 4766.91968,
+      "enterprise_value": 7104.919552,
       "year_high": 45.37,
       "year_low": 29.94,
-      "pct_52wk": 80.82,
+      "pct_52wk": 83.31,
       "revenue_2025": 7786.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -487,13 +487,13 @@
       "ebitda_margin_2025": 0.12085795016696635,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.8942225327510918,
+      "ev_rev_2025": 0.912524987413306,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 7.398954984059512,
+      "ev_ebitda_2025": 7.550392722635494,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 11.143171701204821,
+      "pe_2025": 11.486553445783132,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -502,76 +502,76 @@
       "fmp_ticker": "ARCAD.PA",
       "name": "Arcadis",
       "category": "Diversified Engineering and Construction",
-      "share_price": 48.34,
-      "market_cap": 4150.80576,
-      "enterprise_value": 5166.867968,
-      "year_high": 48.56,
+      "share_price": 48.96,
+      "market_cap": 4204.043264,
+      "enterprise_value": 5195.837952,
+      "year_high": 49.3,
       "year_low": 25.88,
-      "pct_52wk": 99.55,
+      "pct_52wk": 99.31,
       "revenue_2025": 4875.0,
-      "revenue_2026e": null,
-      "revenue_2027e": null,
+      "revenue_2026e": 4689.5,
+      "revenue_2027e": 4861.0,
       "rev_growth_2025": -0.024024024024024024,
-      "rev_growth_2026": null,
+      "rev_growth_2026": -0.038051282051282054,
       "ebitda_2025": 499.0,
-      "ebitda_2026e": null,
-      "ebitda_2027e": null,
+      "ebitda_2026e": 705.8,
+      "ebitda_2027e": 749.0,
       "ebitda_margin_2025": 0.10235897435897436,
-      "ebitda_margin_2026": null,
-      "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.0598703524102564,
-      "ev_rev_2026": null,
-      "ev_rev_2027": null,
-      "ev_ebitda_2025": 10.354444825651301,
-      "ev_ebitda_2026": null,
-      "ev_ebitda_2027": null,
-      "pe_2025": 19.955796923076925,
-      "pe_2026": null,
-      "pe_2027": null
+      "ebitda_margin_2026": 0.1505064505810854,
+      "ebitda_margin_2027": 0.1540835219090722,
+      "ev_rev_2025": 1.0658129132307692,
+      "ev_rev_2026": 1.107972694743576,
+      "ev_rev_2027": 1.068882524583419,
+      "ev_ebitda_2025": 10.412500905811623,
+      "ev_ebitda_2026": 7.361629288750354,
+      "ev_ebitda_2027": 6.937033313751669,
+      "pe_2025": 20.21174646153846,
+      "pe_2026": 9.662246067570672,
+      "pe_2027": 8.616608452551752
     },
     {
       "ticker": "WBD",
       "fmp_ticker": "WBD",
       "name": "Webuild",
       "category": "Diversified Engineering and Construction",
-      "share_price": 2.254,
-      "market_cap": 2228.786688,
-      "enterprise_value": 3331.72096,
+      "share_price": 2.244,
+      "market_cap": 2218.898432,
+      "enterprise_value": 3309.96736,
       "year_high": 3.68,
       "year_low": 1.806,
-      "pct_52wk": 61.25,
+      "pct_52wk": 60.98,
       "revenue_2025": 12636.199,
-      "revenue_2026e": null,
-      "revenue_2027e": null,
+      "revenue_2026e": 16000.0,
+      "revenue_2027e": 16300.0,
       "rev_growth_2025": 0.1459085108574845,
-      "rev_growth_2026": null,
+      "rev_growth_2026": 0.26620354744334107,
       "ebitda_2025": 1126.044,
-      "ebitda_2026e": null,
-      "ebitda_2027e": null,
+      "ebitda_2026e": 1421.0,
+      "ebitda_2027e": 1442.0,
       "ebitda_margin_2025": 0.0891125567110806,
-      "ebitda_margin_2026": null,
-      "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.2636648061652084,
-      "ev_rev_2026": null,
-      "ev_rev_2027": null,
-      "ev_ebitda_2025": 2.958783990678872,
-      "ev_ebitda_2026": null,
-      "ev_ebitda_2027": null,
-      "pe_2025": 9.29253519118438,
-      "pe_2026": null,
-      "pe_2027": null
+      "ebitda_margin_2026": 0.0888125,
+      "ebitda_margin_2027": 0.08846625766871166,
+      "ev_rev_2025": 0.2619432758221044,
+      "ev_rev_2026": 0.20687296,
+      "ev_rev_2027": 0.20306548220858897,
+      "ev_ebitda_2025": 2.939465385011598,
+      "ev_ebitda_2026": 2.3293225615763546,
+      "ev_ebitda_2027": 2.2954003883495147,
+      "pe_2025": 9.25130784208266,
+      "pe_2026": 6.6038643809523805,
+      "pe_2027": 5.997022789189189
     },
     {
       "ticker": "FLR",
       "fmp_ticker": "FLR",
       "name": "Fluor Corporation",
       "category": "Diversified Engineering and Construction",
-      "share_price": 52.07,
-      "market_cap": 6674.554368,
-      "enterprise_value": 4770.554368,
+      "share_price": 52.3,
+      "market_cap": 6704.036352,
+      "enterprise_value": 4800.036864,
       "year_high": 58.35,
       "year_low": 39.33,
-      "pct_52wk": 89.24,
+      "pct_52wk": 89.63,
       "revenue_2025": 15503.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -583,13 +583,13 @@
       "ebitda_margin_2025": -0.012965232535638263,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.30771814281106885,
+      "ev_rev_2025": 0.30961987125072565,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": -23.734101333333335,
+      "ev_ebitda_2025": -23.880780417910447,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": -130.87361505882353,
+      "pe_2025": -131.4516931764706,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -598,12 +598,12 @@
       "fmp_ticker": "FIX",
       "name": "Comfort Systems USA",
       "category": "Specialty Engineering and Construction",
-      "share_price": 1250.67,
-      "market_cap": 43755.823104,
-      "enterprise_value": 41833.914368,
+      "share_price": 1183.17,
+      "market_cap": 41394.274304,
+      "enterprise_value": 39476.281344,
       "year_high": 2073.99,
       "year_low": 878.59,
-      "pct_52wk": 60.3,
+      "pct_52wk": 57.05,
       "revenue_2025": 9101.641,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -615,13 +615,13 @@
       "ebitda_margin_2025": 0.15847614732332335,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 4.596304596940266,
+      "ev_rev_2025": 4.337270756339434,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 29.003131856574456,
+      "ev_ebitda_2025": 27.36860297020299,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 42.79055379156977,
+      "pe_2025": 40.48110161379599,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -630,12 +630,12 @@
       "fmp_ticker": "EME",
       "name": "EMCOR Group",
       "category": "Specialty Engineering and Construction",
-      "share_price": 691.78,
-      "market_cap": 30287.515648,
-      "enterprise_value": 30080.313344,
+      "share_price": 669.82,
+      "market_cap": 29326.061568,
+      "enterprise_value": 29118.861312,
       "year_high": 951.96,
       "year_low": 579.48,
-      "pct_52wk": 72.67,
+      "pct_52wk": 70.36,
       "revenue_2025": 16986.422,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -647,13 +647,13 @@
       "ebitda_margin_2025": 0.11303522307405292,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.7708445806892117,
+      "ev_rev_2025": 1.714243371087802,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 15.666307656411451,
+      "ev_ebitda_2025": 15.165568081063965,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 23.79565612967143,
+      "pe_2025": 23.040281177891245,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -662,32 +662,32 @@
       "fmp_ticker": "WSP.TO",
       "name": "WSP Global",
       "category": "Specialty Engineering and Construction",
-      "share_price": 206.09,
-      "market_cap": 27785.357312,
-      "enterprise_value": 35673.657344,
+      "share_price": 206.32,
+      "market_cap": 27816.36608,
+      "enterprise_value": 35704.66816,
       "year_high": 275.24,
       "year_low": 156.64,
-      "pct_52wk": 74.88,
+      "pct_52wk": 74.96,
       "revenue_2025": 18285.0,
-      "revenue_2026e": 11717.5,
-      "revenue_2027e": 12559.3,
+      "revenue_2026e": 11995.0,
+      "revenue_2027e": 12888.0,
       "rev_growth_2025": 0.13102159982185718,
-      "rev_growth_2026": -0.35917418649165983,
+      "rev_growth_2026": -0.34399781241454747,
       "ebitda_2025": 2365.6,
-      "ebitda_2026e": 2218.3,
-      "ebitda_2027e": 2440.0,
+      "ebitda_2026e": 2270.0,
+      "ebitda_2027e": 2483.0,
       "ebitda_margin_2025": 0.12937380366420562,
-      "ebitda_margin_2026": 0.18931512694687436,
-      "ebitda_margin_2027": 0.19427834353825454,
-      "ev_rev_2025": 1.9509793461307081,
-      "ev_rev_2026": 3.044476837550672,
-      "ev_rev_2027": 2.840417646206397,
-      "ev_ebitda_2025": 15.08017304024349,
-      "ev_ebitda_2026": 16.081529704728844,
-      "ev_ebitda_2027": 14.620351370491804,
-      "pe_2025": 28.81401774551488,
-      "pe_2026": 36.96827742416179,
-      "pe_2027": 27.120895375305025
+      "ebitda_margin_2026": 0.18924551896623593,
+      "ebitda_margin_2027": 0.1926598386095593,
+      "ev_rev_2025": 1.952675316379546,
+      "ev_rev_2026": 2.9766292755314714,
+      "ev_rev_2027": 2.770380831781502,
+      "ev_ebitda_2025": 15.093282110246873,
+      "ev_ebitda_2026": 15.728928704845815,
+      "ev_ebitda_2027": 14.379648876359242,
+      "pe_2025": 28.84617451000726,
+      "pe_2026": 36.74552982826948,
+      "pe_2027": 26.798040539499038
     },
     {
       "ticker": "APG",
@@ -725,12 +725,12 @@
       "fmp_ticker": "DY",
       "name": "Dycom Industries",
       "category": "Specialty Engineering and Construction",
-      "share_price": 195.06,
-      "market_cap": 5816.946688,
-      "enterprise_value": 8656.19456,
+      "share_price": 188.18,
+      "market_cap": 5611.776,
+      "enterprise_value": 8451.023872,
       "year_high": 566.47,
       "year_low": 164.06,
-      "pct_52wk": 34.43,
+      "pct_52wk": 33.22,
       "revenue_2025": 4702.014,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -742,13 +742,13 @@
       "ebitda_margin_2025": 0.12066212478312485,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.8409546547500708,
+      "ev_rev_2025": 1.7973200147851536,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 15.257104564161768,
+      "ev_ebitda_2025": 14.895477914180715,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 24.92126268888194,
+      "pe_2025": 24.04225985699168,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -757,12 +757,12 @@
       "fmp_ticker": "TTEK",
       "name": "Tetra Tech",
       "category": "Specialty Engineering and Construction",
-      "share_price": 37.77,
-      "market_cap": 9566.541824,
-      "enterprise_value": 10437.06368,
+      "share_price": 38.81,
+      "market_cap": 9829.957632,
+      "enterprise_value": 10700.478464,
       "year_high": 43.14,
       "year_low": 25.81,
-      "pct_52wk": 87.55,
+      "pct_52wk": 89.96,
       "revenue_2025": 5442.59,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -774,13 +774,13 @@
       "ebitda_margin_2025": 0.08755610839692131,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.9176648764650652,
+      "ev_rev_2025": 1.9660636689517306,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 21.90212552357449,
+      "ev_ebitda_2025": 22.454900120033912,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 38.617743230369285,
+      "pe_2025": 39.681087145371464,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -789,12 +789,12 @@
       "fmp_ticker": "GBF.VI",
       "name": "Strabag SE",
       "category": "Specialty Engineering and Construction",
-      "share_price": 57.15,
-      "market_cap": 2111.10528,
-      "enterprise_value": 2065.691392,
+      "share_price": 57.5,
+      "market_cap": 2124.034176,
+      "enterprise_value": 2106.4672,
       "year_high": 129.5,
       "year_low": 53.4,
-      "pct_52wk": 44.13,
+      "pct_52wk": 44.4,
       "revenue_2025": 5427.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -806,13 +806,13 @@
       "ebitda_margin_2025": 0.08162889257416621,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.3806322815551871,
+      "ev_rev_2025": 0.3881457895706652,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 4.662960252821671,
+      "ev_ebitda_2025": 4.755004966139955,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 11.994916363636365,
+      "pe_2025": 12.068376,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -821,12 +821,12 @@
       "fmp_ticker": "STRL",
       "name": "Sterling Infrastructure",
       "category": "Infrastructure Services",
-      "share_price": 325.08,
-      "market_cap": 9915.763712,
-      "enterprise_value": 9911.63392,
+      "share_price": 301.53,
+      "market_cap": 9197.42976,
+      "enterprise_value": 9193.298944,
       "year_high": 1005.68,
       "year_low": 236.0,
-      "pct_52wk": 32.32,
+      "pct_52wk": 29.98,
       "revenue_2025": 2490.049,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -838,13 +838,13 @@
       "ebitda_margin_2025": 0.20295865663687743,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 3.9804975404098473,
+      "ev_rev_2025": 3.692015275201412,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 19.612356557579787,
+      "ev_ebitda_2025": 18.19097217324888,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 34.17425879449807,
+      "pe_2025": 31.69855131602982,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -853,12 +853,12 @@
       "fmp_ticker": "ROAD",
       "name": "Construction Partners",
       "category": "Infrastructure Services",
-      "share_price": 78.62,
-      "market_cap": 4516.225024,
-      "enterprise_value": 6383.003648,
+      "share_price": 75.46,
+      "market_cap": 4334.702592,
+      "enterprise_value": 6201.481728,
       "year_high": 151.0,
       "year_low": 66.98,
-      "pct_52wk": 52.07,
+      "pct_52wk": 49.97,
       "revenue_2025": 2812.356,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -870,13 +870,13 @@
       "ebitda_margin_2025": 0.13268839364575463,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 2.2696286131627716,
+      "ev_rev_2025": 2.205084181376753,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 17.10495206703701,
+      "ev_ebitda_2025": 16.618515913786588,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 44.37198518387518,
+      "pe_2025": 42.5885243021782,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -885,12 +885,12 @@
       "fmp_ticker": "GVA",
       "name": "Granite Construction",
       "category": "Infrastructure Services",
-      "share_price": 130.47,
-      "market_cap": 5757.679104,
-      "enterprise_value": 6909.0432,
+      "share_price": 129.55,
+      "market_cap": 5717.079552,
+      "enterprise_value": 6868.443648,
       "year_high": 162.08,
       "year_low": 104.3,
-      "pct_52wk": 80.5,
+      "pct_52wk": 79.93,
       "revenue_2025": 4424.379,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -902,13 +902,13 @@
       "ebitda_margin_2025": 0.11266733704323251,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.5615848461445099,
+      "ev_rev_2025": 1.5524085183479988,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 13.860138058870614,
+      "ev_ebitda_2025": 13.778691847063993,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 29.832070506676065,
+      "pe_2025": 29.621713403418603,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -917,44 +917,44 @@
       "fmp_ticker": "BBY",
       "name": "Balfour Beatty",
       "category": "Infrastructure Services",
-      "share_price": 953.0,
-      "market_cap": 4426.010624,
-      "enterprise_value": 3608.519936,
+      "share_price": 951.5,
+      "market_cap": 4419.04384,
+      "enterprise_value": 3596.420096,
       "year_high": 973.0,
       "year_low": 674.5,
-      "pct_52wk": 97.94,
+      "pct_52wk": 97.79,
       "revenue_2025": 9489.0,
-      "revenue_2026e": 11091,
-      "revenue_2027e": 10970,
+      "revenue_2026e": 14160.5,
+      "revenue_2027e": 14708.2,
       "rev_growth_2025": 0.15241680835559873,
-      "rev_growth_2026": 0.16882706291495417,
+      "rev_growth_2026": 0.4923068816524397,
       "ebitda_2025": 481.0,
-      "ebitda_2026e": 390.1,
-      "ebitda_2027e": 426.5,
+      "ebitda_2026e": 511.2,
+      "ebitda_2027e": 555.9,
       "ebitda_margin_2025": 0.050690272947623564,
-      "ebitda_margin_2026": 0.03517266251915968,
-      "ebitda_margin_2027": 0.03887876025524157,
-      "ev_rev_2025": 0.3802845332490252,
-      "ev_rev_2026": 0.325355688035344,
-      "ev_rev_2027": 0.3289443879671832,
-      "ev_ebitda_2025": 7.502120449064449,
-      "ev_ebitda_2026": 9.250243363240195,
-      "ev_ebitda_2027": 8.46077358968347,
-      "pe_2025": 16.828937733840302,
-      "pe_2026": 15.722950706927174,
-      "pe_2027": 16.63288472003006
+      "ebitda_margin_2026": 0.036100420182903145,
+      "ebitda_margin_2027": 0.03779524346962918,
+      "ev_rev_2025": 0.3790093893982506,
+      "ev_rev_2026": 0.25397550199498603,
+      "ev_rev_2027": 0.2445180304863953,
+      "ev_ebitda_2025": 7.4769648565488565,
+      "ev_ebitda_2026": 7.035250579029734,
+      "ev_ebitda_2027": 6.469545054865983,
+      "pe_2025": 16.802448060836504,
+      "pe_2026": 14.024258457632497,
+      "pe_2027": 13.266418012608826
     },
     {
       "ticker": "PWR",
       "fmp_ticker": "PWR",
       "name": "Quanta Services",
       "category": "Utility Services",
-      "share_price": 680.28,
-      "market_cap": 102502.653952,
-      "enterprise_value": 107785.46176,
+      "share_price": 654.85,
+      "market_cap": 98670.927872,
+      "enterprise_value": 103953.73568,
       "year_high": 788.75,
       "year_low": 408.36,
-      "pct_52wk": 86.25,
+      "pct_52wk": 83.02,
       "revenue_2025": 28479.697,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -966,13 +966,13 @@
       "ebitda_margin_2025": 0.08993364641484773,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 3.7846421526184075,
+      "ev_rev_2025": 3.650099777395806,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 42.08260538175595,
+      "ev_ebitda_2025": 40.58658714402118,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 99.6741022775672,
+      "pe_2025": 95.94811234001506,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -981,15 +981,15 @@
       "fmp_ticker": "MTZ",
       "name": "MasTec",
       "category": "Utility Services",
-      "share_price": 192.57,
-      "market_cap": 15464.324096,
-      "enterprise_value": 19637.32992,
+      "share_price": 181.06,
+      "market_cap": 14540.012544,
+      "enterprise_value": 18724.790272,
       "year_high": 441.43,
       "year_low": 142.37,
-      "pct_52wk": 43.62,
+      "pct_52wk": 41.02,
       "revenue_2025": 14299.171,
       "revenue_2026e": 19210,
-      "revenue_2027e": 22670,
+      "revenue_2027e": null,
       "rev_growth_2025": 0.1622069199373445,
       "rev_growth_2026": 0.3434345249805041,
       "ebitda_2025": 1115.465,
@@ -998,59 +998,59 @@
       "ebitda_margin_2025": 0.07800906779840593,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.3733194686601062,
-      "ev_rev_2026": 1.0222451806350858,
-      "ev_rev_2027": 0.8662254044993384,
-      "ev_ebitda_2025": 17.60461325097605,
+      "ev_rev_2025": 1.309501807622274,
+      "ev_rev_2026": 0.9747418153045289,
+      "ev_rev_2027": null,
+      "ev_ebitda_2025": 16.786533214399377,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 38.753625172287634,
-      "pe_2026": 20.84140713746631,
-      "pe_2027": 15.057764455696203
+      "pe_2025": 36.43729869036342,
+      "pe_2026": null,
+      "pe_2027": null
     },
     {
       "ticker": "PRIM",
       "fmp_ticker": "PRIM",
       "name": "Primoris Services",
       "category": "Utility Services",
-      "share_price": 71.15,
-      "market_cap": 3737.417472,
-      "enterprise_value": 4793.017344,
+      "share_price": 67.3,
+      "market_cap": 3535.181824,
+      "enterprise_value": 4590.78144,
       "year_high": 205.5,
       "year_low": 51.7,
-      "pct_52wk": 34.62,
+      "pct_52wk": 32.75,
       "revenue_2025": 7574.9,
-      "revenue_2026e": 6600,
-      "revenue_2027e": 7603,
+      "revenue_2026e": 6580,
+      "revenue_2027e": null,
       "rev_growth_2025": 0.18974995288056787,
-      "rev_growth_2026": -0.1287013689949702,
+      "rev_growth_2026": -0.13134166787680362,
       "ebitda_2025": 504.6,
       "ebitda_2026e": null,
       "ebitda_2027e": null,
       "ebitda_margin_2025": 0.06661474078865728,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.6327499166985703,
-      "ev_rev_2026": 0.7262147490909091,
-      "ev_rev_2027": 0.6304113302643694,
-      "ev_ebitda_2025": 9.498647134363852,
+      "ev_rev_2025": 0.6060517551386817,
+      "ev_rev_2026": 0.6976871489361701,
+      "ev_rev_2027": null,
+      "ev_ebitda_2025": 9.097862544589773,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 13.59555282648236,
-      "pe_2026": 29.198574,
-      "pe_2027": 11.570951925696594
+      "pe_2025": 12.859882953801383,
+      "pe_2026": null,
+      "pe_2027": null
     },
     {
       "ticker": "MYRG",
       "fmp_ticker": "MYRG",
       "name": "MYR Group",
       "category": "Utility Services",
-      "share_price": 307.265,
-      "market_cap": 4784.118784,
-      "enterprise_value": 5039.22176,
+      "share_price": 294.12,
+      "market_cap": 4579.45088,
+      "enterprise_value": 4834.553856,
       "year_high": 503.57,
       "year_low": 209.38,
-      "pct_52wk": 61.02,
+      "pct_52wk": 58.41,
       "revenue_2025": 3657.889,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -1062,13 +1062,13 @@
       "ebitda_margin_2025": 0.06381932311231969,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.3776311309610543,
+      "ev_rev_2025": 1.321678666575175,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 21.586426551978207,
+      "ev_ebitda_2025": 20.70969421360155,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 40.40094906093771,
+      "pe_2025": 38.67256857181462,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -1077,12 +1077,12 @@
       "fmp_ticker": "AMRC",
       "name": "Ameresco",
       "category": "Utility Services",
-      "share_price": 24.12,
-      "market_cap": 1281.0464,
-      "enterprise_value": 4174.001408,
+      "share_price": 23.18,
+      "market_cap": 1231.121664,
+      "enterprise_value": 4124.0768,
       "year_high": 37.14,
       "year_low": 18.09,
-      "pct_52wk": 64.94,
+      "pct_52wk": 62.41,
       "revenue_2025": 1932.126,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -1094,13 +1094,13 @@
       "ebitda_margin_2025": 0.12275596933119269,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 2.160315325191007,
+      "ev_rev_2025": 2.1344761159468897,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 17.598454372206763,
+      "ev_ebitda_2025": 17.387961885487815,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 28.927973986089782,
+      "pe_2025": 27.800597597326348,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -1109,44 +1109,44 @@
       "fmp_ticker": "IBM",
       "name": "IBM",
       "category": "Management Consulting",
-      "share_price": 274.67,
-      "market_cap": 259596.353536,
-      "enterprise_value": 316347.318272,
+      "share_price": 270.61,
+      "market_cap": 255759.138816,
+      "enterprise_value": 312510.152704,
       "year_high": 332.46,
       "year_low": 199.19,
-      "pct_52wk": 82.62,
+      "pct_52wk": 81.4,
       "revenue_2025": 67536.0,
-      "revenue_2026e": 66390,
-      "revenue_2027e": 76980,
+      "revenue_2026e": 70568,
+      "revenue_2027e": 73241,
       "rev_growth_2025": 0.07621946361130146,
-      "rev_growth_2026": -0.01696872778962331,
+      "rev_growth_2026": 0.04489457474532101,
       "ebitda_2025": 17284.0,
-      "ebitda_2026e": null,
-      "ebitda_2027e": null,
+      "ebitda_2026e": 20258,
+      "ebitda_2027e": 21525,
       "ebitda_margin_2025": 0.25592276711679696,
-      "ebitda_margin_2026": null,
-      "ebitda_margin_2027": null,
-      "ev_rev_2025": 4.6841287353707655,
-      "ev_rev_2026": 4.7649844595872874,
-      "ev_rev_2027": 4.109474126682255,
-      "ev_ebitda_2025": 18.302899691738023,
-      "ev_ebitda_2026": null,
-      "ev_ebitda_2027": null,
-      "pe_2025": 24.506405507032948,
-      "pe_2026": null,
-      "pe_2027": null
+      "ebitda_margin_2026": 0.2870706269130484,
+      "ebitda_margin_2027": 0.2938927649813629,
+      "ev_rev_2025": 4.627312140251125,
+      "ev_rev_2026": 4.428496665684163,
+      "ev_rev_2027": 4.266874465176609,
+      "ev_ebitda_2025": 18.080892889608887,
+      "ev_ebitda_2026": 15.426505711521374,
+      "ev_ebitda_2027": 14.51847399321719,
+      "pe_2025": 24.14416490286038,
+      "pe_2026": 26.509031800995025,
+      "pe_2027": 22.975129250449154
     },
     {
       "ticker": "ACN",
       "fmp_ticker": "ACN",
       "name": "Accenture",
       "category": "Management Consulting",
-      "share_price": 249.7,
-      "market_cap": 147507.150848,
-      "enterprise_value": 149756.23168,
+      "share_price": 256.63,
+      "market_cap": 151600.955392,
+      "enterprise_value": 153850.036224,
       "year_high": 291.09,
       "year_low": 118.15,
-      "pct_52wk": 85.78,
+      "pct_52wk": 88.16,
       "revenue_2025": 69672.977,
       "revenue_2026e": 74183,
       "revenue_2027e": 77325,
@@ -1158,27 +1158,27 @@
       "ebitda_margin_2025": 0.1703290645955892,
       "ebitda_margin_2026": 0.1896526158284243,
       "ebitda_margin_2027": 0.1935079211121888,
-      "ev_rev_2025": 2.1494162891877004,
-      "ev_rev_2026": 2.0187405696722966,
-      "ev_rev_2027": 1.9367116932428063,
-      "ev_ebitda_2025": 12.619198574776657,
-      "ev_ebitda_2026": 10.644411946833463,
-      "ev_ebitda_2027": 10.008436254761746,
-      "pe_2025": 19.210579925357166,
-      "pe_2026": 17.629634378869365,
-      "pe_2027": 16.817597862045375
+      "ev_rev_2025": 2.2081737116529414,
+      "ev_rev_2026": 2.0739257811628002,
+      "ev_rev_2027": 1.9896545260135792,
+      "ev_ebitda_2025": 12.964162733446512,
+      "ev_ebitda_2026": 10.935392438979317,
+      "ev_ebitda_2027": 10.2820314257836,
+      "pe_2025": 19.743736175336817,
+      "pe_2026": 18.11891423353651,
+      "pe_2027": 17.284341054839814
     },
     {
       "ticker": "BAH",
       "fmp_ticker": "BAH",
       "name": "Booz Allen Hamilton",
       "category": "Management Consulting",
-      "share_price": 98.06,
-      "market_cap": 11630.174208,
-      "enterprise_value": 16004.174848,
+      "share_price": 102.49,
+      "market_cap": 12155.584512,
+      "enterprise_value": 16529.584128,
       "year_high": 109.1,
       "year_low": 59.5,
-      "pct_52wk": 89.88,
+      "pct_52wk": 93.94,
       "revenue_2025": 11980.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -1190,13 +1190,13 @@
       "ebitda_margin_2025": 0.1313856427378965,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.3359077502504173,
+      "ev_rev_2025": 1.379764952253756,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 10.16783662515883,
+      "ev_ebitda_2025": 10.501641758576874,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 12.43868899251337,
+      "pe_2025": 13.000625146524063,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -1205,12 +1205,12 @@
       "fmp_ticker": "FCN",
       "name": "FTI Consulting",
       "category": "Management Consulting",
-      "share_price": 210.15,
-      "market_cap": 5727.46752,
-      "enterprise_value": 6589.907456,
-      "year_high": 213.73,
+      "share_price": 213.91,
+      "market_cap": 5829.943296,
+      "enterprise_value": 6690.22464,
+      "year_high": 217.72,
       "year_low": 129.12,
-      "pct_52wk": 98.32,
+      "pct_52wk": 98.25,
       "revenue_2025": 3788.857,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -1222,13 +1222,13 @@
       "ebitda_margin_2025": 0.11656549719348078,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.739286401149476,
+      "ev_rev_2025": 1.765763300119271,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 14.921108244084683,
+      "ev_ebitda_2025": 15.148250062266502,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 21.144631651228817,
+      "pe_2025": 21.52295113171953,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -1237,12 +1237,12 @@
       "fmp_ticker": "HURN",
       "name": "Huron Consulting Group",
       "category": "Management Consulting",
-      "share_price": 180.3,
-      "market_cap": 2845.269248,
-      "enterprise_value": 3481.7472,
+      "share_price": 185.59,
+      "market_cap": 2928.749312,
+      "enterprise_value": 3559.868672,
       "year_high": 203.37,
       "year_low": 84.88,
-      "pct_52wk": 88.66,
+      "pct_52wk": 91.26,
       "revenue_2025": 1699.143,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -1254,13 +1254,13 @@
       "ebitda_margin_2025": 0.12955648818257204,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 2.0491195855793185,
+      "ev_rev_2025": 2.0950965704475726,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
-      "ev_ebitda_2025": 15.81641810707066,
+      "ev_ebitda_2025": 16.171297939900516,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 27.087483320639755,
+      "pe_2025": 27.882228789032748,
       "pe_2026": null,
       "pe_2027": null
     }
@@ -1269,117 +1269,135 @@
     "Construction Contractors": {
       "mean": {
         "rev_growth_2025": 0.238966,
-        "rev_growth_2026": 0.315708,
+        "rev_growth_2026": 0.169034,
         "ebitda_margin_2025": 0.070128,
-        "ebitda_margin_2026": 0.062484,
-        "ebitda_margin_2027": 0.06262,
-        "ev_rev_2025": 1.469738,
-        "ev_rev_2026": 0.39203,
-        "ev_rev_2027": 0.353857,
-        "ev_ebitda_2025": 19.332377,
-        "ev_ebitda_2026": 6.274102,
-        "ev_ebitda_2027": 5.650829,
-        "pe_2025": 82.457059,
-        "pe_2026": 104.764247,
-        "pe_2027": 120.839184
+        "ebitda_margin_2026": 0.081281,
+        "ebitda_margin_2027": 0.086139,
+        "ev_rev_2025": 1.417775,
+        "ev_rev_2026": 0.710281,
+        "ev_rev_2027": 0.622396,
+        "ev_ebitda_2025": 18.752242,
+        "ev_ebitda_2026": 8.738599,
+        "ev_ebitda_2027": 7.225463,
+        "pe_2025": 80.849963,
+        "pe_2026": 23.869821,
+        "pe_2027": 15.76515
       },
       "median": {
         "rev_growth_2025": 0.239123,
-        "rev_growth_2026": 0.315708,
+        "rev_growth_2026": 0.169034,
         "ebitda_margin_2025": 0.06618,
-        "ebitda_margin_2026": 0.062484,
-        "ebitda_margin_2027": 0.06262,
-        "ev_rev_2025": 0.779113,
-        "ev_rev_2026": 0.39203,
-        "ev_rev_2027": 0.353857,
-        "ev_ebitda_2025": 18.615349,
-        "ev_ebitda_2026": 6.274102,
-        "ev_ebitda_2027": 5.650829,
-        "pe_2025": 55.294173,
-        "pe_2026": 104.764247,
-        "pe_2027": 120.839184
+        "ebitda_margin_2026": 0.081281,
+        "ebitda_margin_2027": 0.086139,
+        "ev_rev_2025": 0.780068,
+        "ev_rev_2026": 0.710281,
+        "ev_rev_2027": 0.622396,
+        "ev_ebitda_2025": 18.642951,
+        "ev_ebitda_2026": 8.738599,
+        "ev_ebitda_2027": 7.225463,
+        "pe_2025": 54.802845,
+        "pe_2026": 23.869821,
+        "pe_2027": 15.76515
       }
     },
     "Diversified Engineering and Construction": {
       "mean": {
         "rev_growth_2025": 0.066079,
-        "ebitda_margin_2025": 0.108374,
-        "ev_rev_2025": 0.909769,
-        "ev_ebitda_2025": 9.752616,
-        "pe_2025": 21.760338
+        "rev_growth_2026": 0.266204,
+        "ebitda_margin_2025": 0.102922,
+        "ebitda_margin_2026": 0.119659,
+        "ebitda_margin_2027": 0.121275,
+        "ev_rev_2025": 0.912127,
+        "ev_rev_2026": 49.61684,
+        "ev_rev_2027": 0.635974,
+        "ev_ebitda_2025": 9.76613,
+        "ev_ebitda_2026": 4.845476,
+        "ev_ebitda_2027": 4.616217,
+        "pe_2025": 21.799239,
+        "pe_2026": 722.932717,
+        "pe_2027": 7.306816
       },
       "median": {
         "rev_growth_2025": 0.045982,
-        "ebitda_margin_2025": 0.101236,
-        "ev_rev_2025": 0.894223,
-        "ev_ebitda_2025": 10.018844,
-        "pe_2025": 17.800561
+        "rev_growth_2026": 0.266204,
+        "ebitda_margin_2025": 0.095201,
+        "ebitda_margin_2026": 0.119659,
+        "ebitda_margin_2027": 0.121275,
+        "ev_rev_2025": 0.912525,
+        "ev_rev_2026": 1.107973,
+        "ev_rev_2027": 0.635974,
+        "ev_ebitda_2025": 10.002099,
+        "ev_ebitda_2026": 4.845476,
+        "ev_ebitda_2027": 4.616217,
+        "pe_2025": 17.885665,
+        "pe_2026": 9.662246,
+        "pe_2027": 7.306816
       }
     },
     "Specialty Engineering and Construction": {
       "mean": {
         "rev_growth_2025": 0.140441,
         "ebitda_margin_2025": 0.115122,
-        "ebitda_margin_2026": 0.189315,
-        "ebitda_margin_2027": 0.194278,
-        "ev_rev_2025": 2.07623,
-        "ev_rev_2026": 3.044477,
-        "ev_rev_2027": 2.840418,
-        "ev_ebitda_2025": 16.928634,
-        "ev_ebitda_2026": 16.08153,
-        "ev_ebitda_2027": 14.620351,
-        "pe_2025": 28.489025,
-        "pe_2026": 36.968277,
-        "pe_2027": 27.120895
+        "ebitda_margin_2026": 0.189246,
+        "ebitda_margin_2027": 0.19266,
+        "ev_rev_2025": 2.025953,
+        "ev_rev_2026": 2.976629,
+        "ev_rev_2027": 2.770381,
+        "ev_ebitda_2025": 16.622139,
+        "ev_ebitda_2026": 15.728929,
+        "ev_ebitda_2027": 14.379649,
+        "pe_2025": 28.026547,
+        "pe_2026": 36.74553,
+        "pe_2027": 26.798041
       },
       "median": {
         "rev_growth_2025": 0.128549,
         "ebitda_margin_2025": 0.116849,
-        "ebitda_margin_2026": 0.189315,
-        "ebitda_margin_2027": 0.194278,
-        "ev_rev_2025": 1.87931,
-        "ev_rev_2026": 3.044477,
-        "ev_rev_2027": 2.840418,
-        "ev_ebitda_2025": 15.461706,
-        "ev_ebitda_2026": 16.08153,
-        "ev_ebitda_2027": 14.620351,
-        "pe_2025": 26.86764,
-        "pe_2026": 36.968277,
-        "pe_2027": 27.120895
+        "ebitda_margin_2026": 0.189246,
+        "ebitda_margin_2027": 0.19266,
+        "ev_rev_2025": 1.874998,
+        "ev_rev_2026": 2.976629,
+        "ev_rev_2027": 2.770381,
+        "ev_ebitda_2025": 15.129425,
+        "ev_ebitda_2026": 15.728929,
+        "ev_ebitda_2027": 14.379649,
+        "pe_2025": 26.444217,
+        "pe_2026": 36.74553,
+        "pe_2027": 26.798041
       }
     },
     "Infrastructure Services": {
       "mean": {
         "rev_growth_2025": 0.243821,
-        "rev_growth_2026": 0.168827,
+        "rev_growth_2026": 0.492307,
         "ebitda_margin_2025": 0.124751,
-        "ebitda_margin_2026": 0.035173,
-        "ebitda_margin_2027": 0.038879,
-        "ev_rev_2025": 2.047999,
-        "ev_rev_2026": 0.325356,
-        "ev_rev_2027": 0.328944,
-        "ev_ebitda_2025": 14.519892,
-        "ev_ebitda_2026": 9.250243,
-        "ev_ebitda_2027": 8.460774,
-        "pe_2025": 31.301813,
-        "pe_2026": 15.722951,
-        "pe_2027": 16.632885
+        "ebitda_margin_2026": 0.0361,
+        "ebitda_margin_2027": 0.037795,
+        "ev_rev_2025": 1.957129,
+        "ev_rev_2026": 0.253976,
+        "ev_rev_2027": 0.244518,
+        "ev_ebitda_2025": 14.016286,
+        "ev_ebitda_2026": 7.035251,
+        "ev_ebitda_2027": 6.469545,
+        "pe_2025": 30.177809,
+        "pe_2026": 14.024258,
+        "pe_2027": 13.266418
       },
       "median": {
         "rev_growth_2025": 0.164662,
-        "rev_growth_2026": 0.168827,
+        "rev_growth_2026": 0.492307,
         "ebitda_margin_2025": 0.122678,
-        "ebitda_margin_2026": 0.035173,
-        "ebitda_margin_2027": 0.038879,
-        "ev_rev_2025": 1.915607,
-        "ev_rev_2026": 0.325356,
-        "ev_rev_2027": 0.328944,
-        "ev_ebitda_2025": 15.482545,
-        "ev_ebitda_2026": 9.250243,
-        "ev_ebitda_2027": 8.460774,
-        "pe_2025": 32.003165,
-        "pe_2026": 15.722951,
-        "pe_2027": 16.632885
+        "ebitda_margin_2026": 0.0361,
+        "ebitda_margin_2027": 0.037795,
+        "ev_rev_2025": 1.878746,
+        "ev_rev_2026": 0.253976,
+        "ev_rev_2027": 0.244518,
+        "ev_ebitda_2025": 15.198604,
+        "ev_ebitda_2026": 7.035251,
+        "ev_ebitda_2027": 6.469545,
+        "pe_2025": 30.660132,
+        "pe_2026": 14.024258,
+        "pe_2027": 13.266418
       }
     },
     "Utility Services": {
@@ -1387,93 +1405,87 @@
         "rev_growth_2025": 0.146914,
         "rev_growth_2026": 0.343435,
         "ebitda_margin_2025": 0.084227,
-        "ev_rev_2025": 1.865732,
-        "ev_rev_2026": 0.87423,
-        "ev_rev_2027": 0.748318,
-        "ev_ebitda_2025": 21.674149,
-        "pe_2025": 44.270441,
-        "pe_2026": 25.019991,
-        "pe_2027": 13.314358
+        "ev_rev_2025": 1.804362,
+        "ev_rev_2026": 0.836214,
+        "ev_ebitda_2025": 20.913728,
+        "pe_2025": 42.343692
       },
       "median": {
         "rev_growth_2025": 0.162207,
         "rev_growth_2026": 0.343435,
         "ebitda_margin_2025": 0.078009,
-        "ev_rev_2025": 1.377631,
-        "ev_rev_2026": 0.87423,
-        "ev_rev_2027": 0.748318,
-        "ev_ebitda_2025": 17.604613,
-        "pe_2025": 38.753625,
-        "pe_2026": 25.019991,
-        "pe_2027": 13.314358
+        "ev_rev_2025": 1.321679,
+        "ev_rev_2026": 0.836214,
+        "ev_ebitda_2025": 17.387962,
+        "pe_2025": 36.437299
       }
     },
     "Management Consulting": {
       "mean": {
         "rev_growth_2025": 0.082872,
-        "rev_growth_2026": 0.064731,
+        "rev_growth_2026": 0.054813,
         "ebitda_margin_2025": 0.160752,
-        "ebitda_margin_2026": 0.189653,
-        "ebitda_margin_2027": 0.193508,
-        "ev_rev_2025": 2.391572,
-        "ev_rev_2026": 3.391863,
-        "ev_rev_2027": 3.023093,
-        "ev_ebitda_2025": 14.365492,
-        "ev_ebitda_2026": 10.644412,
-        "ev_ebitda_2027": 10.008436,
-        "pe_2025": 20.877558,
-        "pe_2026": 17.629634,
-        "pe_2027": 16.817598
+        "ebitda_margin_2026": 0.238362,
+        "ebitda_margin_2027": 0.2437,
+        "ev_rev_2025": 2.415222,
+        "ev_rev_2026": 3.251211,
+        "ev_rev_2027": 3.128264,
+        "ev_ebitda_2025": 14.573249,
+        "ev_ebitda_2026": 13.180949,
+        "ev_ebitda_2027": 12.400253,
+        "pe_2025": 21.258741,
+        "pe_2026": 22.313973,
+        "pe_2027": 20.129735
       },
       "median": {
         "rev_growth_2025": 0.076219,
-        "rev_growth_2026": 0.064731,
+        "rev_growth_2026": 0.054813,
         "ebitda_margin_2025": 0.131386,
-        "ebitda_margin_2026": 0.189653,
-        "ebitda_margin_2027": 0.193508,
-        "ev_rev_2025": 2.04912,
-        "ev_rev_2026": 3.391863,
-        "ev_rev_2027": 3.023093,
-        "ev_ebitda_2025": 14.921108,
-        "ev_ebitda_2026": 10.644412,
-        "ev_ebitda_2027": 10.008436,
-        "pe_2025": 21.144632,
-        "pe_2026": 17.629634,
-        "pe_2027": 16.817598
+        "ebitda_margin_2026": 0.238362,
+        "ebitda_margin_2027": 0.2437,
+        "ev_rev_2025": 2.095097,
+        "ev_rev_2026": 3.251211,
+        "ev_rev_2027": 3.128264,
+        "ev_ebitda_2025": 15.14825,
+        "ev_ebitda_2026": 13.180949,
+        "ev_ebitda_2027": 12.400253,
+        "pe_2025": 21.522951,
+        "pe_2026": 22.313973,
+        "pe_2027": 20.129735
       }
     },
     "Overall": {
       "mean": {
         "rev_growth_2025": 0.142725,
-        "rev_growth_2026": 0.223175,
-        "ebitda_margin_2025": 0.108852,
-        "ebitda_margin_2026": 0.119156,
-        "ebitda_margin_2027": 0.122321,
-        "ev_rev_2025": 1.64221,
-        "ev_rev_2026": 1.756292,
-        "ev_rev_2027": 1.580863,
-        "ev_ebitda_2025": 15.371389,
-        "ev_ebitda_2026": 10.562572,
-        "ev_ebitda_2027": 9.685098,
-        "pe_2025": 37.061865,
-        "pe_2026": 37.520848,
-        "pe_2027": 34.673213
+        "rev_growth_2026": 0.230101,
+        "ebitda_margin_2025": 0.107231,
+        "ebitda_margin_2026": 0.146096,
+        "ebitda_margin_2027": 0.149506,
+        "ev_rev_2025": 1.611411,
+        "ev_rev_2026": 16.096626,
+        "ev_rev_2027": 1.59511,
+        "ev_ebitda_2025": 15.094656,
+        "ev_ebitda_2026": 9.650804,
+        "ev_ebitda_2027": 8.872514,
+        "pe_2025": 36.38819,
+        "pe_2026": 286.008213,
+        "pe_2027": 15.814673
       },
       "median": {
         "rev_growth_2025": 0.123617,
-        "rev_growth_2026": 0.242268,
-        "ebitda_margin_2025": 0.102359,
-        "ebitda_margin_2026": 0.125899,
-        "ebitda_margin_2027": 0.128064,
-        "ev_rev_2025": 1.377631,
-        "ev_rev_2026": 1.022245,
-        "ev_rev_2027": 0.866225,
-        "ev_ebitda_2025": 14.984793,
-        "ev_ebitda_2026": 9.947328,
-        "ev_ebitda_2027": 9.234605,
-        "pe_2025": 24.713834,
-        "pe_2026": 25.019991,
-        "pe_2027": 16.725241
+        "rev_growth_2026": 0.217619,
+        "ebitda_margin_2025": 0.101236,
+        "ebitda_margin_2026": 0.150506,
+        "ebitda_margin_2027": 0.154084,
+        "ev_rev_2025": 1.379765,
+        "ev_rev_2026": 1.041357,
+        "ev_rev_2027": 1.068883,
+        "ev_ebitda_2025": 14.99438,
+        "ev_ebitda_2026": 8.738599,
+        "ev_ebitda_2027": 7.225463,
+        "pe_2025": 24.093212,
+        "pe_2026": 20.994367,
+        "pe_2027": 15.76515
       }
     }
   },
@@ -1485,211 +1497,215 @@
       },
       {
         "date": "2025-12-08",
-        "indexed": 101.91
+        "indexed": 101.02
       },
       {
         "date": "2025-12-15",
-        "indexed": 103.57
+        "indexed": 102.67
       },
       {
         "date": "2025-12-22",
-        "indexed": 103.48
+        "indexed": 102.6
       },
       {
         "date": "2025-12-29",
-        "indexed": 104.41
+        "indexed": 103.51
       },
       {
         "date": "2026-01-05",
-        "indexed": 106.41
+        "indexed": 105.44
       },
       {
         "date": "2026-01-12",
-        "indexed": 115.61
+        "indexed": 114.59
       },
       {
         "date": "2026-01-19",
-        "indexed": 113.65
+        "indexed": 112.66
       },
       {
         "date": "2026-01-26",
-        "indexed": 114.55
+        "indexed": 113.55
       },
       {
         "date": "2026-02-02",
-        "indexed": 118.23
+        "indexed": 117.21
       },
       {
         "date": "2026-02-09",
-        "indexed": 120.65
+        "indexed": 119.62
       },
       {
         "date": "2026-02-16",
-        "indexed": 127.61
+        "indexed": 126.5
       },
       {
         "date": "2026-02-23",
-        "indexed": 126.26
+        "indexed": 125.11
       },
       {
         "date": "2026-03-02",
-        "indexed": 121.72
+        "indexed": 120.65
       },
       {
         "date": "2026-03-09",
-        "indexed": 122.73
+        "indexed": 121.65
       },
       {
         "date": "2026-03-16",
-        "indexed": 124.21
+        "indexed": 123.13
       },
       {
         "date": "2026-03-23",
-        "indexed": 132.22
+        "indexed": 131.15
       },
       {
         "date": "2026-03-30",
-        "indexed": 136.41
+        "indexed": 135.25
       },
       {
         "date": "2026-04-06",
-        "indexed": 145.92
+        "indexed": 144.66
       },
       {
         "date": "2026-04-13",
-        "indexed": 147.53
+        "indexed": 146.25
       },
       {
         "date": "2026-04-20",
-        "indexed": 151.27
+        "indexed": 149.99
       },
       {
         "date": "2026-04-27",
-        "indexed": 159.12
+        "indexed": 157.84
       },
       {
         "date": "2026-05-04",
-        "indexed": 159.28
+        "indexed": 157.86
       },
       {
         "date": "2026-05-11",
-        "indexed": 157.76
+        "indexed": 156.38
       },
       {
         "date": "2026-05-18",
-        "indexed": 145.9
+        "indexed": 144.61
       },
       {
         "date": "2026-05-25",
-        "indexed": 146.46
+        "indexed": 145.16
       },
       {
         "date": "2026-06-01",
-        "indexed": 148.15
+        "indexed": 146.84
       },
       {
         "date": "2026-06-08",
-        "indexed": 143.47
+        "indexed": 142.16
       },
       {
         "date": "2026-06-15",
-        "indexed": 153.88
+        "indexed": 152.52
       },
       {
         "date": "2026-06-22",
-        "indexed": 156.18
+        "indexed": 154.84
       },
       {
         "date": "2026-06-29",
-        "indexed": 157.01
+        "indexed": 155.69
       },
       {
         "date": "2026-07-06",
-        "indexed": 147.62
+        "indexed": 146.34
       },
       {
         "date": "2026-07-13",
-        "indexed": 146.53
+        "indexed": 145.28
       },
       {
         "date": "2026-07-20",
-        "indexed": 147.68
+        "indexed": 146.46
       },
       {
         "date": "2026-07-27",
-        "indexed": 142.52
+        "indexed": 141.34
       },
       {
         "date": "2026-08-03",
-        "indexed": 149.72
+        "indexed": 148.56
       },
       {
         "date": "2026-08-10",
-        "indexed": 147.53
+        "indexed": 146.37
       },
       {
         "date": "2026-08-17",
-        "indexed": 138.76
+        "indexed": 137.64
       },
       {
         "date": "2026-08-24",
-        "indexed": 132.19
+        "indexed": 131.09
       },
       {
         "date": "2026-08-31",
-        "indexed": 132.38
+        "indexed": 131.29
       },
       {
         "date": "2026-09-07",
-        "indexed": 130.62
+        "indexed": 129.57
       },
       {
         "date": "2026-09-14",
-        "indexed": 128.73
+        "indexed": 127.73
       },
       {
         "date": "2026-09-21",
-        "indexed": 131.38
+        "indexed": 130.37
       },
       {
         "date": "2026-09-28",
-        "indexed": 138.29
+        "indexed": 137.27
       },
       {
         "date": "2026-10-05",
-        "indexed": 131.73
+        "indexed": 130.76
       },
       {
         "date": "2026-10-12",
-        "indexed": 125.99
+        "indexed": 125.02
       },
       {
         "date": "2026-10-19",
-        "indexed": 121.48
+        "indexed": 120.53
       },
       {
         "date": "2026-10-26",
-        "indexed": 126.21
+        "indexed": 125.23
       },
       {
         "date": "2026-11-02",
-        "indexed": 127.07
+        "indexed": 126.13
       },
       {
         "date": "2026-11-09",
-        "indexed": 130.0
+        "indexed": 129.18
       },
       {
         "date": "2026-11-16",
-        "indexed": 118.86
+        "indexed": 118.11
       },
       {
         "date": "2026-11-23",
-        "indexed": 125.88
+        "indexed": 125.13
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 130.84
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 130.96
       }
     ],
     "Diversified Engineering and Construction": [
@@ -1699,211 +1715,215 @@
       },
       {
         "date": "2025-12-08",
-        "indexed": 99.61
+        "indexed": 99.02
       },
       {
         "date": "2025-12-15",
-        "indexed": 99.03
+        "indexed": 98.41
       },
       {
         "date": "2025-12-22",
-        "indexed": 99.01
+        "indexed": 98.4
       },
       {
         "date": "2025-12-29",
-        "indexed": 99.54
-      },
-      {
-        "date": "2026-01-05",
-        "indexed": 103.25
-      },
-      {
-        "date": "2026-01-12",
-        "indexed": 104.57
-      },
-      {
-        "date": "2026-01-19",
-        "indexed": 103.95
-      },
-      {
-        "date": "2026-01-26",
-        "indexed": 103.22
-      },
-      {
-        "date": "2026-02-02",
-        "indexed": 108.81
-      },
-      {
-        "date": "2026-02-09",
-        "indexed": 104.11
-      },
-      {
-        "date": "2026-02-16",
-        "indexed": 107.87
-      },
-      {
-        "date": "2026-02-23",
-        "indexed": 109.02
-      },
-      {
-        "date": "2026-03-02",
-        "indexed": 101.93
-      },
-      {
-        "date": "2026-03-09",
-        "indexed": 97.78
-      },
-      {
-        "date": "2026-03-16",
-        "indexed": 96.2
-      },
-      {
-        "date": "2026-03-23",
-        "indexed": 96.13
-      },
-      {
-        "date": "2026-03-30",
-        "indexed": 98.88
-      },
-      {
-        "date": "2026-04-06",
-        "indexed": 101.58
-      },
-      {
-        "date": "2026-04-13",
-        "indexed": 103.63
-      },
-      {
-        "date": "2026-04-20",
-        "indexed": 100.39
-      },
-      {
-        "date": "2026-04-27",
-        "indexed": 104.46
-      },
-      {
-        "date": "2026-05-04",
-        "indexed": 103.27
-      },
-      {
-        "date": "2026-05-11",
-        "indexed": 98.42
-      },
-      {
-        "date": "2026-05-18",
-        "indexed": 96.64
-      },
-      {
-        "date": "2026-05-25",
-        "indexed": 98.46
-      },
-      {
-        "date": "2026-06-01",
-        "indexed": 98.91
-      },
-      {
-        "date": "2026-06-08",
-        "indexed": 99.31
-      },
-      {
-        "date": "2026-06-15",
-        "indexed": 99.76
-      },
-      {
-        "date": "2026-06-22",
-        "indexed": 99.19
-      },
-      {
-        "date": "2026-06-29",
         "indexed": 98.93
       },
       {
+        "date": "2026-01-05",
+        "indexed": 102.61
+      },
+      {
+        "date": "2026-01-12",
+        "indexed": 103.87
+      },
+      {
+        "date": "2026-01-19",
+        "indexed": 103.26
+      },
+      {
+        "date": "2026-01-26",
+        "indexed": 102.57
+      },
+      {
+        "date": "2026-02-02",
+        "indexed": 108.09
+      },
+      {
+        "date": "2026-02-09",
+        "indexed": 103.31
+      },
+      {
+        "date": "2026-02-16",
+        "indexed": 107.01
+      },
+      {
+        "date": "2026-02-23",
+        "indexed": 108.11
+      },
+      {
+        "date": "2026-03-02",
+        "indexed": 101.13
+      },
+      {
+        "date": "2026-03-09",
+        "indexed": 97.0
+      },
+      {
+        "date": "2026-03-16",
+        "indexed": 95.4
+      },
+      {
+        "date": "2026-03-23",
+        "indexed": 95.33
+      },
+      {
+        "date": "2026-03-30",
+        "indexed": 98.08
+      },
+      {
+        "date": "2026-04-06",
+        "indexed": 100.73
+      },
+      {
+        "date": "2026-04-13",
+        "indexed": 102.81
+      },
+      {
+        "date": "2026-04-20",
+        "indexed": 99.58
+      },
+      {
+        "date": "2026-04-27",
+        "indexed": 103.68
+      },
+      {
+        "date": "2026-05-04",
+        "indexed": 102.37
+      },
+      {
+        "date": "2026-05-11",
+        "indexed": 97.57
+      },
+      {
+        "date": "2026-05-18",
+        "indexed": 95.91
+      },
+      {
+        "date": "2026-05-25",
+        "indexed": 97.71
+      },
+      {
+        "date": "2026-06-01",
+        "indexed": 98.17
+      },
+      {
+        "date": "2026-06-08",
+        "indexed": 98.59
+      },
+      {
+        "date": "2026-06-15",
+        "indexed": 98.98
+      },
+      {
+        "date": "2026-06-22",
+        "indexed": 98.43
+      },
+      {
+        "date": "2026-06-29",
+        "indexed": 98.15
+      },
+      {
         "date": "2026-07-06",
-        "indexed": 96.09
-      },
-      {
-        "date": "2026-07-13",
-        "indexed": 96.22
-      },
-      {
-        "date": "2026-07-20",
-        "indexed": 99.05
-      },
-      {
-        "date": "2026-07-27",
-        "indexed": 99.28
-      },
-      {
-        "date": "2026-08-03",
-        "indexed": 103.22
-      },
-      {
-        "date": "2026-08-10",
-        "indexed": 100.28
-      },
-      {
-        "date": "2026-08-17",
-        "indexed": 99.6
-      },
-      {
-        "date": "2026-08-24",
-        "indexed": 100.15
-      },
-      {
-        "date": "2026-08-31",
-        "indexed": 99.28
-      },
-      {
-        "date": "2026-09-07",
-        "indexed": 96.59
-      },
-      {
-        "date": "2026-09-14",
         "indexed": 95.38
       },
       {
+        "date": "2026-07-13",
+        "indexed": 95.51
+      },
+      {
+        "date": "2026-07-20",
+        "indexed": 98.4
+      },
+      {
+        "date": "2026-07-27",
+        "indexed": 98.65
+      },
+      {
+        "date": "2026-08-03",
+        "indexed": 102.63
+      },
+      {
+        "date": "2026-08-10",
+        "indexed": 99.68
+      },
+      {
+        "date": "2026-08-17",
+        "indexed": 99.04
+      },
+      {
+        "date": "2026-08-24",
+        "indexed": 99.61
+      },
+      {
+        "date": "2026-08-31",
+        "indexed": 98.72
+      },
+      {
+        "date": "2026-09-07",
+        "indexed": 96.04
+      },
+      {
+        "date": "2026-09-14",
+        "indexed": 94.84
+      },
+      {
         "date": "2026-09-21",
-        "indexed": 93.67
+        "indexed": 93.12
       },
       {
         "date": "2026-09-28",
-        "indexed": 91.93
+        "indexed": 91.35
       },
       {
         "date": "2026-10-05",
-        "indexed": 91.51
+        "indexed": 90.98
       },
       {
         "date": "2026-10-12",
-        "indexed": 91.49
+        "indexed": 90.98
       },
       {
         "date": "2026-10-19",
-        "indexed": 91.67
+        "indexed": 91.19
       },
       {
         "date": "2026-10-26",
-        "indexed": 95.22
+        "indexed": 94.73
       },
       {
         "date": "2026-11-02",
-        "indexed": 95.6
+        "indexed": 95.13
       },
       {
         "date": "2026-11-09",
-        "indexed": 100.83
+        "indexed": 100.29
       },
       {
         "date": "2026-11-16",
-        "indexed": 95.6
+        "indexed": 95.11
       },
       {
         "date": "2026-11-23",
-        "indexed": 99.19
+        "indexed": 98.69
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 103.41
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 103.43
       }
     ],
     "Specialty Engineering and Construction": [
@@ -1913,211 +1933,215 @@
       },
       {
         "date": "2025-12-08",
-        "indexed": 100.33
+        "indexed": 99.34
       },
       {
         "date": "2025-12-15",
-        "indexed": 100.05
+        "indexed": 99.03
       },
       {
         "date": "2025-12-22",
-        "indexed": 101.15
+        "indexed": 100.13
       },
       {
         "date": "2025-12-29",
-        "indexed": 102.28
+        "indexed": 101.24
       },
       {
         "date": "2026-01-05",
-        "indexed": 104.89
+        "indexed": 103.81
       },
       {
         "date": "2026-01-12",
-        "indexed": 111.48
+        "indexed": 110.38
       },
       {
         "date": "2026-01-19",
-        "indexed": 111.55
+        "indexed": 110.41
       },
       {
         "date": "2026-01-26",
-        "indexed": 112.11
+        "indexed": 110.98
       },
       {
         "date": "2026-02-02",
-        "indexed": 118.66
+        "indexed": 117.51
       },
       {
         "date": "2026-02-09",
-        "indexed": 116.68
+        "indexed": 115.58
       },
       {
         "date": "2026-02-16",
-        "indexed": 120.26
+        "indexed": 119.12
       },
       {
         "date": "2026-02-23",
-        "indexed": 116.44
+        "indexed": 115.32
       },
       {
         "date": "2026-03-02",
-        "indexed": 106.86
+        "indexed": 105.89
       },
       {
         "date": "2026-03-09",
-        "indexed": 105.74
+        "indexed": 104.8
       },
       {
         "date": "2026-03-16",
-        "indexed": 103.79
+        "indexed": 102.88
       },
       {
         "date": "2026-03-23",
-        "indexed": 104.19
+        "indexed": 103.26
       },
       {
         "date": "2026-03-30",
-        "indexed": 107.69
+        "indexed": 106.74
       },
       {
         "date": "2026-04-06",
-        "indexed": 114.86
+        "indexed": 113.83
       },
       {
         "date": "2026-04-13",
-        "indexed": 117.66
+        "indexed": 116.62
       },
       {
         "date": "2026-04-20",
-        "indexed": 118.86
+        "indexed": 117.94
       },
       {
         "date": "2026-04-27",
-        "indexed": 123.42
+        "indexed": 122.49
       },
       {
         "date": "2026-05-04",
-        "indexed": 123.77
+        "indexed": 122.84
       },
       {
         "date": "2026-05-11",
-        "indexed": 119.04
+        "indexed": 118.22
       },
       {
         "date": "2026-05-18",
-        "indexed": 114.74
+        "indexed": 113.88
       },
       {
         "date": "2026-05-25",
-        "indexed": 118.8
+        "indexed": 117.95
       },
       {
         "date": "2026-06-01",
-        "indexed": 115.18
+        "indexed": 114.4
       },
       {
         "date": "2026-06-08",
-        "indexed": 115.8
+        "indexed": 115.03
       },
       {
         "date": "2026-06-15",
-        "indexed": 117.28
+        "indexed": 116.44
       },
       {
         "date": "2026-06-22",
-        "indexed": 116.11
+        "indexed": 115.32
       },
       {
         "date": "2026-06-29",
-        "indexed": 112.73
+        "indexed": 111.87
       },
       {
         "date": "2026-07-06",
-        "indexed": 111.78
+        "indexed": 110.98
       },
       {
         "date": "2026-07-13",
-        "indexed": 109.47
+        "indexed": 108.66
       },
       {
         "date": "2026-07-20",
-        "indexed": 109.95
+        "indexed": 109.16
       },
       {
         "date": "2026-07-27",
-        "indexed": 111.35
+        "indexed": 110.56
       },
       {
         "date": "2026-08-03",
-        "indexed": 113.98
+        "indexed": 113.18
       },
       {
         "date": "2026-08-10",
-        "indexed": 116.69
+        "indexed": 115.94
       },
       {
         "date": "2026-08-17",
-        "indexed": 111.5
+        "indexed": 110.76
       },
       {
         "date": "2026-08-24",
-        "indexed": 104.73
+        "indexed": 103.9
       },
       {
         "date": "2026-08-31",
-        "indexed": 106.01
+        "indexed": 105.21
       },
       {
         "date": "2026-09-07",
-        "indexed": 107.11
+        "indexed": 106.38
       },
       {
         "date": "2026-09-14",
-        "indexed": 101.04
+        "indexed": 100.48
       },
       {
         "date": "2026-09-21",
-        "indexed": 99.82
+        "indexed": 99.28
       },
       {
         "date": "2026-09-28",
-        "indexed": 100.69
+        "indexed": 100.15
       },
       {
         "date": "2026-10-05",
-        "indexed": 99.9
+        "indexed": 99.36
       },
       {
         "date": "2026-10-12",
-        "indexed": 93.6
+        "indexed": 93.05
       },
       {
         "date": "2026-10-19",
-        "indexed": 87.74
+        "indexed": 87.2
       },
       {
         "date": "2026-10-26",
-        "indexed": 91.42
+        "indexed": 90.86
       },
       {
         "date": "2026-11-02",
-        "indexed": 85.92
+        "indexed": 85.33
       },
       {
         "date": "2026-11-09",
-        "indexed": 88.97
+        "indexed": 88.4
       },
       {
         "date": "2026-11-16",
-        "indexed": 83.8
+        "indexed": 83.23
       },
       {
         "date": "2026-11-23",
-        "indexed": 86.37
+        "indexed": 85.8
       },
       {
         "date": "2026-11-30",
-        "indexed": 91.58
+        "indexed": 89.46
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 89.33
       }
     ],
     "Infrastructure Services": [
@@ -2127,211 +2151,215 @@
       },
       {
         "date": "2025-12-08",
-        "indexed": 102.62
+        "indexed": 102.56
       },
       {
         "date": "2025-12-15",
-        "indexed": 102.41
+        "indexed": 102.35
       },
       {
         "date": "2025-12-22",
-        "indexed": 104.72
+        "indexed": 104.67
       },
       {
         "date": "2025-12-29",
-        "indexed": 104.48
+        "indexed": 104.43
       },
       {
         "date": "2026-01-05",
-        "indexed": 105.15
+        "indexed": 105.1
       },
       {
         "date": "2026-01-12",
-        "indexed": 108.84
+        "indexed": 108.78
       },
       {
         "date": "2026-01-19",
-        "indexed": 106.84
+        "indexed": 106.78
       },
       {
         "date": "2026-01-26",
-        "indexed": 107.39
+        "indexed": 107.34
       },
       {
         "date": "2026-02-02",
-        "indexed": 118.14
+        "indexed": 118.08
       },
       {
         "date": "2026-02-09",
-        "indexed": 123.58
+        "indexed": 123.53
       },
       {
         "date": "2026-02-16",
-        "indexed": 124.36
+        "indexed": 124.3
       },
       {
         "date": "2026-02-23",
-        "indexed": 123.52
+        "indexed": 123.46
       },
       {
         "date": "2026-03-02",
-        "indexed": 112.67
+        "indexed": 112.62
       },
       {
         "date": "2026-03-09",
-        "indexed": 112.89
+        "indexed": 112.83
       },
       {
         "date": "2026-03-16",
-        "indexed": 109.58
+        "indexed": 109.53
       },
       {
         "date": "2026-03-23",
-        "indexed": 112.51
+        "indexed": 112.45
       },
       {
         "date": "2026-03-30",
-        "indexed": 113.4
+        "indexed": 113.34
       },
       {
         "date": "2026-04-06",
-        "indexed": 121.72
+        "indexed": 121.66
       },
       {
         "date": "2026-04-13",
-        "indexed": 124.37
+        "indexed": 124.3
       },
       {
         "date": "2026-04-20",
-        "indexed": 124.47
+        "indexed": 124.41
       },
       {
         "date": "2026-04-27",
-        "indexed": 132.72
+        "indexed": 132.66
       },
       {
         "date": "2026-05-04",
-        "indexed": 162.37
+        "indexed": 162.3
       },
       {
         "date": "2026-05-11",
-        "indexed": 154.49
+        "indexed": 154.43
       },
       {
         "date": "2026-05-18",
-        "indexed": 141.98
+        "indexed": 141.93
       },
       {
         "date": "2026-05-25",
-        "indexed": 154.34
+        "indexed": 154.28
       },
       {
         "date": "2026-06-01",
-        "indexed": 156.19
+        "indexed": 156.12
       },
       {
         "date": "2026-06-08",
-        "indexed": 155.95
+        "indexed": 155.89
       },
       {
         "date": "2026-06-15",
-        "indexed": 160.89
+        "indexed": 160.82
       },
       {
         "date": "2026-06-22",
-        "indexed": 159.86
+        "indexed": 159.79
       },
       {
         "date": "2026-06-29",
-        "indexed": 145.72
+        "indexed": 145.66
       },
       {
         "date": "2026-07-06",
-        "indexed": 133.94
+        "indexed": 133.88
       },
       {
         "date": "2026-07-13",
-        "indexed": 133.87
+        "indexed": 133.81
       },
       {
         "date": "2026-07-20",
-        "indexed": 135.85
+        "indexed": 135.78
       },
       {
         "date": "2026-07-27",
-        "indexed": 129.54
+        "indexed": 129.47
       },
       {
         "date": "2026-08-03",
-        "indexed": 132.05
+        "indexed": 131.98
       },
       {
         "date": "2026-08-10",
-        "indexed": 135.69
+        "indexed": 135.62
       },
       {
         "date": "2026-08-17",
-        "indexed": 126.96
+        "indexed": 126.9
       },
       {
         "date": "2026-08-24",
-        "indexed": 122.6
+        "indexed": 122.54
       },
       {
         "date": "2026-08-31",
-        "indexed": 121.43
+        "indexed": 121.36
       },
       {
         "date": "2026-09-07",
-        "indexed": 121.47
+        "indexed": 121.4
       },
       {
         "date": "2026-09-14",
-        "indexed": 122.13
+        "indexed": 122.06
       },
       {
         "date": "2026-09-21",
-        "indexed": 121.9
+        "indexed": 121.83
       },
       {
         "date": "2026-09-28",
-        "indexed": 124.13
+        "indexed": 124.06
       },
       {
         "date": "2026-10-05",
-        "indexed": 117.62
+        "indexed": 117.56
       },
       {
         "date": "2026-10-12",
-        "indexed": 107.9
+        "indexed": 107.83
       },
       {
         "date": "2026-10-19",
-        "indexed": 101.43
+        "indexed": 101.36
       },
       {
         "date": "2026-10-26",
-        "indexed": 107.41
+        "indexed": 107.35
       },
       {
         "date": "2026-11-02",
-        "indexed": 96.28
+        "indexed": 96.21
       },
       {
         "date": "2026-11-09",
-        "indexed": 102.39
+        "indexed": 102.32
       },
       {
         "date": "2026-11-16",
-        "indexed": 92.08
+        "indexed": 92.02
       },
       {
         "date": "2026-11-23",
-        "indexed": 99.96
+        "indexed": 99.89
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 105.13
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 105.18
       }
     ],
     "Utility Services": [
@@ -2545,7 +2573,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 99.86
+        "indexed": 95.38
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 95.38
       }
     ],
     "Management Consulting": [
@@ -2759,7 +2791,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 106.27
+        "indexed": 108.63
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 108.63
       }
     ],
     "S&P 500": [
@@ -2973,437 +3009,441 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 107.8
+        "indexed": 106.21
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 106.21
       }
     ]
   },
   "price_history": {
     "ACS": [
       {
-        "date": "2025-12-01",
+        "date": "2025-12-08",
         "indexed": 100.0
       },
       {
-        "date": "2025-12-08",
-        "indexed": 104.25
-      },
-      {
         "date": "2025-12-15",
-        "indexed": 104.56
+        "indexed": 100.3
       },
       {
         "date": "2025-12-22",
-        "indexed": 103.69
+        "indexed": 99.47
       },
       {
         "date": "2025-12-29",
-        "indexed": 105.42
+        "indexed": 101.12
       },
       {
         "date": "2026-01-05",
-        "indexed": 112.87
+        "indexed": 108.27
       },
       {
         "date": "2026-01-12",
-        "indexed": 118.9
+        "indexed": 114.06
       },
       {
         "date": "2026-01-19",
-        "indexed": 116.7
+        "indexed": 111.95
       },
       {
         "date": "2026-01-26",
-        "indexed": 117.14
+        "indexed": 112.36
       },
       {
         "date": "2026-02-02",
-        "indexed": 119.92
+        "indexed": 115.03
       },
       {
         "date": "2026-02-09",
-        "indexed": 121.65
+        "indexed": 116.69
       },
       {
         "date": "2026-02-16",
-        "indexed": 131.18
+        "indexed": 125.84
       },
       {
         "date": "2026-02-23",
-        "indexed": 135.64
+        "indexed": 130.11
       },
       {
         "date": "2026-03-02",
-        "indexed": 127.1
+        "indexed": 121.92
       },
       {
         "date": "2026-03-09",
-        "indexed": 127.84
+        "indexed": 122.63
       },
       {
         "date": "2026-03-16",
-        "indexed": 127.59
+        "indexed": 122.39
       },
       {
         "date": "2026-03-23",
-        "indexed": 126.85
+        "indexed": 121.68
       },
       {
         "date": "2026-03-30",
-        "indexed": 137.49
+        "indexed": 131.89
       },
       {
         "date": "2026-04-06",
-        "indexed": 148.51
+        "indexed": 142.46
       },
       {
         "date": "2026-04-13",
-        "indexed": 151.73
+        "indexed": 145.54
       },
       {
         "date": "2026-04-20",
-        "indexed": 151.35
+        "indexed": 145.19
       },
       {
         "date": "2026-04-27",
-        "indexed": 151.73
+        "indexed": 145.54
       },
       {
         "date": "2026-05-04",
-        "indexed": 169.79
+        "indexed": 162.87
       },
       {
         "date": "2026-05-11",
-        "indexed": 164.84
+        "indexed": 158.13
       },
       {
         "date": "2026-05-18",
-        "indexed": 152.96
+        "indexed": 146.73
       },
       {
         "date": "2026-05-25",
-        "indexed": 153.83
+        "indexed": 147.56
       },
       {
         "date": "2026-06-01",
-        "indexed": 155.81
+        "indexed": 149.46
       },
       {
         "date": "2026-06-08",
-        "indexed": 155.31
+        "indexed": 148.98
       },
       {
         "date": "2026-06-15",
-        "indexed": 161.5
+        "indexed": 154.92
       },
       {
         "date": "2026-06-22",
-        "indexed": 158.28
+        "indexed": 151.83
       },
       {
         "date": "2026-06-29",
-        "indexed": 156.36
+        "indexed": 149.99
       },
       {
         "date": "2026-07-06",
-        "indexed": 150.71
+        "indexed": 144.56
       },
       {
         "date": "2026-07-13",
-        "indexed": 147.82
+        "indexed": 141.79
       },
       {
         "date": "2026-07-20",
-        "indexed": 144.05
+        "indexed": 138.18
       },
       {
         "date": "2026-07-27",
-        "indexed": 138.52
+        "indexed": 132.88
       },
       {
         "date": "2026-08-03",
-        "indexed": 136.89
+        "indexed": 131.31
       },
       {
         "date": "2026-08-10",
-        "indexed": 137.52
+        "indexed": 131.92
       },
       {
         "date": "2026-08-17",
-        "indexed": 131.87
+        "indexed": 126.49
       },
       {
         "date": "2026-08-24",
-        "indexed": 129.86
+        "indexed": 124.57
       },
       {
         "date": "2026-08-31",
-        "indexed": 128.23
+        "indexed": 123.0
       },
       {
         "date": "2026-09-07",
-        "indexed": 123.39
+        "indexed": 118.36
       },
       {
         "date": "2026-09-14",
-        "indexed": 117.3
+        "indexed": 112.52
       },
       {
         "date": "2026-09-21",
-        "indexed": 117.55
+        "indexed": 112.76
       },
       {
         "date": "2026-09-28",
-        "indexed": 119.31
+        "indexed": 114.45
       },
       {
         "date": "2026-10-05",
-        "indexed": 114.1
+        "indexed": 109.45
       },
       {
         "date": "2026-10-12",
-        "indexed": 113.03
+        "indexed": 108.42
       },
       {
         "date": "2026-10-19",
-        "indexed": 109.95
+        "indexed": 105.47
       },
       {
         "date": "2026-10-26",
-        "indexed": 113.85
+        "indexed": 109.21
       },
       {
         "date": "2026-11-02",
-        "indexed": 109.26
+        "indexed": 104.81
       },
       {
         "date": "2026-11-09",
-        "indexed": 114.35
+        "indexed": 109.69
       },
       {
         "date": "2026-11-16",
-        "indexed": 103.99
+        "indexed": 99.75
       },
       {
         "date": "2026-11-23",
-        "indexed": 104.05
+        "indexed": 99.81
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 102.76
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 102.16
       }
     ],
     "SKA.B": [
       {
-        "date": "2025-12-01",
+        "date": "2025-12-08",
         "indexed": 100.0
       },
       {
-        "date": "2025-12-08",
-        "indexed": 100.2
-      },
-      {
         "date": "2025-12-15",
-        "indexed": 100.89
+        "indexed": 100.68
       },
       {
         "date": "2025-12-22",
-        "indexed": 101.45
+        "indexed": 101.25
       },
       {
         "date": "2025-12-29",
-        "indexed": 104.04
+        "indexed": 103.83
       },
       {
         "date": "2026-01-05",
-        "indexed": 108.15
+        "indexed": 107.93
       },
       {
         "date": "2026-01-12",
-        "indexed": 111.95
+        "indexed": 111.72
       },
       {
         "date": "2026-01-19",
-        "indexed": 108.96
+        "indexed": 108.74
       },
       {
         "date": "2026-01-26",
-        "indexed": 109.32
+        "indexed": 109.1
       },
       {
         "date": "2026-02-02",
-        "indexed": 109.85
+        "indexed": 109.63
       },
       {
         "date": "2026-02-09",
-        "indexed": 107.1
+        "indexed": 106.89
       },
       {
         "date": "2026-02-16",
-        "indexed": 111.74
+        "indexed": 111.52
       },
       {
         "date": "2026-02-23",
-        "indexed": 112.19
+        "indexed": 111.96
       },
       {
         "date": "2026-03-02",
-        "indexed": 105.53
+        "indexed": 105.32
       },
       {
         "date": "2026-03-09",
-        "indexed": 103.71
+        "indexed": 103.5
       },
       {
         "date": "2026-03-16",
-        "indexed": 97.9
+        "indexed": 97.7
       },
       {
         "date": "2026-03-23",
-        "indexed": 99.31
+        "indexed": 99.11
       },
       {
         "date": "2026-03-30",
-        "indexed": 102.28
+        "indexed": 102.07
       },
       {
         "date": "2026-04-06",
-        "indexed": 109.33
+        "indexed": 109.11
       },
       {
         "date": "2026-04-13",
-        "indexed": 112.45
+        "indexed": 112.22
       },
       {
         "date": "2026-04-20",
-        "indexed": 107.11
+        "indexed": 106.89
       },
       {
         "date": "2026-04-27",
-        "indexed": 105.74
+        "indexed": 105.53
       },
       {
         "date": "2026-05-04",
-        "indexed": 107.19
-      },
-      {
-        "date": "2026-05-11",
-        "indexed": 103.9
-      },
-      {
-        "date": "2026-05-18",
-        "indexed": 105.95
-      },
-      {
-        "date": "2026-05-25",
         "indexed": 106.98
       },
       {
+        "date": "2026-05-11",
+        "indexed": 103.69
+      },
+      {
+        "date": "2026-05-18",
+        "indexed": 105.74
+      },
+      {
+        "date": "2026-05-25",
+        "indexed": 106.76
+      },
+      {
         "date": "2026-06-01",
-        "indexed": 104.76
+        "indexed": 104.55
       },
       {
         "date": "2026-06-08",
-        "indexed": 102.62
+        "indexed": 102.41
       },
       {
         "date": "2026-06-15",
-        "indexed": 108.47
+        "indexed": 108.26
       },
       {
         "date": "2026-06-22",
-        "indexed": 110.57
+        "indexed": 110.34
       },
       {
         "date": "2026-06-29",
-        "indexed": 114.33
+        "indexed": 114.1
       },
       {
         "date": "2026-07-06",
-        "indexed": 108.35
+        "indexed": 108.13
       },
       {
         "date": "2026-07-13",
-        "indexed": 108.99
+        "indexed": 108.77
       },
       {
         "date": "2026-07-20",
-        "indexed": 112.96
+        "indexed": 112.73
       },
       {
         "date": "2026-07-27",
-        "indexed": 113.94
+        "indexed": 113.71
       },
       {
         "date": "2026-08-03",
-        "indexed": 115.48
+        "indexed": 115.25
       },
       {
         "date": "2026-08-10",
-        "indexed": 114.07
+        "indexed": 113.84
       },
       {
         "date": "2026-08-17",
-        "indexed": 115.78
+        "indexed": 115.55
       },
       {
         "date": "2026-08-24",
-        "indexed": 117.66
+        "indexed": 117.42
       },
       {
         "date": "2026-08-31",
-        "indexed": 116.16
+        "indexed": 115.93
       },
       {
         "date": "2026-09-07",
-        "indexed": 113.73
+        "indexed": 113.5
       },
       {
         "date": "2026-09-14",
-        "indexed": 115.31
+        "indexed": 115.08
       },
       {
         "date": "2026-09-21",
-        "indexed": 119.88
+        "indexed": 119.64
       },
       {
         "date": "2026-09-28",
-        "indexed": 118.94
+        "indexed": 118.7
       },
       {
         "date": "2026-10-05",
-        "indexed": 112.7
+        "indexed": 112.48
       },
       {
         "date": "2026-10-12",
-        "indexed": 115.1
+        "indexed": 114.86
       },
       {
         "date": "2026-10-19",
-        "indexed": 115.65
+        "indexed": 115.42
       },
       {
         "date": "2026-10-26",
-        "indexed": 120.65
+        "indexed": 120.41
       },
       {
         "date": "2026-11-02",
-        "indexed": 123.26
+        "indexed": 123.01
       },
       {
         "date": "2026-11-09",
-        "indexed": 130.73
+        "indexed": 130.47
       },
       {
         "date": "2026-11-16",
-        "indexed": 125.52
+        "indexed": 125.27
       },
       {
         "date": "2026-11-23",
-        "indexed": 130.86
+        "indexed": 130.6
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 136.14
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 137.46
       }
     ],
     "AGX": [
@@ -3617,7 +3657,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 101.28
+        "indexed": 100.79
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 100.79
       }
     ],
     "TPC": [
@@ -3831,7 +3875,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 144.99
+        "indexed": 145.46
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 145.46
       }
     ],
     "ARE": [
@@ -4045,7 +4093,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 206.19
+        "indexed": 199.91
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 199.91
       }
     ],
     "BWMN": [
@@ -4064,648 +4116,652 @@
       {
         "date": "2026-11-30",
         "indexed": 100.0
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 100.0
       }
     ],
     "DG": [
       {
-        "date": "2025-12-01",
+        "date": "2025-12-08",
         "indexed": 100.0
       },
       {
-        "date": "2025-12-08",
-        "indexed": 98.92
-      },
-      {
         "date": "2025-12-15",
-        "indexed": 99.34
+        "indexed": 100.42
       },
       {
         "date": "2025-12-22",
-        "indexed": 99.21
+        "indexed": 100.29
       },
       {
         "date": "2025-12-29",
-        "indexed": 100.46
+        "indexed": 101.55
       },
       {
         "date": "2026-01-05",
-        "indexed": 100.33
+        "indexed": 101.42
       },
       {
         "date": "2026-01-12",
-        "indexed": 97.39
+        "indexed": 98.45
       },
       {
         "date": "2026-01-19",
-        "indexed": 97.47
+        "indexed": 98.53
       },
       {
         "date": "2026-01-26",
-        "indexed": 100.46
+        "indexed": 101.55
       },
       {
         "date": "2026-02-02",
-        "indexed": 111.28
+        "indexed": 112.49
       },
       {
         "date": "2026-02-09",
-        "indexed": 112.19
+        "indexed": 113.41
       },
       {
         "date": "2026-02-16",
-        "indexed": 116.17
+        "indexed": 117.44
       },
       {
         "date": "2026-02-23",
-        "indexed": 116.71
+        "indexed": 117.98
       },
       {
         "date": "2026-03-02",
-        "indexed": 106.97
+        "indexed": 108.13
       },
       {
         "date": "2026-03-09",
-        "indexed": 107.26
+        "indexed": 108.42
       },
       {
         "date": "2026-03-16",
-        "indexed": 102.78
+        "indexed": 103.9
       },
       {
         "date": "2026-03-23",
-        "indexed": 104.56
+        "indexed": 105.7
       },
       {
         "date": "2026-03-30",
-        "indexed": 109.12
+        "indexed": 110.31
       },
       {
         "date": "2026-04-06",
-        "indexed": 112.48
+        "indexed": 113.7
       },
       {
         "date": "2026-04-13",
-        "indexed": 114.01
+        "indexed": 115.26
       },
       {
         "date": "2026-04-20",
-        "indexed": 108.95
+        "indexed": 110.14
       },
       {
         "date": "2026-04-27",
-        "indexed": 109.72
+        "indexed": 110.91
       },
       {
         "date": "2026-05-04",
-        "indexed": 109.97
+        "indexed": 111.17
       },
       {
         "date": "2026-05-11",
-        "indexed": 106.43
+        "indexed": 107.59
       },
       {
         "date": "2026-05-18",
-        "indexed": 103.91
+        "indexed": 105.04
       },
       {
         "date": "2026-05-25",
-        "indexed": 106.77
+        "indexed": 107.94
       },
       {
         "date": "2026-06-01",
-        "indexed": 106.09
+        "indexed": 107.25
       },
       {
         "date": "2026-06-08",
-        "indexed": 107.5
+        "indexed": 108.67
       },
       {
         "date": "2026-06-15",
-        "indexed": 110.7
+        "indexed": 111.91
       },
       {
         "date": "2026-06-22",
-        "indexed": 111.08
+        "indexed": 112.3
       },
       {
         "date": "2026-06-29",
-        "indexed": 109.21
+        "indexed": 110.4
       },
       {
         "date": "2026-07-06",
-        "indexed": 101.61
+        "indexed": 102.71
       },
       {
         "date": "2026-07-13",
-        "indexed": 100.71
+        "indexed": 101.81
       },
       {
         "date": "2026-07-20",
-        "indexed": 101.05
+        "indexed": 102.15
       },
       {
         "date": "2026-07-27",
-        "indexed": 104.64
+        "indexed": 105.78
       },
       {
         "date": "2026-08-03",
-        "indexed": 107.03
+        "indexed": 108.2
       },
       {
         "date": "2026-08-10",
-        "indexed": 103.19
+        "indexed": 104.31
       },
       {
         "date": "2026-08-17",
-        "indexed": 101.86
+        "indexed": 102.97
       },
       {
         "date": "2026-08-24",
-        "indexed": 97.64
+        "indexed": 98.7
       },
       {
         "date": "2026-08-31",
-        "indexed": 97.3
+        "indexed": 98.36
       },
       {
         "date": "2026-09-07",
-        "indexed": 95.16
+        "indexed": 96.2
       },
       {
         "date": "2026-09-14",
-        "indexed": 94.61
+        "indexed": 95.64
       },
       {
         "date": "2026-09-21",
-        "indexed": 95.03
+        "indexed": 96.07
       },
       {
         "date": "2026-09-28",
-        "indexed": 91.19
+        "indexed": 92.18
       },
       {
         "date": "2026-10-05",
-        "indexed": 91.4
+        "indexed": 92.4
       },
       {
         "date": "2026-10-12",
-        "indexed": 93.21
+        "indexed": 94.23
       },
       {
         "date": "2026-10-19",
-        "indexed": 91.83
+        "indexed": 92.83
       },
       {
         "date": "2026-10-26",
-        "indexed": 93.68
+        "indexed": 94.71
       },
       {
         "date": "2026-11-02",
-        "indexed": 96.27
+        "indexed": 97.32
       },
       {
         "date": "2026-11-09",
-        "indexed": 99.64
+        "indexed": 100.72
       },
       {
         "date": "2026-11-16",
-        "indexed": 95.76
+        "indexed": 96.8
       },
       {
         "date": "2026-11-23",
-        "indexed": 99.55
+        "indexed": 100.64
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 102.69
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 103.25
       }
     ],
     "HOT": [
       {
-        "date": "2025-12-01",
+        "date": "2025-12-08",
         "indexed": 100.0
       },
       {
-        "date": "2025-12-08",
-        "indexed": 104.07
-      },
-      {
         "date": "2025-12-15",
-        "indexed": 107.05
+        "indexed": 102.87
       },
       {
         "date": "2025-12-22",
-        "indexed": 105.21
+        "indexed": 101.1
       },
       {
         "date": "2025-12-29",
-        "indexed": 107.5
+        "indexed": 103.3
       },
       {
         "date": "2026-01-05",
-        "indexed": 112.52
+        "indexed": 108.12
       },
       {
         "date": "2026-01-12",
-        "indexed": 118.49
+        "indexed": 113.86
       },
       {
         "date": "2026-01-19",
-        "indexed": 115.76
+        "indexed": 111.23
       },
       {
         "date": "2026-01-26",
-        "indexed": 112.71
+        "indexed": 108.3
       },
       {
         "date": "2026-02-02",
-        "indexed": 116.14
+        "indexed": 111.6
       },
       {
         "date": "2026-02-09",
-        "indexed": 117.66
+        "indexed": 113.06
       },
       {
         "date": "2026-02-16",
-        "indexed": 128.53
+        "indexed": 123.5
       },
       {
         "date": "2026-02-23",
-        "indexed": 131.07
+        "indexed": 125.95
       },
       {
         "date": "2026-03-02",
-        "indexed": 119.31
+        "indexed": 114.65
       },
       {
         "date": "2026-03-09",
-        "indexed": 120.78
+        "indexed": 116.06
       },
       {
         "date": "2026-03-16",
-        "indexed": 123.19
+        "indexed": 118.38
       },
       {
         "date": "2026-03-23",
-        "indexed": 119.89
+        "indexed": 115.2
       },
       {
         "date": "2026-03-30",
-        "indexed": 129.03
+        "indexed": 123.99
       },
       {
         "date": "2026-04-06",
-        "indexed": 143.65
+        "indexed": 138.03
       },
       {
         "date": "2026-04-13",
-        "indexed": 147.71
+        "indexed": 141.94
       },
       {
         "date": "2026-04-20",
-        "indexed": 145.81
+        "indexed": 140.11
       },
       {
         "date": "2026-04-27",
-        "indexed": 147.4
+        "indexed": 141.64
       },
       {
         "date": "2026-05-04",
-        "indexed": 177.0
+        "indexed": 170.08
       },
       {
         "date": "2026-05-11",
-        "indexed": 165.87
+        "indexed": 159.39
       },
       {
         "date": "2026-05-18",
-        "indexed": 151.27
+        "indexed": 145.36
       },
       {
         "date": "2026-05-25",
-        "indexed": 156.88
+        "indexed": 150.75
       },
       {
         "date": "2026-06-01",
-        "indexed": 159.91
+        "indexed": 153.66
       },
       {
         "date": "2026-06-08",
-        "indexed": 156.49
+        "indexed": 150.38
       },
       {
         "date": "2026-06-15",
-        "indexed": 164.75
+        "indexed": 158.31
       },
       {
         "date": "2026-06-22",
-        "indexed": 160.49
+        "indexed": 154.22
       },
       {
         "date": "2026-06-29",
-        "indexed": 161.2
+        "indexed": 154.9
       },
       {
         "date": "2026-07-06",
-        "indexed": 146.76
+        "indexed": 141.02
       },
       {
         "date": "2026-07-13",
-        "indexed": 146.88
+        "indexed": 141.15
       },
       {
         "date": "2026-07-20",
-        "indexed": 144.24
+        "indexed": 138.61
       },
       {
         "date": "2026-07-27",
-        "indexed": 142.89
+        "indexed": 137.3
       },
       {
         "date": "2026-08-03",
-        "indexed": 145.85
+        "indexed": 140.15
       },
       {
         "date": "2026-08-10",
-        "indexed": 142.82
+        "indexed": 137.24
       },
       {
         "date": "2026-08-17",
-        "indexed": 137.86
+        "indexed": 132.47
       },
       {
         "date": "2026-08-24",
-        "indexed": 137.47
+        "indexed": 132.1
       },
       {
         "date": "2026-08-31",
-        "indexed": 137.34
+        "indexed": 131.98
       },
       {
         "date": "2026-09-07",
-        "indexed": 134.18
+        "indexed": 128.94
       },
       {
         "date": "2026-09-14",
-        "indexed": 127.48
+        "indexed": 122.5
       },
       {
         "date": "2026-09-21",
-        "indexed": 128.06
+        "indexed": 123.05
       },
       {
         "date": "2026-09-28",
-        "indexed": 131.35
+        "indexed": 126.21
       },
       {
         "date": "2026-10-05",
-        "indexed": 125.67
+        "indexed": 120.76
       },
       {
         "date": "2026-10-12",
-        "indexed": 120.13
+        "indexed": 115.43
       },
       {
         "date": "2026-10-19",
-        "indexed": 115.1
+        "indexed": 110.6
       },
       {
         "date": "2026-10-26",
-        "indexed": 120.51
+        "indexed": 115.8
       },
       {
         "date": "2026-11-02",
-        "indexed": 117.87
+        "indexed": 113.26
       },
       {
         "date": "2026-11-09",
-        "indexed": 120.71
+        "indexed": 115.99
       },
       {
         "date": "2026-11-16",
-        "indexed": 108.97
+        "indexed": 104.71
       },
       {
         "date": "2026-11-23",
-        "indexed": 110.07
+        "indexed": 105.77
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 108.49
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 107.81
       }
     ],
     "EN": [
       {
-        "date": "2025-12-01",
+        "date": "2025-12-08",
         "indexed": 100.0
       },
       {
-        "date": "2025-12-08",
-        "indexed": 99.95
-      },
-      {
         "date": "2025-12-15",
-        "indexed": 103.22
+        "indexed": 103.27
       },
       {
         "date": "2025-12-22",
-        "indexed": 102.62
+        "indexed": 102.67
       },
       {
         "date": "2025-12-29",
-        "indexed": 104.7
-      },
-      {
-        "date": "2026-01-05",
-        "indexed": 104.86
-      },
-      {
-        "date": "2026-01-12",
-        "indexed": 104.98
-      },
-      {
-        "date": "2026-01-19",
-        "indexed": 103.06
-      },
-      {
-        "date": "2026-01-26",
-        "indexed": 105.65
-      },
-      {
-        "date": "2026-02-02",
-        "indexed": 111.77
-      },
-      {
-        "date": "2026-02-09",
-        "indexed": 113.67
-      },
-      {
-        "date": "2026-02-16",
-        "indexed": 118.69
-      },
-      {
-        "date": "2026-02-23",
-        "indexed": 122.03
-      },
-      {
-        "date": "2026-03-02",
-        "indexed": 113.27
-      },
-      {
-        "date": "2026-03-09",
-        "indexed": 115.38
-      },
-      {
-        "date": "2026-03-16",
-        "indexed": 113.0
-      },
-      {
-        "date": "2026-03-23",
-        "indexed": 113.32
-      },
-      {
-        "date": "2026-03-30",
-        "indexed": 116.61
-      },
-      {
-        "date": "2026-04-06",
-        "indexed": 121.7
-      },
-      {
-        "date": "2026-04-13",
-        "indexed": 121.43
-      },
-      {
-        "date": "2026-04-20",
-        "indexed": 119.94
-      },
-      {
-        "date": "2026-04-27",
-        "indexed": 121.41
-      },
-      {
-        "date": "2026-05-04",
-        "indexed": 121.31
-      },
-      {
-        "date": "2026-05-11",
-        "indexed": 121.94
-      },
-      {
-        "date": "2026-05-18",
-        "indexed": 119.12
-      },
-      {
-        "date": "2026-05-25",
-        "indexed": 121.84
-      },
-      {
-        "date": "2026-06-01",
-        "indexed": 121.12
-      },
-      {
-        "date": "2026-06-08",
-        "indexed": 121.46
-      },
-      {
-        "date": "2026-06-15",
-        "indexed": 121.51
-      },
-      {
-        "date": "2026-06-22",
-        "indexed": 120.13
-      },
-      {
-        "date": "2026-06-29",
-        "indexed": 116.7
-      },
-      {
-        "date": "2026-07-06",
-        "indexed": 112.76
-      },
-      {
-        "date": "2026-07-13",
-        "indexed": 115.37
-      },
-      {
-        "date": "2026-07-20",
-        "indexed": 114.79
-      },
-      {
-        "date": "2026-07-27",
-        "indexed": 117.74
-      },
-      {
-        "date": "2026-08-03",
-        "indexed": 117.45
-      },
-      {
-        "date": "2026-08-10",
-        "indexed": 115.06
-      },
-      {
-        "date": "2026-08-17",
-        "indexed": 111.53
-      },
-      {
-        "date": "2026-08-24",
-        "indexed": 106.44
-      },
-      {
-        "date": "2026-08-31",
-        "indexed": 107.48
-      },
-      {
-        "date": "2026-09-07",
-        "indexed": 106.2
-      },
-      {
-        "date": "2026-09-14",
         "indexed": 104.75
       },
       {
+        "date": "2026-01-05",
+        "indexed": 104.91
+      },
+      {
+        "date": "2026-01-12",
+        "indexed": 105.03
+      },
+      {
+        "date": "2026-01-19",
+        "indexed": 103.11
+      },
+      {
+        "date": "2026-01-26",
+        "indexed": 105.7
+      },
+      {
+        "date": "2026-02-02",
+        "indexed": 111.82
+      },
+      {
+        "date": "2026-02-09",
+        "indexed": 113.72
+      },
+      {
+        "date": "2026-02-16",
+        "indexed": 118.75
+      },
+      {
+        "date": "2026-02-23",
+        "indexed": 122.09
+      },
+      {
+        "date": "2026-03-02",
+        "indexed": 113.33
+      },
+      {
+        "date": "2026-03-09",
+        "indexed": 115.43
+      },
+      {
+        "date": "2026-03-16",
+        "indexed": 113.05
+      },
+      {
+        "date": "2026-03-23",
+        "indexed": 113.37
+      },
+      {
+        "date": "2026-03-30",
+        "indexed": 116.66
+      },
+      {
+        "date": "2026-04-06",
+        "indexed": 121.76
+      },
+      {
+        "date": "2026-04-13",
+        "indexed": 121.48
+      },
+      {
+        "date": "2026-04-20",
+        "indexed": 120.0
+      },
+      {
+        "date": "2026-04-27",
+        "indexed": 121.47
+      },
+      {
+        "date": "2026-05-04",
+        "indexed": 121.37
+      },
+      {
+        "date": "2026-05-11",
+        "indexed": 122.0
+      },
+      {
+        "date": "2026-05-18",
+        "indexed": 119.17
+      },
+      {
+        "date": "2026-05-25",
+        "indexed": 121.9
+      },
+      {
+        "date": "2026-06-01",
+        "indexed": 121.18
+      },
+      {
+        "date": "2026-06-08",
+        "indexed": 121.51
+      },
+      {
+        "date": "2026-06-15",
+        "indexed": 121.56
+      },
+      {
+        "date": "2026-06-22",
+        "indexed": 120.18
+      },
+      {
+        "date": "2026-06-29",
+        "indexed": 116.75
+      },
+      {
+        "date": "2026-07-06",
+        "indexed": 112.82
+      },
+      {
+        "date": "2026-07-13",
+        "indexed": 115.43
+      },
+      {
+        "date": "2026-07-20",
+        "indexed": 114.85
+      },
+      {
+        "date": "2026-07-27",
+        "indexed": 117.79
+      },
+      {
+        "date": "2026-08-03",
+        "indexed": 117.5
+      },
+      {
+        "date": "2026-08-10",
+        "indexed": 115.11
+      },
+      {
+        "date": "2026-08-17",
+        "indexed": 111.58
+      },
+      {
+        "date": "2026-08-24",
+        "indexed": 106.49
+      },
+      {
+        "date": "2026-08-31",
+        "indexed": 107.53
+      },
+      {
+        "date": "2026-09-07",
+        "indexed": 106.25
+      },
+      {
+        "date": "2026-09-14",
+        "indexed": 104.8
+      },
+      {
         "date": "2026-09-21",
-        "indexed": 104.17
+        "indexed": 104.22
       },
       {
         "date": "2026-09-28",
-        "indexed": 98.28
+        "indexed": 98.32
       },
       {
         "date": "2026-10-05",
-        "indexed": 97.31
+        "indexed": 97.36
       },
       {
         "date": "2026-10-12",
-        "indexed": 100.23
+        "indexed": 100.28
       },
       {
         "date": "2026-10-19",
-        "indexed": 97.31
+        "indexed": 97.36
       },
       {
         "date": "2026-10-26",
-        "indexed": 98.52
+        "indexed": 98.56
       },
       {
         "date": "2026-11-02",
-        "indexed": 102.12
+        "indexed": 102.16
       },
       {
         "date": "2026-11-09",
-        "indexed": 106.97
+        "indexed": 107.02
       },
       {
         "date": "2026-11-16",
-        "indexed": 102.62
+        "indexed": 102.67
       },
       {
         "date": "2026-11-23",
-        "indexed": 104.14
+        "indexed": 104.19
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 108.01
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 109.07
       }
     ],
     "J": [
@@ -4919,221 +4975,225 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 111.12
+        "indexed": 112.03
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 112.03
       }
     ],
     "1802": [
       {
-        "date": "2025-12-01",
+        "date": "2025-12-08",
         "indexed": 100.0
       },
       {
-        "date": "2025-12-08",
-        "indexed": 105.91
-      },
-      {
         "date": "2025-12-15",
-        "indexed": 107.4
+        "indexed": 101.41
       },
       {
         "date": "2025-12-22",
-        "indexed": 106.46
+        "indexed": 100.52
       },
       {
         "date": "2025-12-29",
-        "indexed": 106.07
+        "indexed": 100.15
       },
       {
         "date": "2026-01-05",
-        "indexed": 110.97
+        "indexed": 104.78
       },
       {
         "date": "2026-01-12",
-        "indexed": 117.49
+        "indexed": 110.94
       },
       {
         "date": "2026-01-19",
-        "indexed": 117.65
+        "indexed": 111.09
       },
       {
         "date": "2026-01-26",
-        "indexed": 113.14
+        "indexed": 106.83
       },
       {
         "date": "2026-02-02",
-        "indexed": 128.75
+        "indexed": 121.57
       },
       {
         "date": "2026-02-09",
-        "indexed": 136.15
+        "indexed": 128.55
       },
       {
         "date": "2026-02-16",
-        "indexed": 134.75
+        "indexed": 127.24
       },
       {
         "date": "2026-02-23",
-        "indexed": 143.28
+        "indexed": 135.29
       },
       {
         "date": "2026-03-02",
-        "indexed": 129.59
+        "indexed": 122.37
       },
       {
         "date": "2026-03-09",
-        "indexed": 125.57
+        "indexed": 118.57
       },
       {
         "date": "2026-03-16",
-        "indexed": 124.5
+        "indexed": 117.56
       },
       {
         "date": "2026-03-23",
-        "indexed": 126.54
+        "indexed": 119.49
       },
       {
         "date": "2026-03-30",
-        "indexed": 124.24
+        "indexed": 117.31
       },
       {
         "date": "2026-04-06",
-        "indexed": 124.57
+        "indexed": 117.62
       },
       {
         "date": "2026-04-13",
-        "indexed": 121.02
+        "indexed": 114.28
       },
       {
         "date": "2026-04-20",
-        "indexed": 118.13
+        "indexed": 111.55
       },
       {
         "date": "2026-04-27",
-        "indexed": 119.81
+        "indexed": 113.13
       },
       {
         "date": "2026-05-04",
-        "indexed": 120.83
+        "indexed": 114.09
       },
       {
         "date": "2026-05-11",
-        "indexed": 116.85
+        "indexed": 110.34
       },
       {
         "date": "2026-05-18",
-        "indexed": 104.9
+        "indexed": 99.05
       },
       {
         "date": "2026-05-25",
-        "indexed": 106.57
+        "indexed": 100.63
       },
       {
         "date": "2026-06-01",
-        "indexed": 102.83
+        "indexed": 97.1
       },
       {
         "date": "2026-06-08",
-        "indexed": 101.32
+        "indexed": 95.67
       },
       {
         "date": "2026-06-15",
-        "indexed": 107.72
+        "indexed": 101.72
       },
       {
         "date": "2026-06-22",
-        "indexed": 105.16
+        "indexed": 99.3
       },
       {
         "date": "2026-06-29",
-        "indexed": 108.54
+        "indexed": 102.49
       },
       {
         "date": "2026-07-06",
-        "indexed": 105.92
+        "indexed": 100.01
       },
       {
         "date": "2026-07-13",
-        "indexed": 105.36
+        "indexed": 99.48
       },
       {
         "date": "2026-07-20",
-        "indexed": 107.85
+        "indexed": 101.84
       },
       {
         "date": "2026-07-27",
-        "indexed": 103.91
+        "indexed": 98.12
       },
       {
         "date": "2026-08-03",
-        "indexed": 99.51
+        "indexed": 93.96
       },
       {
         "date": "2026-08-10",
-        "indexed": 100.2
+        "indexed": 94.61
       },
       {
         "date": "2026-08-17",
-        "indexed": 96.61
+        "indexed": 91.22
       },
       {
         "date": "2026-08-24",
-        "indexed": 98.21
+        "indexed": 92.74
       },
       {
         "date": "2026-08-31",
-        "indexed": 98.89
+        "indexed": 93.37
       },
       {
         "date": "2026-09-07",
-        "indexed": 98.92
+        "indexed": 93.41
       },
       {
         "date": "2026-09-14",
-        "indexed": 101.25
+        "indexed": 95.61
       },
       {
         "date": "2026-09-21",
-        "indexed": 100.73
+        "indexed": 95.11
       },
       {
         "date": "2026-09-28",
-        "indexed": 98.9
+        "indexed": 93.38
       },
       {
         "date": "2026-10-05",
-        "indexed": 95.08
+        "indexed": 89.78
       },
       {
         "date": "2026-10-12",
-        "indexed": 95.53
+        "indexed": 90.2
       },
       {
         "date": "2026-10-19",
-        "indexed": 97.31
+        "indexed": 91.89
       },
       {
         "date": "2026-10-26",
-        "indexed": 99.13
+        "indexed": 93.6
       },
       {
         "date": "2026-11-02",
-        "indexed": 97.93
+        "indexed": 92.47
       },
       {
         "date": "2026-11-09",
-        "indexed": 112.94
-      },
-      {
-        "date": "2026-11-16",
         "indexed": 106.64
       },
       {
+        "date": "2026-11-16",
+        "indexed": 100.69
+      },
+      {
         "date": "2026-11-23",
-        "indexed": 110.37
+        "indexed": 104.22
       },
       {
         "date": "2026-11-30",
-        "indexed": 116.11
+        "indexed": 108.94
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 106.99
       }
     ],
     "ACM": [
@@ -5347,7 +5407,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 83.04
+        "indexed": 85.49
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 85.49
       }
     ],
     "STN": [
@@ -5561,7 +5625,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 96.43
+        "indexed": 97.72
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 97.72
       }
     ],
     "KBR": [
@@ -5775,435 +5843,439 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 84.23
+        "indexed": 86.83
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 86.83
       }
     ],
     "ARCAD": [
       {
-        "date": "2025-12-01",
-        "indexed": 100.0
-      },
-      {
         "date": "2025-12-08",
-        "indexed": 96.59
+        "indexed": 100.0
       },
       {
         "date": "2025-12-15",
-        "indexed": 95.51
+        "indexed": 98.88
       },
       {
         "date": "2025-12-22",
-        "indexed": 95.18
-      },
-      {
-        "date": "2025-12-29",
-        "indexed": 96.37
-      },
-      {
-        "date": "2026-01-05",
-        "indexed": 100.0
-      },
-      {
-        "date": "2026-01-12",
-        "indexed": 102.49
-      },
-      {
-        "date": "2026-01-19",
-        "indexed": 101.79
-      },
-      {
-        "date": "2026-01-26",
-        "indexed": 102.38
-      },
-      {
-        "date": "2026-02-02",
-        "indexed": 104.28
-      },
-      {
-        "date": "2026-02-09",
-        "indexed": 93.23
-      },
-      {
-        "date": "2026-02-16",
-        "indexed": 79.91
-      },
-      {
-        "date": "2026-02-23",
-        "indexed": 81.0
-      },
-      {
-        "date": "2026-03-02",
-        "indexed": 82.46
-      },
-      {
-        "date": "2026-03-09",
-        "indexed": 77.96
-      },
-      {
-        "date": "2026-03-16",
-        "indexed": 71.3
-      },
-      {
-        "date": "2026-03-23",
-        "indexed": 73.8
-      },
-      {
-        "date": "2026-03-30",
-        "indexed": 77.31
-      },
-      {
-        "date": "2026-04-06",
-        "indexed": 79.43
-      },
-      {
-        "date": "2026-04-13",
-        "indexed": 88.68
-      },
-      {
-        "date": "2026-04-20",
-        "indexed": 84.52
-      },
-      {
-        "date": "2026-04-27",
         "indexed": 98.54
       },
       {
+        "date": "2025-12-29",
+        "indexed": 99.78
+      },
+      {
+        "date": "2026-01-05",
+        "indexed": 103.53
+      },
+      {
+        "date": "2026-01-12",
+        "indexed": 106.11
+      },
+      {
+        "date": "2026-01-19",
+        "indexed": 105.38
+      },
+      {
+        "date": "2026-01-26",
+        "indexed": 106.0
+      },
+      {
+        "date": "2026-02-02",
+        "indexed": 107.96
+      },
+      {
+        "date": "2026-02-09",
+        "indexed": 96.52
+      },
+      {
+        "date": "2026-02-16",
+        "indexed": 82.74
+      },
+      {
+        "date": "2026-02-23",
+        "indexed": 83.86
+      },
+      {
+        "date": "2026-03-02",
+        "indexed": 85.37
+      },
+      {
+        "date": "2026-03-09",
+        "indexed": 80.72
+      },
+      {
+        "date": "2026-03-16",
+        "indexed": 73.82
+      },
+      {
+        "date": "2026-03-23",
+        "indexed": 76.4
+      },
+      {
+        "date": "2026-03-30",
+        "indexed": 80.04
+      },
+      {
+        "date": "2026-04-06",
+        "indexed": 82.23
+      },
+      {
+        "date": "2026-04-13",
+        "indexed": 91.82
+      },
+      {
+        "date": "2026-04-20",
+        "indexed": 87.5
+      },
+      {
+        "date": "2026-04-27",
+        "indexed": 102.02
+      },
+      {
         "date": "2026-05-04",
-        "indexed": 97.67
+        "indexed": 101.12
       },
       {
         "date": "2026-05-11",
-        "indexed": 94.53
+        "indexed": 97.87
       },
       {
         "date": "2026-05-18",
-        "indexed": 96.97
+        "indexed": 100.39
       },
       {
         "date": "2026-05-25",
-        "indexed": 97.64
+        "indexed": 101.09
       },
       {
         "date": "2026-06-01",
-        "indexed": 98.64
+        "indexed": 102.13
       },
       {
         "date": "2026-06-08",
-        "indexed": 97.25
+        "indexed": 100.68
       },
       {
         "date": "2026-06-15",
-        "indexed": 95.13
+        "indexed": 98.49
       },
       {
         "date": "2026-06-22",
-        "indexed": 92.39
+        "indexed": 95.66
       },
       {
         "date": "2026-06-29",
-        "indexed": 94.24
+        "indexed": 97.56
       },
       {
         "date": "2026-07-06",
-        "indexed": 96.3
+        "indexed": 99.7
       },
       {
         "date": "2026-07-13",
-        "indexed": 96.69
+        "indexed": 100.11
       },
       {
         "date": "2026-07-20",
-        "indexed": 115.49
+        "indexed": 119.57
       },
       {
         "date": "2026-07-27",
-        "indexed": 113.32
+        "indexed": 117.32
       },
       {
         "date": "2026-08-03",
-        "indexed": 121.41
+        "indexed": 125.7
       },
       {
         "date": "2026-08-10",
-        "indexed": 121.02
+        "indexed": 125.29
       },
       {
         "date": "2026-08-17",
-        "indexed": 121.69
+        "indexed": 125.98
       },
       {
         "date": "2026-08-24",
-        "indexed": 128.38
+        "indexed": 132.92
       },
       {
         "date": "2026-08-31",
-        "indexed": 123.92
+        "indexed": 128.29
       },
       {
         "date": "2026-09-07",
-        "indexed": 120.85
+        "indexed": 125.12
       },
       {
         "date": "2026-09-14",
-        "indexed": 118.0
+        "indexed": 122.17
       },
       {
         "date": "2026-09-21",
-        "indexed": 117.06
+        "indexed": 121.19
       },
       {
         "date": "2026-09-28",
-        "indexed": 110.42
+        "indexed": 114.32
       },
       {
         "date": "2026-10-05",
-        "indexed": 113.82
+        "indexed": 117.84
       },
       {
         "date": "2026-10-12",
-        "indexed": 114.94
+        "indexed": 118.99
       },
       {
         "date": "2026-10-19",
-        "indexed": 118.9
+        "indexed": 123.1
       },
       {
         "date": "2026-10-26",
-        "indexed": 126.37
+        "indexed": 130.84
       },
       {
         "date": "2026-11-02",
-        "indexed": 128.88
+        "indexed": 133.44
       },
       {
         "date": "2026-11-09",
-        "indexed": 133.01
+        "indexed": 137.71
       },
       {
         "date": "2026-11-16",
-        "indexed": 124.53
+        "indexed": 128.93
       },
       {
         "date": "2026-11-23",
-        "indexed": 129.27
+        "indexed": 133.84
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 140.6
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 141.41
       }
     ],
     "WBD": [
       {
-        "date": "2025-12-01",
+        "date": "2025-12-08",
         "indexed": 100.0
       },
       {
-        "date": "2025-12-08",
-        "indexed": 101.13
-      },
-      {
         "date": "2025-12-15",
-        "indexed": 103.27
+        "indexed": 102.12
       },
       {
         "date": "2025-12-22",
-        "indexed": 103.75
+        "indexed": 102.59
       },
       {
         "date": "2025-12-29",
-        "indexed": 101.31
+        "indexed": 100.18
       },
       {
         "date": "2026-01-05",
-        "indexed": 105.0
+        "indexed": 103.82
       },
       {
         "date": "2026-01-12",
-        "indexed": 106.9
+        "indexed": 105.71
       },
       {
         "date": "2026-01-19",
-        "indexed": 104.28
+        "indexed": 103.12
       },
       {
         "date": "2026-01-26",
-        "indexed": 103.81
+        "indexed": 102.65
       },
       {
         "date": "2026-02-02",
-        "indexed": 107.5
+        "indexed": 106.29
       },
       {
         "date": "2026-02-09",
-        "indexed": 102.5
+        "indexed": 101.35
       },
       {
         "date": "2026-02-16",
-        "indexed": 100.24
+        "indexed": 99.12
       },
       {
         "date": "2026-02-23",
-        "indexed": 98.27
+        "indexed": 97.18
       },
       {
         "date": "2026-03-02",
-        "indexed": 91.31
+        "indexed": 90.29
       },
       {
         "date": "2026-03-09",
-        "indexed": 73.65
+        "indexed": 72.82
       },
       {
         "date": "2026-03-16",
-        "indexed": 66.51
+        "indexed": 65.76
       },
       {
         "date": "2026-03-23",
-        "indexed": 67.46
+        "indexed": 66.71
       },
       {
         "date": "2026-03-30",
-        "indexed": 70.91
+        "indexed": 70.12
       },
       {
         "date": "2026-04-06",
-        "indexed": 78.94
+        "indexed": 78.06
       },
       {
         "date": "2026-04-13",
-        "indexed": 80.19
+        "indexed": 79.29
       },
       {
         "date": "2026-04-20",
-        "indexed": 73.29
+        "indexed": 72.47
       },
       {
         "date": "2026-04-27",
-        "indexed": 75.07
+        "indexed": 74.24
       },
       {
         "date": "2026-05-04",
-        "indexed": 80.49
+        "indexed": 79.59
       },
       {
         "date": "2026-05-11",
-        "indexed": 77.04
+        "indexed": 76.18
       },
       {
         "date": "2026-05-18",
-        "indexed": 74.8
+        "indexed": 73.96
       },
       {
         "date": "2026-05-25",
-        "indexed": 75.9
+        "indexed": 75.05
       },
       {
         "date": "2026-06-01",
-        "indexed": 74.55
+        "indexed": 73.72
       },
       {
         "date": "2026-06-08",
-        "indexed": 75.16
+        "indexed": 74.32
       },
       {
         "date": "2026-06-15",
-        "indexed": 74.67
+        "indexed": 73.84
       },
       {
         "date": "2026-06-22",
-        "indexed": 70.31
+        "indexed": 69.53
       },
       {
         "date": "2026-06-29",
-        "indexed": 69.88
+        "indexed": 69.1
       },
       {
         "date": "2026-07-06",
-        "indexed": 66.26
+        "indexed": 65.52
       },
       {
         "date": "2026-07-13",
-        "indexed": 66.08
+        "indexed": 65.34
       },
       {
         "date": "2026-07-20",
-        "indexed": 65.4
+        "indexed": 64.67
       },
       {
         "date": "2026-07-27",
-        "indexed": 68.96
+        "indexed": 68.19
       },
       {
         "date": "2026-08-03",
-        "indexed": 70.87
+        "indexed": 70.07
       },
       {
         "date": "2026-08-10",
-        "indexed": 69.88
+        "indexed": 69.1
       },
       {
         "date": "2026-08-17",
-        "indexed": 68.35
+        "indexed": 67.58
       },
       {
         "date": "2026-08-24",
-        "indexed": 68.72
+        "indexed": 67.95
       },
       {
         "date": "2026-08-31",
-        "indexed": 66.63
+        "indexed": 65.88
       },
       {
         "date": "2026-09-07",
-        "indexed": 61.84
+        "indexed": 61.15
       },
       {
         "date": "2026-09-14",
-        "indexed": 59.29
+        "indexed": 58.63
       },
       {
         "date": "2026-09-21",
-        "indexed": 58.8
+        "indexed": 58.14
       },
       {
         "date": "2026-09-28",
-        "indexed": 59.26
+        "indexed": 58.6
       },
       {
         "date": "2026-10-05",
-        "indexed": 57.42
+        "indexed": 56.78
       },
       {
         "date": "2026-10-12",
-        "indexed": 58.58
+        "indexed": 57.93
       },
       {
         "date": "2026-10-19",
-        "indexed": 57.91
+        "indexed": 57.26
       },
       {
         "date": "2026-10-26",
-        "indexed": 63.01
+        "indexed": 62.3
       },
       {
         "date": "2026-11-02",
-        "indexed": 65.28
+        "indexed": 64.55
       },
       {
         "date": "2026-11-09",
-        "indexed": 68.16
+        "indexed": 67.4
       },
       {
         "date": "2026-11-16",
-        "indexed": 66.26
+        "indexed": 65.52
       },
       {
         "date": "2026-11-23",
-        "indexed": 68.84
+        "indexed": 68.07
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 67.77
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 68.13
       }
     ],
     "FLR": [
@@ -6417,7 +6489,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 118.45
+        "indexed": 118.97
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 118.97
       }
     ],
     "FIX": [
@@ -6631,7 +6707,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 125.17
+        "indexed": 118.41
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 118.41
       }
     ],
     "EME": [
@@ -6845,7 +6925,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 111.17
+        "indexed": 107.64
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 107.64
       }
     ],
     "WSP": [
@@ -7059,7 +7143,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 85.91
+        "indexed": 86.0
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 86.0
       }
     ],
     "DY": [
@@ -7273,7 +7361,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 55.45
+        "indexed": 53.49
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 53.49
       }
     ],
     "TTEK": [
@@ -7487,221 +7579,225 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 111.55
+        "indexed": 114.62
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 114.62
       }
     ],
     "GBF": [
       {
-        "date": "2025-12-01",
+        "date": "2025-12-08",
         "indexed": 100.0
       },
       {
-        "date": "2025-12-08",
-        "indexed": 105.98
-      },
-      {
         "date": "2025-12-15",
-        "indexed": 108.08
+        "indexed": 101.98
       },
       {
         "date": "2025-12-22",
-        "indexed": 108.18
+        "indexed": 102.07
       },
       {
         "date": "2025-12-29",
-        "indexed": 110.07
+        "indexed": 103.86
       },
       {
         "date": "2026-01-05",
-        "indexed": 114.36
+        "indexed": 107.9
       },
       {
         "date": "2026-01-12",
-        "indexed": 117.65
+        "indexed": 111.01
       },
       {
         "date": "2026-01-19",
-        "indexed": 121.14
+        "indexed": 114.3
       },
       {
         "date": "2026-01-26",
-        "indexed": 120.04
+        "indexed": 113.26
       },
       {
         "date": "2026-02-02",
-        "indexed": 121.54
+        "indexed": 114.68
       },
       {
         "date": "2026-02-09",
-        "indexed": 117.15
+        "indexed": 110.54
       },
       {
         "date": "2026-02-16",
-        "indexed": 121.34
+        "indexed": 114.49
       },
       {
         "date": "2026-02-23",
-        "indexed": 119.34
+        "indexed": 112.61
       },
       {
         "date": "2026-03-02",
-        "indexed": 103.19
+        "indexed": 97.37
       },
       {
         "date": "2026-03-09",
-        "indexed": 99.0
+        "indexed": 93.41
       },
       {
         "date": "2026-03-16",
-        "indexed": 96.11
+        "indexed": 90.69
       },
       {
         "date": "2026-03-23",
-        "indexed": 98.26
+        "indexed": 92.71
       },
       {
         "date": "2026-03-30",
-        "indexed": 101.89
+        "indexed": 96.14
       },
       {
         "date": "2026-04-06",
-        "indexed": 110.17
+        "indexed": 103.95
       },
       {
         "date": "2026-04-13",
-        "indexed": 110.37
+        "indexed": 104.14
       },
       {
         "date": "2026-04-20",
-        "indexed": 98.9
+        "indexed": 93.32
       },
       {
         "date": "2026-04-27",
-        "indexed": 98.55
+        "indexed": 92.99
       },
       {
         "date": "2026-05-04",
-        "indexed": 99.55
+        "indexed": 93.93
       },
       {
         "date": "2026-05-11",
-        "indexed": 86.79
+        "indexed": 81.89
       },
       {
         "date": "2026-05-18",
-        "indexed": 90.83
+        "indexed": 85.7
       },
       {
         "date": "2026-05-25",
-        "indexed": 90.47
+        "indexed": 85.36
       },
       {
         "date": "2026-06-01",
-        "indexed": 83.42
+        "indexed": 78.71
       },
       {
         "date": "2026-06-08",
-        "indexed": 82.18
+        "indexed": 77.54
       },
       {
         "date": "2026-06-15",
-        "indexed": 89.13
+        "indexed": 84.1
       },
       {
         "date": "2026-06-22",
-        "indexed": 84.39
+        "indexed": 79.63
       },
       {
         "date": "2026-06-29",
-        "indexed": 91.34
+        "indexed": 86.18
       },
       {
         "date": "2026-07-06",
-        "indexed": 85.63
+        "indexed": 80.8
       },
       {
         "date": "2026-07-13",
-        "indexed": 85.89
+        "indexed": 81.04
       },
       {
         "date": "2026-07-20",
-        "indexed": 84.34
+        "indexed": 79.58
       },
       {
         "date": "2026-07-27",
-        "indexed": 84.34
+        "indexed": 79.58
       },
       {
         "date": "2026-08-03",
-        "indexed": 84.24
+        "indexed": 79.48
       },
       {
         "date": "2026-08-10",
-        "indexed": 80.28
+        "indexed": 75.75
       },
       {
         "date": "2026-08-17",
-        "indexed": 78.63
+        "indexed": 74.19
       },
       {
         "date": "2026-08-24",
-        "indexed": 87.43
+        "indexed": 82.49
       },
       {
         "date": "2026-08-31",
-        "indexed": 84.96
+        "indexed": 80.16
       },
       {
         "date": "2026-09-07",
-        "indexed": 78.32
+        "indexed": 73.9
       },
       {
         "date": "2026-09-14",
-        "indexed": 59.23
+        "indexed": 55.89
       },
       {
         "date": "2026-09-21",
-        "indexed": 57.79
+        "indexed": 54.53
       },
       {
         "date": "2026-09-28",
-        "indexed": 57.89
+        "indexed": 54.62
       },
       {
         "date": "2026-10-05",
-        "indexed": 58.05
+        "indexed": 54.77
       },
       {
         "date": "2026-10-12",
-        "indexed": 57.99
+        "indexed": 54.72
       },
       {
         "date": "2026-10-19",
-        "indexed": 56.81
+        "indexed": 53.6
       },
       {
         "date": "2026-10-26",
-        "indexed": 59.64
+        "indexed": 56.28
       },
       {
         "date": "2026-11-02",
-        "indexed": 62.63
+        "indexed": 59.09
       },
       {
         "date": "2026-11-09",
-        "indexed": 61.19
+        "indexed": 57.73
       },
       {
         "date": "2026-11-16",
-        "indexed": 59.9
+        "indexed": 56.52
       },
       {
         "date": "2026-11-23",
-        "indexed": 60.0
+        "indexed": 56.61
       },
       {
         "date": "2026-11-30",
-        "indexed": 60.26
+        "indexed": 56.57
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 55.84
       }
     ],
     "STRL": [
@@ -7915,7 +8011,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 99.99
+        "indexed": 92.75
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 92.75
       }
     ],
     "ROAD": [
@@ -8129,7 +8229,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 76.3
+        "indexed": 73.23
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 73.23
       }
     ],
     "GVA": [
@@ -8343,221 +8447,225 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 121.22
+        "indexed": 120.37
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 120.37
       }
     ],
     "BBY": [
       {
-        "date": "2025-12-01",
+        "date": "2025-12-08",
         "indexed": 100.0
       },
       {
-        "date": "2025-12-08",
-        "indexed": 100.21
-      },
-      {
         "date": "2025-12-15",
-        "indexed": 101.98
+        "indexed": 101.76
       },
       {
         "date": "2025-12-22",
-        "indexed": 101.34
+        "indexed": 101.13
       },
       {
         "date": "2025-12-29",
-        "indexed": 100.99
+        "indexed": 100.78
       },
       {
         "date": "2026-01-05",
-        "indexed": 102.19
+        "indexed": 101.98
       },
       {
         "date": "2026-01-12",
-        "indexed": 103.96
+        "indexed": 103.74
       },
       {
         "date": "2026-01-19",
-        "indexed": 100.14
+        "indexed": 99.93
       },
       {
         "date": "2026-01-26",
-        "indexed": 100.99
+        "indexed": 100.78
       },
       {
         "date": "2026-02-02",
-        "indexed": 105.23
+        "indexed": 105.01
       },
       {
         "date": "2026-02-09",
-        "indexed": 108.42
+        "indexed": 108.19
       },
       {
         "date": "2026-02-16",
-        "indexed": 109.69
+        "indexed": 109.46
       },
       {
         "date": "2026-02-23",
-        "indexed": 107.43
+        "indexed": 107.2
       },
       {
         "date": "2026-03-02",
-        "indexed": 100.28
+        "indexed": 100.07
       },
       {
         "date": "2026-03-09",
-        "indexed": 106.65
+        "indexed": 106.42
       },
       {
         "date": "2026-03-16",
-        "indexed": 105.37
+        "indexed": 105.15
       },
       {
         "date": "2026-03-23",
-        "indexed": 105.52
+        "indexed": 105.29
       },
       {
         "date": "2026-03-30",
-        "indexed": 110.04
+        "indexed": 109.81
       },
       {
         "date": "2026-04-06",
-        "indexed": 116.48
+        "indexed": 116.23
       },
       {
         "date": "2026-04-13",
-        "indexed": 117.68
+        "indexed": 117.43
       },
       {
         "date": "2026-04-20",
-        "indexed": 113.93
+        "indexed": 113.69
       },
       {
         "date": "2026-04-27",
-        "indexed": 114.92
+        "indexed": 114.68
       },
       {
         "date": "2026-05-04",
-        "indexed": 121.71
+        "indexed": 121.45
       },
       {
         "date": "2026-05-11",
-        "indexed": 113.8
+        "indexed": 113.56
       },
       {
         "date": "2026-05-18",
-        "indexed": 112.46
+        "indexed": 112.22
       },
       {
         "date": "2026-05-25",
-        "indexed": 112.67
+        "indexed": 112.43
       },
       {
         "date": "2026-06-01",
-        "indexed": 114.94
+        "indexed": 114.69
       },
       {
         "date": "2026-06-08",
-        "indexed": 118.68
+        "indexed": 118.43
       },
       {
         "date": "2026-06-15",
-        "indexed": 123.28
+        "indexed": 123.02
       },
       {
         "date": "2026-06-22",
-        "indexed": 123.92
+        "indexed": 123.66
       },
       {
         "date": "2026-06-29",
-        "indexed": 127.17
+        "indexed": 126.9
       },
       {
         "date": "2026-07-06",
-        "indexed": 120.17
+        "indexed": 119.92
       },
       {
         "date": "2026-07-13",
-        "indexed": 122.57
+        "indexed": 122.31
       },
       {
         "date": "2026-07-20",
-        "indexed": 124.34
+        "indexed": 124.08
       },
       {
         "date": "2026-07-27",
-        "indexed": 122.01
+        "indexed": 121.75
       },
       {
         "date": "2026-08-03",
-        "indexed": 124.63
+        "indexed": 124.36
       },
       {
         "date": "2026-08-10",
-        "indexed": 129.51
+        "indexed": 129.23
       },
       {
         "date": "2026-08-17",
-        "indexed": 125.19
+        "indexed": 124.93
       },
       {
         "date": "2026-08-24",
-        "indexed": 125.12
+        "indexed": 124.86
       },
       {
         "date": "2026-08-31",
-        "indexed": 123.78
+        "indexed": 123.51
       },
       {
         "date": "2026-09-07",
-        "indexed": 121.58
+        "indexed": 121.33
       },
       {
         "date": "2026-09-14",
-        "indexed": 129.79
+        "indexed": 129.51
       },
       {
         "date": "2026-09-21",
-        "indexed": 132.26
+        "indexed": 131.98
       },
       {
         "date": "2026-09-28",
-        "indexed": 132.62
+        "indexed": 132.34
       },
       {
         "date": "2026-10-05",
-        "indexed": 123.92
+        "indexed": 123.66
       },
       {
         "date": "2026-10-12",
-        "indexed": 118.76
+        "indexed": 118.5
       },
       {
         "date": "2026-10-19",
-        "indexed": 116.92
+        "indexed": 116.67
       },
       {
         "date": "2026-10-26",
-        "indexed": 121.24
+        "indexed": 120.98
       },
       {
         "date": "2026-11-02",
-        "indexed": 120.46
+        "indexed": 120.2
       },
       {
         "date": "2026-11-09",
-        "indexed": 125.55
+        "indexed": 125.29
       },
       {
         "date": "2026-11-16",
-        "indexed": 119.4
+        "indexed": 119.15
       },
       {
         "date": "2026-11-23",
-        "indexed": 127.32
+        "indexed": 127.05
       },
       {
         "date": "2026-11-30",
-        "indexed": null
+        "indexed": 134.18
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 134.39
       }
     ],
     "PWR": [
@@ -8771,7 +8879,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 147.8
+        "indexed": 142.27
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 142.27
       }
     ],
     "MTZ": [
@@ -8985,7 +9097,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 87.72
+        "indexed": 82.48
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 82.48
       }
     ],
     "PRIM": [
@@ -9199,7 +9315,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 56.8
+        "indexed": 53.73
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 53.73
       }
     ],
     "MYRG": [
@@ -9413,7 +9533,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 134.45
+        "indexed": 128.7
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 128.7
       }
     ],
     "AMRC": [
@@ -9627,7 +9751,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 72.54
+        "indexed": 69.71
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 69.71
       }
     ],
     "IBM": [
@@ -9841,7 +9969,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 91.64
+        "indexed": 90.29
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 90.29
       }
     ],
     "ACN": [
@@ -10055,7 +10187,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 96.36
+        "indexed": 99.04
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 99.04
       }
     ],
     "BAH": [
@@ -10269,7 +10405,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 114.75
+        "indexed": 119.94
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 119.94
       }
     ],
     "FCN": [
@@ -10483,7 +10623,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 123.05
+        "indexed": 125.25
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 125.25
       }
     ],
     "HURN": [
@@ -10697,7 +10841,11 @@
       },
       {
         "date": "2026-11-30",
-        "indexed": 105.54
+        "indexed": 108.63
+      },
+      {
+        "date": "2026-12-07",
+        "indexed": 108.63
       }
     ]
   }
