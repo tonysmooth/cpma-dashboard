@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-23T09:21:41.345436",
+    "generated_at": "2026-12-24T09:38:29.667592",
     "source": "yfinance (Yahoo Finance) + Perplexity Sonar API",
     "num_companies": 39,
     "categories": [
@@ -23,62 +23,62 @@
       "fmp_ticker": "ACS.MC",
       "name": "ACS, Actividades de Construccion y Servicios",
       "category": "Construction Contractors",
-      "share_price": 87.05,
-      "market_cap": 22617.755648,
-      "enterprise_value": 25242.243072,
+      "share_price": 88.1,
+      "market_cap": 22890.569728,
+      "enterprise_value": 25607.043072,
       "year_high": 141.2,
       "year_low": 79.55,
-      "pct_52wk": 61.65,
+      "pct_52wk": 62.39,
       "revenue_2025": 49847.681,
-      "revenue_2026e": 65120,
-      "revenue_2027e": 72440,
+      "revenue_2026e": null,
+      "revenue_2027e": null,
       "rev_growth_2025": 0.19730832087530298,
-      "rev_growth_2026": 0.30637972907907196,
+      "rev_growth_2026": null,
       "ebitda_2025": null,
-      "ebitda_2026e": 4040,
-      "ebitda_2027e": 4500,
+      "ebitda_2026e": null,
+      "ebitda_2027e": null,
       "ebitda_margin_2025": null,
-      "ebitda_margin_2026": 0.06203931203931204,
-      "ebitda_margin_2027": 0.06212037548315848,
-      "ev_rev_2025": 0.5063875102233943,
-      "ev_rev_2026": 0.38762658280098283,
-      "ev_rev_2027": 0.34845724837106573,
+      "ebitda_margin_2026": null,
+      "ebitda_margin_2027": null,
+      "ev_rev_2025": 0.5137058045288004,
+      "ev_rev_2026": null,
+      "ev_rev_2027": null,
       "ev_ebitda_2025": null,
-      "ev_ebitda_2026": 6.248079968316832,
-      "ev_ebitda_2027": 5.609387349333334,
-      "pe_2025": 23.79964607193215,
-      "pe_2026": 17.199814180988593,
-      "pe_2027": 14.180411064576802
+      "ev_ebitda_2026": null,
+      "ev_ebitda_2027": null,
+      "pe_2025": 24.08671604688848,
+      "pe_2026": null,
+      "pe_2027": null
     },
     {
       "ticker": "SKA.B",
       "fmp_ticker": "SKA-B.ST",
       "name": "Skanska",
       "category": "Construction Contractors",
-      "share_price": 330.0,
-      "market_cap": 136539.01312,
-      "enterprise_value": 131778.740224,
-      "year_high": 330.0,
+      "share_price": 330.3,
+      "market_cap": 136663.138304,
+      "enterprise_value": 133475.139584,
+      "year_high": 332.2,
       "year_low": 233.0,
-      "pct_52wk": 100.0,
+      "pct_52wk": 99.43,
       "revenue_2025": 176658.0,
-      "revenue_2026e": 19880,
-      "revenue_2027e": 21670,
+      "revenue_2026e": null,
+      "revenue_2027e": null,
       "rev_growth_2025": 0.0010029408264912371,
-      "rev_growth_2026": -0.8874661775860703,
+      "rev_growth_2026": null,
       "ebitda_2025": null,
-      "ebitda_2026e": 1212,
-      "ebitda_2027e": 1324,
+      "ebitda_2026e": null,
+      "ebitda_2027e": null,
       "ebitda_margin_2025": null,
-      "ebitda_margin_2026": 0.06096579476861167,
-      "ebitda_margin_2027": 0.06109829257037379,
-      "ev_rev_2025": 0.7459539914637322,
-      "ev_rev_2026": 6.628709266800805,
-      "ev_rev_2027": 6.081160139547762,
+      "ebitda_margin_2026": null,
+      "ebitda_margin_2027": null,
+      "ev_rev_2025": 0.7555567230694336,
+      "ev_rev_2026": null,
+      "ev_rev_2027": null,
       "ev_ebitda_2025": null,
-      "ev_ebitda_2026": 108.72833351815183,
-      "ev_ebitda_2027": 99.53077056193354,
-      "pe_2025": 23.94581078919677,
+      "ev_ebitda_2026": null,
+      "ev_ebitda_2027": null,
+      "pe_2025": 23.967579499123115,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -87,12 +87,12 @@
       "fmp_ticker": "AGX",
       "name": "Argan",
       "category": "Construction Contractors",
-      "share_price": 365.93,
-      "market_cap": 5061.075968,
-      "enterprise_value": 3884.907008,
+      "share_price": 380.43,
+      "market_cap": 5261.621248,
+      "enterprise_value": 4085.452544,
       "year_high": 805.75,
       "year_low": 252.88,
-      "pct_52wk": 45.41,
+      "pct_52wk": 47.21,
       "revenue_2025": 874.179,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -104,13 +104,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 4.444063524747221,
+      "ev_rev_2025": 4.673473675299911,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 59.222269954013036,
+      "pe_2025": 61.568954094946115,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -119,12 +119,12 @@
       "fmp_ticker": "TPC",
       "name": "Tutor Perini",
       "category": "Construction Contractors",
-      "share_price": 100.84,
-      "market_cap": 5305.66656,
-      "enterprise_value": 4740.350976,
+      "share_price": 102.02,
+      "market_cap": 5367.75168,
+      "enterprise_value": 4802.382336,
       "year_high": 104.31,
       "year_low": 66.77,
-      "pct_52wk": 96.67,
+      "pct_52wk": 97.8,
       "revenue_2025": 5543.039,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -136,13 +136,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.8551899014241104,
+      "ev_rev_2025": 0.8663807590024173,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 65.95806265539532,
+      "pe_2025": 66.72988165091995,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -151,12 +151,12 @@
       "fmp_ticker": "ARE.TO",
       "name": "Aecon Group",
       "category": "Construction Contractors",
-      "share_price": 59.21,
-      "market_cap": 4060.419584,
-      "enterprise_value": 3894.131456,
+      "share_price": 60.07,
+      "market_cap": 4119.395328,
+      "enterprise_value": 3953.1072,
       "year_high": 62.03,
       "year_low": 30.51,
-      "pct_52wk": 95.45,
+      "pct_52wk": 96.84,
       "revenue_2025": 5434.678,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -168,13 +168,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.7165339797500423,
+      "ev_rev_2025": 0.7273857255204448,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 267.80237330167523,
+      "pe_2025": 271.6920807281361,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -190,37 +190,37 @@
       "year_low": 25.07,
       "pct_52wk": 99.69,
       "revenue_2025": 490.017,
-      "revenue_2026e": 594.19,
-      "revenue_2027e": 701.28,
+      "revenue_2026e": null,
+      "revenue_2027e": null,
       "rev_growth_2025": 0.14875376262413137,
-      "rev_growth_2026": 0.21259058359199795,
+      "rev_growth_2026": null,
       "ebitda_2025": null,
-      "ebitda_2026e": null,
-      "ebitda_2027e": null,
+      "ebitda_2026e": 95.109,
+      "ebitda_2027e": 111.12,
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
       "ev_rev_2025": 2.1040239175375546,
-      "ev_rev_2026": 1.7351478281357813,
-      "ev_rev_2027": 1.470179511749943,
+      "ev_rev_2026": null,
+      "ev_rev_2027": null,
       "ev_ebitda_2025": null,
-      "ev_ebitda_2026": null,
-      "ev_ebitda_2027": null,
+      "ev_ebitda_2026": 10.840272613527636,
+      "ev_ebitda_2027": 9.27832512598992,
       "pe_2025": 58.684214491400105,
-      "pe_2026": null,
-      "pe_2027": null
+      "pe_2026": 43.15667765567765,
+      "pe_2027": 23.715473250511085
     },
     {
       "ticker": "DG",
       "fmp_ticker": "DG.PA",
       "name": "VINCI",
       "category": "Diversified Engineering and Construction",
-      "share_price": 115.45,
-      "market_cap": 63490.506752,
-      "enterprise_value": 92720.111616,
+      "share_price": 116.2,
+      "market_cap": 63902.961664,
+      "enterprise_value": 93800.69376,
       "year_high": 143.15,
       "year_low": 104.25,
-      "pct_52wk": 80.65,
+      "pct_52wk": 81.17,
       "revenue_2025": 75372.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -232,13 +232,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.2301665288966723,
+      "ev_rev_2025": 1.24450318102213,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 12.949318121966144,
+      "pe_2025": 13.033441089944931,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -247,12 +247,12 @@
       "fmp_ticker": "HOT.DE",
       "name": "HOCHTIEF",
       "category": "Diversified Engineering and Construction",
-      "share_price": 353.2,
-      "market_cap": 26576.867328,
-      "enterprise_value": 28180.965376,
+      "share_price": 355.8,
+      "market_cap": 26772.506624,
+      "enterprise_value": 28677.588992,
       "year_high": 554.0,
       "year_low": 323.6,
-      "pct_52wk": 63.75,
+      "pct_52wk": 64.22,
       "revenue_2025": 38236.464,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -264,13 +264,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.737018082425195,
+      "ev_rev_2025": 0.7500063026748499,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 29.453502562801095,
+      "pe_2025": 29.67031752579148,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -279,12 +279,12 @@
       "fmp_ticker": "EN.PA",
       "name": "Bouygues",
       "category": "Diversified Engineering and Construction",
-      "share_price": 48.2,
-      "market_cap": 18579.914752,
-      "enterprise_value": 29215.32416,
+      "share_price": 48.55,
+      "market_cap": 18714.830848,
+      "enterprise_value": 29392.746496,
       "year_high": 53.48,
       "year_low": 39.73,
-      "pct_52wk": 90.13,
+      "pct_52wk": 90.78,
       "revenue_2025": 56877.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -296,13 +296,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.5136579664890905,
+      "ev_rev_2025": 0.5167773703957663,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 16.326814369068543,
+      "pe_2025": 16.44536981370826,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -311,12 +311,12 @@
       "fmp_ticker": "J",
       "name": "Jacobs Solutions",
       "category": "Diversified Engineering and Construction",
-      "share_price": 145.25,
-      "market_cap": 16849.041408,
-      "enterprise_value": 19654.754304,
+      "share_price": 146.11,
+      "market_cap": 16948.80256,
+      "enterprise_value": 19754.643456,
       "year_high": 162.0,
       "year_low": 105.68,
-      "pct_52wk": 89.66,
+      "pct_52wk": 90.19,
       "revenue_2025": 12029.783,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -328,13 +328,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.6338411344577037,
+      "ev_rev_2025": 1.642144621893845,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 58.23347736887218,
+      "pe_2025": 58.57827079934747,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -343,12 +343,12 @@
       "fmp_ticker": "1802.T",
       "name": "Obayashi Corporation",
       "category": "Diversified Engineering and Construction",
-      "share_price": 3599.0,
-      "market_cap": 2465996.210176,
-      "enterprise_value": 2467187.130368,
+      "share_price": 3580.0,
+      "market_cap": 2452977.614848,
+      "enterprise_value": 2461703.077888,
       "year_high": 4439.0,
       "year_low": 2784.0,
-      "pct_52wk": 81.08,
+      "pct_52wk": 80.65,
       "revenue_2025": 2590765.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -360,13 +360,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.9523006256329694,
+      "ev_rev_2025": 0.950183856076487,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 16.965334595824018,
+      "pe_2025": 16.875770457486844,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -375,30 +375,30 @@
       "fmp_ticker": "ACM",
       "name": "AECOM",
       "category": "Diversified Engineering and Construction",
-      "share_price": 81.55,
-      "market_cap": 10504.460288,
-      "enterprise_value": 12805.610496,
+      "share_price": 81.34,
+      "market_cap": 10477.40928,
+      "enterprise_value": 12778.560512,
       "year_high": 109.0,
       "year_low": 56.39,
-      "pct_52wk": 74.82,
+      "pct_52wk": 74.62,
       "revenue_2025": 16139.622,
-      "revenue_2026e": 15096,
-      "revenue_2027e": 16512,
+      "revenue_2026e": null,
+      "revenue_2027e": null,
       "rev_growth_2025": 0.0021187795621097714,
-      "rev_growth_2026": -0.06466210918694375,
+      "rev_growth_2026": null,
       "ebitda_2025": null,
-      "ebitda_2026e": 948.8,
-      "ebitda_2027e": 1386,
+      "ebitda_2026e": null,
+      "ebitda_2027e": null,
       "ebitda_margin_2025": null,
-      "ebitda_margin_2026": 0.06285108638049815,
-      "ebitda_margin_2027": 0.08393895348837209,
-      "ev_rev_2025": 0.7934269152028467,
-      "ev_rev_2026": 0.8482783847376788,
-      "ev_rev_2027": 0.7755335813953488,
+      "ebitda_margin_2026": null,
+      "ebitda_margin_2027": null,
+      "ev_rev_2025": 0.7917509165951966,
+      "ev_rev_2026": null,
+      "ev_rev_2027": null,
       "ev_ebitda_2025": null,
-      "ev_ebitda_2026": 13.496638381112986,
-      "ev_ebitda_2027": 9.239257212121212,
-      "pe_2025": 18.69872989493996,
+      "ev_ebitda_2026": null,
+      "ev_ebitda_2027": null,
+      "pe_2025": 18.6505770647983,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -407,12 +407,12 @@
       "fmp_ticker": "STN",
       "name": "Stantec",
       "category": "Diversified Engineering and Construction",
-      "share_price": 90.12,
-      "market_cap": 9974.163456,
-      "enterprise_value": 12197.48864,
+      "share_price": 90.47,
+      "market_cap": 10012.900352,
+      "enterprise_value": 12236.000256,
       "year_high": 103.87,
       "year_low": 65.35,
-      "pct_52wk": 86.76,
+      "pct_52wk": 87.1,
       "revenue_2025": 8144.2,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -424,13 +424,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.4976902138945507,
+      "ev_rev_2025": 1.50241893077282,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 20.80551409261577,
+      "pe_2025": 20.886316962870257,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -444,15 +444,15 @@
       "enterprise_value": null,
       "year_high": null,
       "year_low": null,
-      "revenue_2025": 2222.0,
+      "revenue_2025": 2345.43,
       "revenue_2026e": null,
       "revenue_2027e": null,
       "rev_growth_2025": null,
       "rev_growth_2026": null,
-      "ebitda_2025": null,
+      "ebitda_2025": 341.02,
       "ebitda_2026e": null,
       "ebitda_2027e": null,
-      "ebitda_margin_2025": null,
+      "ebitda_margin_2025": 0.145397645634276,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
       "ev_rev_2025": null,
@@ -470,12 +470,12 @@
       "fmp_ticker": "KBR",
       "name": "KBR Inc",
       "category": "Diversified Engineering and Construction",
-      "share_price": 37.88,
-      "market_cap": 4777.00864,
-      "enterprise_value": 7115.008512,
+      "share_price": 35.84,
+      "market_cap": 4519.746048,
+      "enterprise_value": 6857.74592,
       "year_high": 45.37,
       "year_low": 29.94,
-      "pct_52wk": 83.49,
+      "pct_52wk": 78.99,
       "revenue_2025": 7786.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -487,13 +487,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.9138207695864372,
+      "ev_rev_2025": 0.8807790804007193,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 11.510864192771084,
+      "pe_2025": 10.89095433253012,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -502,12 +502,12 @@
       "fmp_ticker": "ARCAD.PA",
       "name": "Arcadis",
       "category": "Diversified Engineering and Construction",
-      "share_price": 50.35,
-      "market_cap": 4323.398144,
-      "enterprise_value": 5308.310016,
-      "year_high": 50.4,
+      "share_price": 50.2,
+      "market_cap": 4310.518272,
+      "enterprise_value": 5342.39232,
+      "year_high": 50.6,
       "year_low": 25.88,
-      "pct_52wk": 99.9,
+      "pct_52wk": 99.21,
       "revenue_2025": 3760.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -519,13 +519,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.4117845787234045,
+      "ev_rev_2025": 1.4208490212765956,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 20.785567999999998,
+      "pe_2025": 20.72364553846154,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -534,12 +534,12 @@
       "fmp_ticker": "WBD",
       "name": "Webuild",
       "category": "Diversified Engineering and Construction",
-      "share_price": 2.376,
-      "market_cap": 2349.421824,
-      "enterprise_value": 3426.64576,
+      "share_price": 2.37,
+      "market_cap": 2343.489024,
+      "enterprise_value": 3446.42176,
       "year_high": 3.68,
       "year_low": 1.806,
-      "pct_52wk": 64.57,
+      "pct_52wk": 64.4,
       "revenue_2025": 12636.199,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -551,13 +551,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.27117693857148023,
+      "ev_rev_2025": 0.27274196615612023,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 9.795502232673329,
+      "pe_2025": 9.770766463620557,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -566,12 +566,12 @@
       "fmp_ticker": "FLR",
       "name": "Fluor Corporation",
       "category": "Diversified Engineering and Construction",
-      "share_price": 50.98,
-      "market_cap": 6534.833152,
-      "enterprise_value": 4630.833664,
+      "share_price": 51.78,
+      "market_cap": 6637.380608,
+      "enterprise_value": 4733.38112,
       "year_high": 58.35,
       "year_low": 39.33,
-      "pct_52wk": 87.37,
+      "pct_52wk": 88.74,
       "revenue_2025": 15503.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -583,13 +583,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.29870564819712314,
+      "ev_rev_2025": 0.3053203328388054,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": -128.133983372549,
+      "pe_2025": -130.14471780392157,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -598,12 +598,12 @@
       "fmp_ticker": "FIX",
       "name": "Comfort Systems USA",
       "category": "Specialty Engineering and Construction",
-      "share_price": 1173.11,
-      "market_cap": 41042.313216,
-      "enterprise_value": 39124.905984,
+      "share_price": 1207.88,
+      "market_cap": 42258.771968,
+      "enterprise_value": 40339.349504,
       "year_high": 2073.99,
       "year_low": 932.33,
-      "pct_52wk": 56.56,
+      "pct_52wk": 58.24,
       "revenue_2025": 9101.641,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -615,13 +615,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 4.298665041172246,
+      "ev_rev_2025": 4.432096311423401,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 40.13690491492903,
+      "pe_2025": 41.32652814608071,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -630,12 +630,12 @@
       "fmp_ticker": "EME",
       "name": "EMCOR Group",
       "category": "Specialty Engineering and Construction",
-      "share_price": 677.48,
-      "market_cap": 29661.431808,
-      "enterprise_value": 29454.231552,
+      "share_price": 691.94,
+      "market_cap": 30294.519808,
+      "enterprise_value": 30087.319552,
       "year_high": 951.96,
       "year_low": 579.48,
-      "pct_52wk": 71.17,
+      "pct_52wk": 72.69,
       "revenue_2025": 16986.422,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -647,13 +647,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.7339868014582474,
+      "ev_rev_2025": 1.7712570400052468,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 23.303767790656472,
+      "pe_2025": 23.801159010289776,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -662,32 +662,32 @@
       "fmp_ticker": "WSP.TO",
       "name": "WSP Global",
       "category": "Specialty Engineering and Construction",
-      "share_price": 203.95,
-      "market_cap": 27496.839168,
-      "enterprise_value": 35385.1392,
+      "share_price": 201.93,
+      "market_cap": 27224.498176,
+      "enterprise_value": 35112.800256,
       "year_high": 275.24,
       "year_low": 156.64,
-      "pct_52wk": 74.1,
+      "pct_52wk": 73.37,
       "revenue_2025": 18285.0,
-      "revenue_2026e": 16504,
-      "revenue_2027e": 17732,
+      "revenue_2026e": null,
+      "revenue_2027e": null,
       "rev_growth_2025": 0.13102159982185718,
-      "rev_growth_2026": -0.09740224227508887,
+      "rev_growth_2026": null,
       "ebitda_2025": null,
-      "ebitda_2026e": 3133,
-      "ebitda_2027e": 3437,
+      "ebitda_2026e": null,
+      "ebitda_2027e": null,
       "ebitda_margin_2025": null,
-      "ebitda_margin_2026": 0.1898327678138633,
-      "ebitda_margin_2027": 0.1938303631852019,
-      "ev_rev_2025": 1.9352003937653814,
-      "ev_rev_2026": 2.144034125060591,
-      "ev_rev_2027": 1.995552628017144,
+      "ebitda_margin_2026": null,
+      "ebitda_margin_2027": null,
+      "ev_rev_2025": 1.920306275963905,
+      "ev_rev_2026": null,
+      "ev_rev_2027": null,
       "ev_ebitda_2025": null,
-      "ev_ebitda_2026": 11.294331056495372,
-      "ev_ebitda_2027": 10.295356182717486,
-      "pe_2025": 28.5148181769159,
-      "pe_2026": 26.162549160799237,
-      "pe_2027": 19.12158495688456
+      "ev_ebitda_2026": null,
+      "ev_ebitda_2027": null,
+      "pe_2025": 28.232394665560513,
+      "pe_2026": null,
+      "pe_2027": null
     },
     {
       "ticker": "APG",
@@ -725,12 +725,12 @@
       "fmp_ticker": "DY",
       "name": "Dycom Industries",
       "category": "Specialty Engineering and Construction",
-      "share_price": 177.13,
-      "market_cap": 5282.250752,
-      "enterprise_value": 8121.498624,
+      "share_price": 179.83,
+      "market_cap": 5362.767872,
+      "enterprise_value": 8202.015744,
       "year_high": 566.47,
       "year_low": 164.06,
-      "pct_52wk": 31.27,
+      "pct_52wk": 31.75,
       "revenue_2025": 4702.014,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -742,13 +742,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.7272382906558763,
+      "ev_rev_2025": 1.744362254982652,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 22.630490812422615,
+      "pe_2025": 22.975446406155612,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -757,12 +757,12 @@
       "fmp_ticker": "TTEK",
       "name": "Tetra Tech",
       "category": "Specialty Engineering and Construction",
-      "share_price": 34.75,
-      "market_cap": 8801.624064,
-      "enterprise_value": 9672.144896,
+      "share_price": 34.85,
+      "market_cap": 8826.95168,
+      "enterprise_value": 9697.473536,
       "year_high": 43.14,
       "year_low": 25.81,
-      "pct_52wk": 80.55,
+      "pct_52wk": 80.78,
       "revenue_2025": 5442.59,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -774,13 +774,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.7771217188875148,
+      "ev_rev_2025": 1.7817755032071128,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 35.52996102113642,
+      "pe_2025": 35.63220228964493,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -789,12 +789,12 @@
       "fmp_ticker": "GBF.VI",
       "name": "Strabag SE",
       "category": "Specialty Engineering and Construction",
-      "share_price": 56.55,
-      "market_cap": 2088.941312,
-      "enterprise_value": 2043.449984,
+      "share_price": 57.4,
+      "market_cap": 2120.340224,
+      "enterprise_value": 2074.958592,
       "year_high": 129.5,
       "year_low": 53.25,
-      "pct_52wk": 43.67,
+      "pct_52wk": 44.32,
       "revenue_2025": 5427.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -806,13 +806,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.37653399373502855,
+      "ev_rev_2025": 0.3823398916528469,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 11.868984727272727,
+      "pe_2025": 12.047387636363636,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -821,12 +821,12 @@
       "fmp_ticker": "STRL",
       "name": "Sterling Infrastructure",
       "category": "Infrastructure Services",
-      "share_price": 295.22,
-      "market_cap": 9004.95872,
-      "enterprise_value": 9000.827904,
+      "share_price": 298.25,
+      "market_cap": 9097.380864,
+      "enterprise_value": 9093.251072,
       "year_high": 1005.68,
       "year_low": 236.0,
-      "pct_52wk": 29.36,
+      "pct_52wk": 29.66,
       "revenue_2025": 2490.049,
       "revenue_2026e": 4692,
       "revenue_2027e": 5769,
@@ -838,27 +838,27 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": 0.20669224211423698,
       "ebitda_margin_2027": 0.21632865314612584,
-      "ev_rev_2025": 3.6147191898633317,
-      "ev_rev_2026": 1.9183350179028134,
-      "ev_rev_2027": 1.5602059115964637,
+      "ev_rev_2025": 3.6518361976009306,
+      "ev_rev_2026": 1.93803305029838,
+      "ev_rev_2027": 1.576226568209395,
       "ev_ebitda_2025": null,
-      "ev_ebitda_2026": 9.281117657248917,
-      "ev_ebitda_2027": 7.212201846153846,
-      "pe_2025": 31.035208045410524,
-      "pe_2026": 15.018276717811874,
-      "pe_2027": 11.066681479660808
+      "ev_ebitda_2026": 9.376418923489378,
+      "ev_ebitda_2027": 7.286258871794871,
+      "pe_2025": 31.353737042181194,
+      "pe_2026": 15.172416384256172,
+      "pe_2027": 11.180264058006637
     },
     {
       "ticker": "ROAD",
       "fmp_ticker": "ROAD",
       "name": "Construction Partners",
       "category": "Infrastructure Services",
-      "share_price": 72.51,
-      "market_cap": 4165.243904,
-      "enterprise_value": 6032.022528,
+      "share_price": 74.26,
+      "market_cap": 4265.770496,
+      "enterprise_value": 6132.54912,
       "year_high": 151.0,
       "year_low": 66.98,
-      "pct_52wk": 48.02,
+      "pct_52wk": 49.18,
       "revenue_2025": 2812.356,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -870,13 +870,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 2.1448289363082056,
+      "ev_rev_2025": 2.1805735546993334,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 40.92358990381309,
+      "pe_2025": 41.91126532456942,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -885,12 +885,12 @@
       "fmp_ticker": "GVA",
       "name": "Granite Construction",
       "category": "Infrastructure Services",
-      "share_price": 134.22,
-      "market_cap": 5923.167744,
-      "enterprise_value": 7074.53184,
+      "share_price": 135.41,
+      "market_cap": 5975.683072,
+      "enterprise_value": 7127.047168,
       "year_high": 162.08,
       "year_low": 104.3,
-      "pct_52wk": 82.81,
+      "pct_52wk": 83.55,
       "revenue_2025": 4424.379,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -902,13 +902,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.5989886580693018,
+      "ev_rev_2025": 1.610858194562446,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 30.689511271845518,
+      "pe_2025": 30.961607187453048,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -917,12 +917,12 @@
       "fmp_ticker": "BBY",
       "name": "Balfour Beatty",
       "category": "Infrastructure Services",
-      "share_price": 961.0,
-      "market_cap": 4455.607296,
-      "enterprise_value": 3620.620032,
+      "share_price": 967.45,
+      "market_cap": 4485.512704,
+      "enterprise_value": 3666.599936,
       "year_high": 976.0,
       "year_low": 674.5,
-      "pct_52wk": 98.46,
+      "pct_52wk": 99.12,
       "revenue_2025": 9489.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -934,13 +934,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.38155970407840656,
+      "ev_rev_2025": 0.3864053046685636,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 16.941472608365018,
+      "pe_2025": 17.055181384030416,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -949,12 +949,12 @@
       "fmp_ticker": "PWR",
       "name": "Quanta Services",
       "category": "Utility Services",
-      "share_price": 657.25,
-      "market_cap": 99032.55552,
-      "enterprise_value": 104315.363328,
+      "share_price": 664.85,
+      "market_cap": 100177.698816,
+      "enterprise_value": 105460.506624,
       "year_high": 788.75,
       "year_low": 408.36,
-      "pct_52wk": 83.33,
+      "pct_52wk": 84.29,
       "revenue_2025": 28479.697,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -966,13 +966,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 3.6627975124875802,
+      "ev_rev_2025": 3.703006623420186,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 96.29976090503686,
+      "pe_2025": 97.41330407301596,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -981,44 +981,44 @@
       "fmp_ticker": "MTZ",
       "name": "MasTec",
       "category": "Utility Services",
-      "share_price": 182.85,
-      "market_cap": 14683.759616,
-      "enterprise_value": 18866.706432,
+      "share_price": 187.12,
+      "market_cap": 15026.660352,
+      "enterprise_value": 19205.240832,
       "year_high": 441.43,
       "year_low": 142.37,
-      "pct_52wk": 41.42,
+      "pct_52wk": 42.39,
       "revenue_2025": 14299.171,
-      "revenue_2026e": 18316,
-      "revenue_2027e": 21951,
+      "revenue_2026e": null,
+      "revenue_2027e": null,
       "rev_growth_2025": 0.1622069199373445,
-      "rev_growth_2026": 0.2809134179876581,
+      "rev_growth_2026": null,
       "ebitda_2025": null,
-      "ebitda_2026e": 1581,
-      "ebitda_2027e": 2040,
+      "ebitda_2026e": null,
+      "ebitda_2027e": null,
       "ebitda_margin_2025": null,
-      "ebitda_margin_2026": 0.08631797335662808,
-      "ebitda_margin_2027": 0.0929342626759601,
-      "ev_rev_2025": 1.319426589975041,
-      "ev_rev_2026": 1.0300669595981655,
-      "ev_rev_2027": 0.8594918879322127,
+      "ebitda_margin_2026": null,
+      "ebitda_margin_2027": null,
+      "ev_rev_2025": 1.3431016967347267,
+      "ev_rev_2026": null,
+      "ev_rev_2027": null,
       "ev_ebitda_2025": null,
-      "ev_ebitda_2026": 11.933400652751423,
-      "ev_ebitda_2027": 9.248385505882352,
-      "pe_2025": 36.79752912224779,
-      "pe_2026": 31.476440763129688,
-      "pe_2027": 20.585671689331278
+      "ev_ebitda_2026": null,
+      "ev_ebitda_2027": null,
+      "pe_2025": 37.656839009427586,
+      "pe_2026": null,
+      "pe_2027": null
     },
     {
       "ticker": "PRIM",
       "fmp_ticker": "PRIM",
       "name": "Primoris Services",
       "category": "Utility Services",
-      "share_price": 73.0,
-      "market_cap": 3834.595328,
-      "enterprise_value": 4890.195456,
+      "share_price": 75.11,
+      "market_cap": 3945.43104,
+      "enterprise_value": 5001.030656,
       "year_high": 205.5,
       "year_low": 51.7,
-      "pct_52wk": 35.52,
+      "pct_52wk": 36.55,
       "revenue_2025": 7574.9,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -1030,13 +1030,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 0.6455788797211846,
+      "ev_rev_2025": 0.6602107824525737,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 13.949055394688978,
+      "pe_2025": 14.352240960349219,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -1045,12 +1045,12 @@
       "fmp_ticker": "MYRG",
       "name": "MYR Group",
       "category": "Utility Services",
-      "share_price": 309.41,
-      "market_cap": 4817.516032,
-      "enterprise_value": 5072.619008,
+      "share_price": 317.41,
+      "market_cap": 4942.076416,
+      "enterprise_value": 5197.179392,
       "year_high": 503.57,
       "year_low": 215.4,
-      "pct_52wk": 61.44,
+      "pct_52wk": 63.03,
       "revenue_2025": 3657.889,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -1062,13 +1062,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.3867613281868312,
+      "ev_rev_2025": 1.420813860672098,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 40.682982299689236,
+      "pe_2025": 41.734870422915826,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -1077,12 +1077,12 @@
       "fmp_ticker": "AMRC",
       "name": "Ameresco",
       "category": "Utility Services",
-      "share_price": 21.69,
-      "market_cap": 1151.985792,
-      "enterprise_value": 4044.9408,
+      "share_price": 22.44,
+      "market_cap": 1191.819264,
+      "enterprise_value": 4084.774144,
       "year_high": 37.14,
       "year_low": 18.09,
-      "pct_52wk": 58.4,
+      "pct_52wk": 60.42,
       "revenue_2025": 1932.126,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -1094,13 +1094,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 2.093518124594359,
+      "ev_rev_2025": 2.1141344529290533,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 26.01358937765333,
+      "pe_2025": 26.9130896937946,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -1109,12 +1109,12 @@
       "fmp_ticker": "IBM",
       "name": "IBM",
       "category": "Management Consulting",
-      "share_price": 280.76,
-      "market_cap": 265352.134656,
-      "enterprise_value": 322103.115776,
+      "share_price": 280.08,
+      "market_cap": 264709.423104,
+      "enterprise_value": 321460.436992,
       "year_high": 332.46,
       "year_low": 199.19,
-      "pct_52wk": 84.45,
+      "pct_52wk": 84.24,
       "revenue_2025": 67535.0,
       "revenue_2026e": null,
       "revenue_2027e": null,
@@ -1126,13 +1126,13 @@
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 4.769424976323388,
+      "ev_rev_2025": 4.759908743495965,
       "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 25.04976254658737,
+      "pe_2025": 24.989089314075333,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -1141,94 +1141,94 @@
       "fmp_ticker": "ACN",
       "name": "Accenture",
       "category": "Management Consulting",
-      "share_price": 223.75,
-      "market_cap": 131965.362176,
-      "enterprise_value": 140965.691392,
+      "share_price": 223.89,
+      "market_cap": 132047.929344,
+      "enterprise_value": 141048.266752,
       "year_high": 291.09,
       "year_low": 118.15,
-      "pct_52wk": 76.87,
+      "pct_52wk": 76.91,
       "revenue_2025": 69672.977,
-      "revenue_2026e": 73567,
-      "revenue_2027e": 77225,
+      "revenue_2026e": 74183,
+      "revenue_2027e": 76387,
       "rev_growth_2025": 0.07360205326441205,
-      "rev_growth_2026": 0.055890004527867396,
+      "rev_growth_2026": 0.06473130895497692,
       "ebitda_2025": null,
       "ebitda_2026e": 14069,
-      "ebitda_2027e": 14963,
+      "ebitda_2027e": 14591,
       "ebitda_margin_2025": null,
-      "ebitda_margin_2026": 0.1912406377859638,
-      "ebitda_margin_2027": 0.19375849789575914,
-      "ev_rev_2025": 2.0232477132705267,
-      "ev_rev_2026": 1.9161538650753736,
-      "ev_rev_2027": 1.8253893349562966,
+      "ebitda_margin_2026": 0.1896526158284243,
+      "ebitda_margin_2027": 0.19101417780512392,
+      "ev_rev_2025": 2.02443289816653,
+      "ev_rev_2026": 1.9013556576574147,
+      "ev_rev_2027": 1.846495696283399,
       "ev_ebitda_2025": null,
-      "ev_ebitda_2026": 10.019595663657688,
-      "ev_ebitda_2027": 9.420951105526967,
-      "pe_2025": 17.186496538551552,
-      "pe_2026": 15.772124079837456,
-      "pe_2027": 15.045646126553414
+      "ev_ebitda_2026": 10.025464976330941,
+      "ev_ebitda_2027": 9.666799174285519,
+      "pe_2025": 17.197249665914907,
+      "pe_2026": 15.781992272499105,
+      "pe_2027": 15.202386523601199
     },
     {
       "ticker": "BAH",
       "fmp_ticker": "BAH",
       "name": "Booz Allen Hamilton",
       "category": "Management Consulting",
-      "share_price": 107.76,
-      "market_cap": 12780.6208,
-      "enterprise_value": 17154.620416,
+      "share_price": 106.32,
+      "market_cap": 12609.83296,
+      "enterprise_value": 16983.832576,
       "year_high": 112.59,
       "year_low": 59.5,
-      "pct_52wk": 95.71,
+      "pct_52wk": 94.43,
       "revenue_2025": 11980.0,
-      "revenue_2026e": 11217,
-      "revenue_2027e": 11371,
+      "revenue_2026e": null,
+      "revenue_2027e": 11550,
       "rev_growth_2025": 0.12361658225473644,
-      "rev_growth_2026": -0.06368948247078464,
-      "ebitda_2025": null,
-      "ebitda_2026e": 1229,
-      "ebitda_2027e": 1273,
-      "ebitda_margin_2025": null,
-      "ebitda_margin_2026": 0.10956583756797718,
-      "ebitda_margin_2027": 0.11195145545686395,
-      "ev_rev_2025": 1.4319382651085144,
-      "ev_rev_2026": 1.5293412156548098,
-      "ev_rev_2027": 1.5086290050127518,
-      "ev_ebitda_2025": null,
-      "ev_ebitda_2026": 13.958193991863304,
-      "ev_ebitda_2027": 13.475742667714062,
-      "pe_2025": 13.669113155080215,
-      "pe_2026": 15.018355816686253,
-      "pe_2027": 17.92010768367919
-    },
-    {
-      "ticker": "FCN",
-      "fmp_ticker": "FCN",
-      "name": "FTI Consulting",
-      "category": "Management Consulting",
-      "share_price": 206.51,
-      "market_cap": 5628.2624,
-      "enterprise_value": 6492.791296,
-      "year_high": 217.72,
-      "year_low": 129.12,
-      "pct_52wk": 94.85,
-      "revenue_2025": 3788.857,
-      "revenue_2026e": 4170,
-      "revenue_2027e": null,
-      "rev_growth_2025": 0.024388615095445564,
-      "rev_growth_2026": 0.10059577334272579,
+      "rev_growth_2026": null,
       "ebitda_2025": null,
       "ebitda_2026e": null,
       "ebitda_2027e": null,
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 1.713654354334302,
-      "ev_rev_2026": 1.5570242916067147,
+      "ev_rev_2025": 1.4176821849749583,
+      "ev_rev_2026": null,
+      "ev_rev_2027": 1.470461694891775,
+      "ev_ebitda_2025": null,
+      "ev_ebitda_2026": null,
+      "ev_ebitda_2027": null,
+      "pe_2025": 13.486452363636364,
+      "pe_2026": null,
+      "pe_2027": null
+    },
+    {
+      "ticker": "FCN",
+      "fmp_ticker": "FCN",
+      "name": "FTI Consulting",
+      "category": "Management Consulting",
+      "share_price": 205.61,
+      "market_cap": 5603.733504,
+      "enterprise_value": 6468.779008,
+      "year_high": 217.72,
+      "year_low": 129.12,
+      "pct_52wk": 94.44,
+      "revenue_2025": 3788.857,
+      "revenue_2026e": null,
+      "revenue_2027e": null,
+      "rev_growth_2025": 0.024388615095445564,
+      "rev_growth_2026": null,
+      "ebitda_2025": null,
+      "ebitda_2026e": null,
+      "ebitda_2027e": null,
+      "ebitda_margin_2025": null,
+      "ebitda_margin_2026": null,
+      "ebitda_margin_2027": null,
+      "ev_rev_2025": 1.707316746976727,
+      "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 20.778386759749107,
+      "pe_2025": 20.68783112256388,
       "pe_2026": null,
       "pe_2027": null
     },
@@ -1237,30 +1237,30 @@
       "fmp_ticker": "HURN",
       "name": "Huron Consulting Group",
       "category": "Management Consulting",
-      "share_price": 181.25,
-      "market_cap": 2860.260864,
-      "enterprise_value": 3495.776768,
+      "share_price": 178.24,
+      "market_cap": 2812.761088,
+      "enterprise_value": 3451.325696,
       "year_high": 203.37,
       "year_low": 84.88,
-      "pct_52wk": 89.12,
+      "pct_52wk": 87.64,
       "revenue_2025": 1699.143,
-      "revenue_2026e": 1780,
+      "revenue_2026e": null,
       "revenue_2027e": null,
       "rev_growth_2025": 0.11653135585702502,
-      "rev_growth_2026": 0.04758693058794932,
+      "rev_growth_2026": null,
       "ebitda_2025": null,
       "ebitda_2026e": null,
       "ebitda_2027e": null,
       "ebitda_margin_2025": null,
       "ebitda_margin_2026": null,
       "ebitda_margin_2027": null,
-      "ev_rev_2025": 2.0573764350616752,
-      "ev_rev_2026": 1.9639195325842698,
+      "ev_rev_2025": 2.031215557489864,
+      "ev_rev_2026": null,
       "ev_rev_2027": null,
       "ev_ebitda_2025": null,
       "ev_ebitda_2026": null,
       "ev_ebitda_2027": null,
-      "pe_2025": 27.230206245239906,
+      "pe_2025": 26.77799969535415,
       "pe_2026": null,
       "pe_2027": null
     }
@@ -1269,83 +1269,47 @@
     "Construction Contractors": {
       "mean": {
         "rev_growth_2025": 0.238966,
-        "rev_growth_2026": 0.259485,
-        "ebitda_margin_2026": 0.061503,
-        "ebitda_margin_2027": 0.061609,
-        "ev_rev_2025": 1.562025,
-        "ev_rev_2026": 2.917161,
-        "ev_rev_2027": 2.633266,
-        "ev_ebitda_2026": 57.488207,
-        "ev_ebitda_2027": 52.570079,
-        "pe_2025": 83.235396,
-        "pe_2026": 17.199814,
-        "pe_2027": 14.180411
+        "ev_rev_2025": 1.606754,
+        "ev_ebitda_2026": 10.840273,
+        "ev_ebitda_2027": 9.278325,
+        "pe_2025": 84.454904,
+        "pe_2026": 43.156678,
+        "pe_2027": 23.715473
       },
       "median": {
         "rev_growth_2025": 0.239123,
-        "rev_growth_2026": 0.259485,
-        "ebitda_margin_2026": 0.061503,
-        "ebitda_margin_2027": 0.061609,
-        "ev_rev_2025": 0.800572,
-        "ev_rev_2026": 1.735148,
-        "ev_rev_2027": 1.47018,
-        "ev_ebitda_2026": 57.488207,
-        "ev_ebitda_2027": 52.570079,
-        "pe_2025": 58.953242,
-        "pe_2026": 17.199814,
-        "pe_2027": 14.180411
+        "ev_rev_2025": 0.810969,
+        "ev_ebitda_2026": 10.840273,
+        "ev_ebitda_2027": 9.278325,
+        "pe_2025": 60.126584,
+        "pe_2026": 43.156678,
+        "pe_2027": 23.715473
       }
     },
     "Diversified Engineering and Construction": {
       "mean": {
         "rev_growth_2025": 0.066066,
-        "ebitda_margin_2026": 0.062851,
-        "ebitda_margin_2027": 0.083939,
-        "ev_rev_2025": 0.932144,
-        "ev_rev_2026": 0.848278,
-        "ev_rev_2027": 0.775534,
-        "ev_ebitda_2026": 13.496638,
-        "ev_ebitda_2027": 9.239257,
-        "pe_2025": 21.552463
+        "ebitda_margin_2025": 0.145398,
+        "ev_rev_2025": 0.934316,
+        "pe_2025": 21.552543
       },
       "median": {
         "rev_growth_2025": 0.045982,
-        "ebitda_margin_2026": 0.062851,
-        "ebitda_margin_2027": 0.083939,
-        "ev_rev_2025": 0.913821,
-        "ev_rev_2026": 0.848278,
-        "ev_rev_2027": 0.775534,
-        "ev_ebitda_2026": 13.496638,
-        "ev_ebitda_2027": 9.239257,
-        "pe_2025": 17.832032
+        "ebitda_margin_2025": 0.145398,
+        "ev_rev_2025": 0.880779,
+        "pe_2025": 17.763174
       }
     },
     "Specialty Engineering and Construction": {
       "mean": {
         "rev_growth_2025": 0.140441,
-        "ebitda_margin_2026": 0.189833,
-        "ebitda_margin_2027": 0.19383,
-        "ev_rev_2025": 1.974791,
-        "ev_rev_2026": 2.144034,
-        "ev_rev_2027": 1.995553,
-        "ev_ebitda_2026": 11.294331,
-        "ev_ebitda_2027": 10.295356,
-        "pe_2025": 26.997488,
-        "pe_2026": 26.162549,
-        "pe_2027": 19.121585
+        "ev_rev_2025": 2.005356,
+        "pe_2025": 27.335853
       },
       "median": {
         "rev_growth_2025": 0.128549,
-        "ebitda_margin_2026": 0.189833,
-        "ebitda_margin_2027": 0.19383,
-        "ev_rev_2025": 1.755554,
-        "ev_rev_2026": 2.144034,
-        "ev_rev_2027": 1.995553,
-        "ev_ebitda_2026": 11.294331,
-        "ev_ebitda_2027": 10.295356,
-        "pe_2025": 25.909293,
-        "pe_2026": 26.162549,
-        "pe_2027": 19.121585
+        "ev_rev_2025": 1.776516,
+        "pe_2025": 26.016777
       }
     },
     "Infrastructure Services": {
@@ -1354,118 +1318,102 @@
         "rev_growth_2026": 0.8843,
         "ebitda_margin_2026": 0.206692,
         "ebitda_margin_2027": 0.216329,
-        "ev_rev_2025": 1.935024,
-        "ev_rev_2026": 1.918335,
-        "ev_rev_2027": 1.560206,
-        "ev_ebitda_2026": 9.281118,
-        "ev_ebitda_2027": 7.212202,
-        "pe_2025": 29.897445,
-        "pe_2026": 15.018277,
-        "pe_2027": 11.066681
+        "ev_rev_2025": 1.957418,
+        "ev_rev_2026": 1.938033,
+        "ev_rev_2027": 1.576227,
+        "ev_ebitda_2026": 9.376419,
+        "ev_ebitda_2027": 7.286259,
+        "pe_2025": 30.320448,
+        "pe_2026": 15.172416,
+        "pe_2027": 11.180264
       },
       "median": {
         "rev_growth_2025": 0.164662,
         "rev_growth_2026": 0.8843,
         "ebitda_margin_2026": 0.206692,
         "ebitda_margin_2027": 0.216329,
-        "ev_rev_2025": 1.871909,
-        "ev_rev_2026": 1.918335,
-        "ev_rev_2027": 1.560206,
-        "ev_ebitda_2026": 9.281118,
-        "ev_ebitda_2027": 7.212202,
-        "pe_2025": 30.86236,
-        "pe_2026": 15.018277,
-        "pe_2027": 11.066681
+        "ev_rev_2025": 1.895716,
+        "ev_rev_2026": 1.938033,
+        "ev_rev_2027": 1.576227,
+        "ev_ebitda_2026": 9.376419,
+        "ev_ebitda_2027": 7.286259,
+        "pe_2025": 31.157672,
+        "pe_2026": 15.172416,
+        "pe_2027": 11.180264
       }
     },
     "Utility Services": {
       "mean": {
         "rev_growth_2025": 0.146914,
-        "rev_growth_2026": 0.280913,
-        "ebitda_margin_2026": 0.086318,
-        "ebitda_margin_2027": 0.092934,
-        "ev_rev_2025": 1.821616,
-        "ev_rev_2026": 1.030067,
-        "ev_rev_2027": 0.859492,
-        "ev_ebitda_2026": 11.933401,
-        "ev_ebitda_2027": 9.248386,
-        "pe_2025": 42.748583,
-        "pe_2026": 31.476441,
-        "pe_2027": 20.585672
+        "ev_rev_2025": 1.848253,
+        "pe_2025": 43.614069
       },
       "median": {
         "rev_growth_2025": 0.162207,
-        "rev_growth_2026": 0.280913,
-        "ebitda_margin_2026": 0.086318,
-        "ebitda_margin_2027": 0.092934,
-        "ev_rev_2025": 1.386761,
-        "ev_rev_2026": 1.030067,
-        "ev_rev_2027": 0.859492,
-        "ev_ebitda_2026": 11.933401,
-        "ev_ebitda_2027": 9.248386,
-        "pe_2025": 36.797529,
-        "pe_2026": 31.476441,
-        "pe_2027": 20.585672
+        "ev_rev_2025": 1.420814,
+        "pe_2025": 37.656839
       }
     },
     "Management Consulting": {
       "mean": {
         "rev_growth_2025": 0.082868,
-        "rev_growth_2026": 0.068024,
-        "ebitda_margin_2026": 0.150403,
-        "ebitda_margin_2027": 0.152855,
-        "ev_rev_2025": 2.399128,
-        "ev_rev_2026": 1.74161,
-        "ev_rev_2027": 1.667009,
-        "ev_ebitda_2026": 11.988895,
-        "ev_ebitda_2027": 11.448347,
-        "pe_2025": 20.782793,
-        "pe_2026": 15.39524,
-        "pe_2027": 16.482877
+        "rev_growth_2026": 0.064731,
+        "ebitda_margin_2026": 0.189653,
+        "ebitda_margin_2027": 0.191014,
+        "ev_rev_2025": 2.388111,
+        "ev_rev_2026": 1.901356,
+        "ev_rev_2027": 1.658479,
+        "ev_ebitda_2026": 10.025465,
+        "ev_ebitda_2027": 9.666799,
+        "pe_2025": 20.627724,
+        "pe_2026": 15.781992,
+        "pe_2027": 15.202387
       },
       "median": {
         "rev_growth_2025": 0.076204,
-        "rev_growth_2026": 0.05589,
-        "ebitda_margin_2026": 0.150403,
-        "ebitda_margin_2027": 0.152855,
-        "ev_rev_2025": 2.023248,
-        "ev_rev_2026": 1.736589,
-        "ev_rev_2027": 1.667009,
-        "ev_ebitda_2026": 11.988895,
-        "ev_ebitda_2027": 11.448347,
-        "pe_2025": 20.778387,
-        "pe_2026": 15.39524,
-        "pe_2027": 16.482877
+        "rev_growth_2026": 0.064731,
+        "ebitda_margin_2026": 0.189653,
+        "ebitda_margin_2027": 0.191014,
+        "ev_rev_2025": 2.024433,
+        "ev_rev_2026": 1.901356,
+        "ev_rev_2027": 1.658479,
+        "ev_ebitda_2026": 10.025465,
+        "ev_ebitda_2027": 9.666799,
+        "pe_2025": 20.687831,
+        "pe_2026": 15.781992,
+        "pe_2027": 15.202387
       }
     },
     "Overall": {
       "mean": {
         "rev_growth_2025": 0.142721,
-        "rev_growth_2026": 0.269751,
-        "ebitda_margin_2026": 0.121188,
-        "ebitda_margin_2027": 0.126995,
-        "ev_rev_2025": 1.630225,
-        "ev_rev_2026": 1.968967,
-        "ev_rev_2027": 1.824955,
-        "ev_ebitda_2026": 23.119961,
-        "ev_ebitda_2027": 20.504007,
-        "pe_2025": 36.504683,
-        "pe_2026": 20.107927,
-        "pe_2027": 16.320017
+        "rev_growth_2026": 0.474516,
+        "ebitda_margin_2025": 0.145398,
+        "ebitda_margin_2026": 0.198172,
+        "ebitda_margin_2027": 0.203671,
+        "ev_rev_2025": 1.647612,
+        "ev_rev_2026": 1.919694,
+        "ev_rev_2027": 1.631061,
+        "ev_ebitda_2026": 10.080719,
+        "ev_ebitda_2027": 8.743794,
+        "pe_2025": 36.91002,
+        "pe_2026": 24.703695,
+        "pe_2027": 16.699375
       },
       "median": {
         "rev_growth_2025": 0.123617,
-        "rev_growth_2026": 0.212591,
-        "ebitda_margin_2026": 0.097942,
-        "ebitda_margin_2027": 0.102443,
-        "ev_rev_2025": 1.431938,
-        "ev_rev_2026": 1.735148,
-        "ev_rev_2027": 1.508629,
-        "ev_ebitda_2026": 11.613866,
-        "ev_ebitda_2027": 9.334668,
-        "pe_2025": 24.497787,
-        "pe_2026": 16.485969,
-        "pe_2027": 16.482877
+        "rev_growth_2026": 0.474516,
+        "ebitda_margin_2025": 0.145398,
+        "ebitda_margin_2026": 0.198172,
+        "ebitda_margin_2027": 0.203671,
+        "ev_rev_2025": 1.420849,
+        "ev_rev_2026": 1.919694,
+        "ev_rev_2027": 1.576227,
+        "ev_ebitda_2026": 10.025465,
+        "ev_ebitda_2027": 9.278325,
+        "pe_2025": 24.537903,
+        "pe_2026": 15.781992,
+        "pe_2027": 15.202387
       }
     }
   },
@@ -1681,7 +1629,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 133.99
       }
     ],
     "Diversified Engineering and Construction": [
@@ -1691,211 +1639,211 @@
       },
       {
         "date": "2025-12-29",
-        "indexed": 100.54
+        "indexed": 100.56
       },
       {
         "date": "2026-01-05",
-        "indexed": 104.35
+        "indexed": 104.37
       },
       {
         "date": "2026-01-12",
-        "indexed": 105.6
+        "indexed": 105.62
       },
       {
         "date": "2026-01-19",
-        "indexed": 105.01
+        "indexed": 105.03
       },
       {
         "date": "2026-01-26",
-        "indexed": 104.29
+        "indexed": 104.31
       },
       {
         "date": "2026-02-02",
-        "indexed": 109.85
+        "indexed": 109.87
       },
       {
         "date": "2026-02-09",
-        "indexed": 104.92
+        "indexed": 104.93
       },
       {
         "date": "2026-02-16",
-        "indexed": 108.79
+        "indexed": 108.8
       },
       {
         "date": "2026-02-23",
-        "indexed": 109.84
+        "indexed": 109.86
       },
       {
         "date": "2026-03-02",
-        "indexed": 102.75
+        "indexed": 102.76
       },
       {
         "date": "2026-03-09",
-        "indexed": 98.52
+        "indexed": 98.53
       },
       {
         "date": "2026-03-16",
-        "indexed": 96.96
+        "indexed": 96.97
       },
       {
         "date": "2026-03-23",
-        "indexed": 96.89
+        "indexed": 96.9
       },
       {
         "date": "2026-03-30",
-        "indexed": 99.66
+        "indexed": 99.67
       },
       {
         "date": "2026-04-06",
-        "indexed": 102.25
+        "indexed": 102.27
       },
       {
         "date": "2026-04-13",
-        "indexed": 104.35
+        "indexed": 104.37
       },
       {
         "date": "2026-04-20",
-        "indexed": 101.08
+        "indexed": 101.09
       },
       {
         "date": "2026-04-27",
-        "indexed": 105.33
+        "indexed": 105.35
       },
       {
         "date": "2026-05-04",
-        "indexed": 103.69
+        "indexed": 103.7
       },
       {
         "date": "2026-05-11",
-        "indexed": 98.82
+        "indexed": 98.83
       },
       {
         "date": "2026-05-18",
-        "indexed": 97.29
+        "indexed": 97.3
       },
       {
         "date": "2026-05-25",
-        "indexed": 99.12
+        "indexed": 99.13
       },
       {
         "date": "2026-06-01",
-        "indexed": 99.64
+        "indexed": 99.65
       },
       {
         "date": "2026-06-08",
-        "indexed": 100.12
+        "indexed": 100.13
       },
       {
         "date": "2026-06-15",
-        "indexed": 100.47
+        "indexed": 100.48
       },
       {
         "date": "2026-06-22",
-        "indexed": 99.96
+        "indexed": 99.97
       },
       {
         "date": "2026-06-29",
-        "indexed": 99.68
+        "indexed": 99.69
       },
       {
         "date": "2026-07-06",
-        "indexed": 96.95
+        "indexed": 96.96
       },
       {
         "date": "2026-07-13",
-        "indexed": 97.05
+        "indexed": 97.06
       },
       {
         "date": "2026-07-20",
-        "indexed": 100.07
+        "indexed": 100.09
       },
       {
         "date": "2026-07-27",
-        "indexed": 100.28
+        "indexed": 100.29
       },
       {
         "date": "2026-08-03",
-        "indexed": 104.44
+        "indexed": 104.45
       },
       {
         "date": "2026-08-10",
-        "indexed": 101.38
-      },
-      {
-        "date": "2026-08-17",
-        "indexed": 100.78
-      },
-      {
-        "date": "2026-08-24",
         "indexed": 101.39
       },
       {
+        "date": "2026-08-17",
+        "indexed": 100.8
+      },
+      {
+        "date": "2026-08-24",
+        "indexed": 101.41
+      },
+      {
         "date": "2026-08-31",
-        "indexed": 100.51
+        "indexed": 100.52
       },
       {
         "date": "2026-09-07",
-        "indexed": 97.77
+        "indexed": 97.79
       },
       {
         "date": "2026-09-14",
-        "indexed": 96.57
+        "indexed": 96.58
       },
       {
         "date": "2026-09-21",
-        "indexed": 94.75
+        "indexed": 94.76
       },
       {
         "date": "2026-09-28",
-        "indexed": 92.96
+        "indexed": 92.97
       },
       {
         "date": "2026-10-05",
-        "indexed": 92.65
+        "indexed": 92.66
       },
       {
         "date": "2026-10-12",
-        "indexed": 92.61
+        "indexed": 92.62
       },
       {
         "date": "2026-10-19",
-        "indexed": 92.86
+        "indexed": 92.87
       },
       {
         "date": "2026-10-26",
-        "indexed": 96.46
+        "indexed": 96.47
       },
       {
         "date": "2026-11-02",
-        "indexed": 96.82
+        "indexed": 96.83
       },
       {
         "date": "2026-11-09",
-        "indexed": 101.99
+        "indexed": 102.01
       },
       {
         "date": "2026-11-16",
-        "indexed": 96.68
+        "indexed": 96.69
       },
       {
         "date": "2026-11-23",
-        "indexed": 100.39
+        "indexed": 100.4
       },
       {
         "date": "2026-11-30",
-        "indexed": 105.28
+        "indexed": 105.29
       },
       {
         "date": "2026-12-07",
-        "indexed": 103.66
+        "indexed": 103.68
       },
       {
         "date": "2026-12-14",
-        "indexed": 104.3
+        "indexed": 104.32
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 105.49
       }
     ],
     "Specialty Engineering and Construction": [
@@ -2109,7 +2057,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 87.86
       }
     ],
     "Infrastructure Services": [
@@ -2323,7 +2271,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 102.3
       }
     ],
     "Utility Services": [
@@ -2537,7 +2485,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 102.18
       }
     ],
     "Management Consulting": [
@@ -2751,7 +2699,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 104.67
       }
     ],
     "S&P 500": [
@@ -2965,7 +2913,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 106.47
       }
     ]
   },
@@ -3181,7 +3129,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": 105.43
+        "indexed": 106.7
       }
     ],
     "SKA.B": [
@@ -3609,7 +3557,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 117.58
       }
     ],
     "TPC": [
@@ -3823,7 +3771,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 148.25
       }
     ],
     "ARE": [
@@ -4037,7 +3985,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 192.34
       }
     ],
     "BWMN": [
@@ -4285,7 +4233,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": 100.38
+        "indexed": 101.08
       }
     ],
     "HOT": [
@@ -4499,7 +4447,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": 108.23
+        "indexed": 109.03
       }
     ],
     "EN": [
@@ -4713,7 +4661,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": 113.46
+        "indexed": 114.19
       }
     ],
     "J": [
@@ -4927,7 +4875,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 109.15
       }
     ],
     "1802": [
@@ -5141,7 +5089,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": 112.76
+        "indexed": 112.17
       }
     ],
     "ACM": [
@@ -5355,7 +5303,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 84.9
       }
     ],
     "STN": [
@@ -5365,211 +5313,211 @@
       },
       {
         "date": "2025-12-29",
-        "indexed": 100.1
+        "indexed": 100.28
       },
       {
         "date": "2026-01-05",
-        "indexed": 102.31
+        "indexed": 102.49
       },
       {
         "date": "2026-01-12",
-        "indexed": 104.09
+        "indexed": 104.27
       },
       {
         "date": "2026-01-19",
-        "indexed": 104.54
+        "indexed": 104.72
       },
       {
         "date": "2026-01-26",
-        "indexed": 103.09
+        "indexed": 103.27
       },
       {
         "date": "2026-02-02",
-        "indexed": 105.64
+        "indexed": 105.82
       },
       {
         "date": "2026-02-09",
-        "indexed": 90.55
+        "indexed": 90.71
       },
       {
         "date": "2026-02-16",
-        "indexed": 93.8
+        "indexed": 93.96
       },
       {
         "date": "2026-02-23",
-        "indexed": 96.52
+        "indexed": 96.69
       },
       {
         "date": "2026-03-02",
-        "indexed": 94.13
+        "indexed": 94.29
       },
       {
         "date": "2026-03-09",
-        "indexed": 91.88
+        "indexed": 92.04
       },
       {
         "date": "2026-03-16",
-        "indexed": 90.19
+        "indexed": 90.34
       },
       {
         "date": "2026-03-23",
-        "indexed": 88.81
+        "indexed": 88.97
       },
       {
         "date": "2026-03-30",
-        "indexed": 90.73
+        "indexed": 90.89
       },
       {
         "date": "2026-04-06",
-        "indexed": 90.15
+        "indexed": 90.3
       },
       {
         "date": "2026-04-13",
-        "indexed": 95.09
+        "indexed": 95.25
       },
       {
         "date": "2026-04-20",
-        "indexed": 93.14
+        "indexed": 93.3
       },
       {
         "date": "2026-04-27",
-        "indexed": 95.36
+        "indexed": 95.52
       },
       {
         "date": "2026-05-04",
-        "indexed": 91.14
+        "indexed": 91.29
       },
       {
         "date": "2026-05-11",
-        "indexed": 80.56
+        "indexed": 80.7
       },
       {
         "date": "2026-05-18",
-        "indexed": 79.8
+        "indexed": 79.94
       },
       {
         "date": "2026-05-25",
-        "indexed": 78.77
+        "indexed": 78.91
       },
       {
         "date": "2026-06-01",
-        "indexed": 77.03
+        "indexed": 77.16
       },
       {
         "date": "2026-06-08",
-        "indexed": 75.34
+        "indexed": 75.47
       },
       {
         "date": "2026-06-15",
-        "indexed": 70.58
+        "indexed": 70.7
       },
       {
         "date": "2026-06-22",
-        "indexed": 72.4
+        "indexed": 72.53
       },
       {
         "date": "2026-06-29",
-        "indexed": 73.2
+        "indexed": 73.32
       },
       {
         "date": "2026-07-06",
-        "indexed": 72.38
+        "indexed": 72.51
       },
       {
         "date": "2026-07-13",
-        "indexed": 72.71
+        "indexed": 72.83
       },
       {
         "date": "2026-07-20",
-        "indexed": 70.51
+        "indexed": 70.63
       },
       {
         "date": "2026-07-27",
-        "indexed": 73.68
+        "indexed": 73.81
       },
       {
         "date": "2026-08-03",
-        "indexed": 76.84
+        "indexed": 76.97
       },
       {
         "date": "2026-08-10",
-        "indexed": 77.03
+        "indexed": 77.17
       },
       {
         "date": "2026-08-17",
-        "indexed": 77.42
+        "indexed": 77.55
       },
       {
         "date": "2026-08-24",
-        "indexed": 78.17
+        "indexed": 78.31
       },
       {
         "date": "2026-08-31",
-        "indexed": 76.85
+        "indexed": 76.98
       },
       {
         "date": "2026-09-07",
-        "indexed": 72.81
+        "indexed": 72.94
       },
       {
         "date": "2026-09-14",
-        "indexed": 72.17
+        "indexed": 72.3
       },
       {
         "date": "2026-09-21",
-        "indexed": 72.14
+        "indexed": 72.27
       },
       {
         "date": "2026-09-28",
-        "indexed": 70.68
+        "indexed": 70.8
       },
       {
         "date": "2026-10-05",
-        "indexed": 70.06
+        "indexed": 70.18
       },
       {
         "date": "2026-10-12",
-        "indexed": 72.6
+        "indexed": 72.72
       },
       {
         "date": "2026-10-19",
-        "indexed": 74.52
+        "indexed": 74.64
       },
       {
         "date": "2026-10-26",
-        "indexed": 75.77
+        "indexed": 75.9
       },
       {
         "date": "2026-11-02",
-        "indexed": 77.9
+        "indexed": 78.03
       },
       {
         "date": "2026-11-09",
-        "indexed": 89.79
+        "indexed": 89.95
       },
       {
         "date": "2026-11-16",
-        "indexed": 88.06
+        "indexed": 88.22
       },
       {
         "date": "2026-11-23",
-        "indexed": 91.6
+        "indexed": 91.75
       },
       {
         "date": "2026-11-30",
-        "indexed": 96.6
+        "indexed": 96.77
       },
       {
         "date": "2026-12-07",
-        "indexed": 93.75
+        "indexed": 93.92
       },
       {
         "date": "2026-12-14",
-        "indexed": 94.48
+        "indexed": 94.64
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 94.97
       }
     ],
     "KBR": [
@@ -5783,7 +5731,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 90.74
       }
     ],
     "ARCAD": [
@@ -5997,7 +5945,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": 147.57
+        "indexed": 147.13
       }
     ],
     "WBD": [
@@ -6211,7 +6159,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": 70.32
+        "indexed": 70.14
       }
     ],
     "FLR": [
@@ -6425,7 +6373,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 126.85
       }
     ],
     "FIX": [
@@ -6639,7 +6587,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 125.61
       }
     ],
     "EME": [
@@ -6853,7 +6801,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 110.58
       }
     ],
     "WSP": [
@@ -7067,7 +7015,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 81.38
       }
     ],
     "DY": [
@@ -7281,7 +7229,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 51.73
       }
     ],
     "TTEK": [
@@ -7495,7 +7443,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 103.26
       }
     ],
     "GBF": [
@@ -7709,7 +7657,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": 53.8
+        "indexed": 54.61
       }
     ],
     "STRL": [
@@ -7923,7 +7871,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 94.22
       }
     ],
     "ROAD": [
@@ -8137,7 +8085,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 65.68
       }
     ],
     "GVA": [
@@ -8351,7 +8299,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 113.92
       }
     ],
     "BBY": [
@@ -8565,7 +8513,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": 134.15
+        "indexed": 135.4
       }
     ],
     "PWR": [
@@ -8779,7 +8727,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 153.78
       }
     ],
     "MTZ": [
@@ -8993,7 +8941,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 83.39
       }
     ],
     "PRIM": [
@@ -9207,7 +9155,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 58.34
       }
     ],
     "MYRG": [
@@ -9421,7 +9369,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 141.04
       }
     ],
     "AMRC": [
@@ -9635,7 +9583,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 74.35
       }
     ],
     "IBM": [
@@ -9849,7 +9797,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 94.32
       }
     ],
     "ACN": [
@@ -10063,7 +10011,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 84.97
       }
     ],
     "BAH": [
@@ -10277,7 +10225,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 128.23
       }
     ],
     "FCN": [
@@ -10491,7 +10439,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 117.16
       }
     ],
     "HURN": [
@@ -10705,7 +10653,7 @@
       },
       {
         "date": "2026-12-21",
-        "indexed": null
+        "indexed": 98.66
       }
     ]
   }
